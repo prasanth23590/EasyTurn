@@ -1,0 +1,9 @@
+reference/
+.build/
+.swiftpm/
+xcuserdata/
+DerivedData/
+*.xcuserstate
+tools/golden-vectors/build/
+tools/golden-vectors/.gradle/
+.DS_Store

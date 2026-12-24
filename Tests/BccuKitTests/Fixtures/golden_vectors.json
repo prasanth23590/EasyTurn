@@ -1,0 +1,3974 @@
+{
+  "meta": {
+    "generator": "tools/golden-vectors (runs original BccuCrypto.kt / BccuProtocol.kt from Navigator Gen3 / OpenDash, MIT)",
+    "encoding": "bytes: lowercase hex, no spaces. text: arrays of UTF-16 code units. counterStart: CountingSecureRandom start before the vector",
+    "key": "101112131415161718191a1b1c1d1e1f",
+    "iv": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf"
+  },
+  "computeTempIvAndSecret": [
+    {
+      "m1": "1114171a1d202326292c2f3235383b3e",
+      "m2": "80878e959ca3aab1b8bfc6cdd4dbe2e9",
+      "tempIv": "292c2f3235383b3e80878e959ca3aab1",
+      "tempSecret": "b8bfc6cdd4dbe2e91114171a1d202326"
+    },
+    {
+      "m1": "22262a2e32363a3e42464a4e52565a5e",
+      "m2": "81899199a1a9b1b9c1c9d1d9e1e9f1f9",
+      "tempIv": "42464a4e52565a5e81899199a1a9b1b9",
+      "tempSecret": "c1c9d1d9e1e9f1f922262a2e32363a3e"
+    },
+    {
+      "m1": "33383d42474c51565b60656a6f74797e",
+      "m2": "828b949da6afb8c1cad3dce5eef70009",
+      "tempIv": "5b60656a6f74797e828b949da6afb8c1",
+      "tempSecret": "cad3dce5eef7000933383d42474c5156"
+    }
+  ],
+  "buildMirrored": [
+    {
+      "input": "21262b30353a3f44494e53585d62676c",
+      "output": "494e53585d62676c6c67625d58534e49"
+    },
+    {
+      "input": "42484e545a60666c72787e848a90969c",
+      "output": "72787e848a90969c9c96908a847e7872"
+    },
+    {
+      "input": "636a71787f868d949ba2a9b0b7bec5cc",
+      "output": "9ba2a9b0b7bec5ccccc5beb7b0a9a29b"
+    }
+  ],
+  "deriveSessionKeys": [
+    {
+      "decrypted": "313a434c555e677079828b949da6afb8",
+      "mirrored": "79828b949da6afb8b8afa69d948b8279",
+      "tempIv": "41434547494b4d4f51535557595b5d5f",
+      "tempSecret": "515c67727d88939ea9b4bfcad5e0ebf6",
+      "keys": ["2abe19503e6c6205b4fbf43396917409", "98bf6571c4e0058f932a9951564e9e34", "cdbf7c7e8d104102121728c78a342fab", "82dee9e684e25f6d80459a4263cedc13", "cfd574f7e8fb5743f2726915d8c1e575", "5027e3ddd171a7d8f6268a114923761d", "d159fe2239682adbe13e30cbd7b18b86", "1972fa1b99c1475df32e9bf1827f3dc7", "0bdb60ddc68501c317f0d4a2e8e54982", "2601e12c5943597da0d6be2f28cd500d", "823bcf8e844ea0c3a9cddc9e65b631e0", "e73d72e77a2a4f9308ba60e410441982", "7c9cdd0aa161d181ba281cc5520a5e5d", "9c6fb7b9fbcf12b9a1e93d028db7bdc0", "4d2763269d5284bb042753bcb40ba70d", "e5cea231e447ae22af9ac0697f9d4990"]
+    },
+    {
+      "decrypted": "323c46505a646e78828c96a0aab4bec8",
+      "mirrored": "828c96a0aab4bec8c8beb4aaa0968c82",
+      "tempIv": "4144474a4d505356595c5f6265686b6e",
+      "tempSecret": "525d68737e89949faab5c0cbd6e1ecf7",
+      "keys": ["760d3514eecbc633a148afdcd87af22a", "06bdd4e6bb8d2a6c3d160e1acff6242a", "698b2899e6bda2fedc4e0bf3616f8f4a", "c6bb39f40edaea190a4f5c725b984993", "6630b205aeb7698a24cb0628577d6daf", "facd0874f09686d469e879dbb080c38a", "2f2d88b3fe4dafd31f6fe586f7fb219b", "65e5a9abec56a82cd49207243d4c1712", "5042e631718ba8d7eda5c26fc9161c7f", "df493d4492333bef2c632b2806622bea", "44b367293ce3786a734d98f5964d6fea", "d307b93824daf5ac5446bee8791f483b", "cd579fc09aa2b4ff1b9ad22a052803a8", "c32e72f26d6e4e23ec47996a178d78cb", "758a3221da5bdb141bebb2132ddd0d67", "6f734b37d3377ab055fc536973492a87"]
+    },
+    {
+      "decrypted": "333e49545f6a75808b96a1acb7c2cdd8",
+      "mirrored": "8b96a1acb7c2cdd8d8cdc2b7aca1968b",
+      "tempIv": "4145494d5155595d6165696d7175797d",
+      "tempSecret": "535e69747f8a95a0abb6c1ccd7e2edf8",
+      "keys": ["92db6ef1393271a927aec0a345347c79", "d1f93e7ed1a2a3955eddcf6f59697dcc", "bb740534b21ca433c40389f29a2f0500", "8daea89bd709663334668c38f9363dba", "39a5bef7e97ddcee87dfe28a89034ca3", "b0dae02c977a8eadf5bea478de2cf9c4", "65b636b2c1a791f6e86fc83d53492892", "70ed26cf8e83067f770dd74487a3132f", "49a19c714b519b8d79cb9c30b69fc450", "9b92d9cadfdd3d22653e07acd2ad5fd9", "9ec5642800297df1f33edbb9182d8067", "7038ee964ec0fa927cf3c47f360e5b9b", "90686c1e289bb5172e4a43c750cd57e8", "c74af8e33146842aed18b9f13d1506f7", "4daac75f70eb41dc9d2738a10c35f9ce", "7dc872f321488860331f8447ea77d8cf"]
+    }
+  ],
+  "sha512": [
+    {
+      "input": "",
+      "digest": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e"
+    },
+    {
+      "input": "071421",
+      "digest": "b116df4e66c64dc10b0be662f0156eb40a51e338ac05257354916d384255e7cfce2e8f55c2a77f7b40ac93a21a2c934558b0d29e47c92b8c6f6aa74f5c493203"
+    },
+    {
+      "input": "0714212e3b4855626f7c8996a3b0bdcad7e4f1fe0b1825323f4c596673808d9aa7b4c1cedbe8f5020f1c293643505d6a7784919eabb8c5d2dfecf90613202d3a",
+      "digest": "7eda01ea68b298c0eb7f1c46cb9489f7380784b586526d30ba245d4cb610de00b91adc0da900aa61c7ffa69694fab5f13e3e61c633827eb3c5aefd11f4287a19"
+    },
+    {
+      "input": "0714212e3b4855626f7c8996a3b0bdcad7e4f1fe0b1825323f4c596673808d9aa7b4c1cedbe8f5020f1c293643505d6a7784919eabb8c5d2dfecf90613202d3a4754616e7b8895a2afbcc9d6e3f0fd0a1724313e4b5865727f8c99a6b3c0cddae7f4010e1b2835424f5c697683909d",
+      "digest": "c81588f7b29fd580dcb2ca708f2b58717a1dd028a25cb1cdcf3c09290312284d03e2421fb18710f4dc98670ea44d2e6f1f638d8b5e465431c44ed285ae7c11ae"
+    },
+    {
+      "input": "0714212e3b4855626f7c8996a3b0bdcad7e4f1fe0b1825323f4c596673808d9aa7b4c1cedbe8f5020f1c293643505d6a7784919eabb8c5d2dfecf90613202d3a4754616e7b8895a2afbcc9d6e3f0fd0a1724313e4b5865727f8c99a6b3c0cddae7f4010e1b2835424f5c697683909daa",
+      "digest": "6b82e3981ff49bf14b60e0986231f76120ef510efd89c336e1e76086da536e59d357e069971e8fe4c4d8e0e451f364abeae8fe8ca7f92da2dd4640498d46dd7f"
+    },
+    {
+      "input": "0714212e3b4855626f7c8996a3b0bdcad7e4f1fe0b1825323f4c596673808d9aa7b4c1cedbe8f5020f1c293643505d6a7784919eabb8c5d2dfecf90613202d3a4754616e7b8895a2afbcc9d6e3f0fd0a1724313e4b5865727f8c99a6b3c0cddae7f4010e1b2835424f5c697683909daab7c4d1deebf805121f2c394653606d7a8794a1aebbc8d5e2effc091623303d4a5764717e8b98a5b2bfccd9e6f3000d1a2734414e5b6875828f9ca9b6c3d0ddeaf704111e2b3845525f6c798693a0adbac7d4e1eefb081522",
+      "digest": "bcebd6188efb595d59dfae385c83849a3c7badd88672a8aec7da19dfd1f49a7c816f7d27cdac891c20e4e0539cb550fef5cf362f343758cd3747c8570d3ac28d"
+    }
+  ],
+  "aesCbc": [
+    {
+      "key": "101112131415161718191a1b1c1d1e1f",
+      "iv": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+      "plain": "031425364758697a8b9cadbecfe0f102",
+      "cipher": "61aca75e4b8c006ac323611c88782bde",
+      "decryptedAgain": "031425364758697a8b9cadbecfe0f102"
+    },
+    {
+      "key": "101112131415161718191a1b1c1d1e1f",
+      "iv": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+      "plain": "031425364758697a8b9cadbecfe0f102132435465768798a9bacbdcedff00112",
+      "cipher": "61aca75e4b8c006ac323611c88782bde29a6f9ff46368c7701600b48d90a9671",
+      "decryptedAgain": "031425364758697a8b9cadbecfe0f102132435465768798a9bacbdcedff00112"
+    },
+    {
+      "key": "101112131415161718191a1b1c1d1e1f",
+      "iv": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+      "plain": "031425364758697a8b9cadbecfe0f102132435465768798a9bacbdcedff00112233445566778899aabbccddeef00112233445566778899aabbccddeeff102132",
+      "cipher": "61aca75e4b8c006ac323611c88782bde29a6f9ff46368c7701600b48d90a9671689f4bd0e18b271b18fdf46464f6a878423745c6fde5b17fa96880933bd0c195",
+      "decryptedAgain": "031425364758697a8b9cadbecfe0f102132435465768798a9bacbdcedff00112233445566778899aabbccddeef00112233445566778899aabbccddeeff102132"
+    }
+  ],
+  "controlMessage": [
+    {
+      "counterStart": 200,
+      "command": 0,
+      "message": "c8c9ffcb00cd01cfd0d1d2d3d4d5d6d7",
+      "key": "101112131415161718191a1b1c1d1e1f",
+      "iv": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+      "encrypted": "55912aa8774cd3d1c306e0b490997691",
+      "decrypted": "c8c9ffcb00cd01cfd0d1d2d3d4d5d6d7"
+    },
+    {
+      "counterStart": 237,
+      "command": 1,
+      "message": "edeefff001f201f4f5f6f7f8f9fafbfc",
+      "key": "101112131415161718191a1b1c1d1e1f",
+      "iv": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+      "encrypted": "2dfa0744b8ae7f594695075e0d239076",
+      "decrypted": "edeefff001f201f4f5f6f7f8f9fafbfc"
+    },
+    {
+      "counterStart": 18,
+      "command": 2,
+      "message": "1213ff15021701191a1b1c1d1e1f2021",
+      "key": "101112131415161718191a1b1c1d1e1f",
+      "iv": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+      "encrypted": "928862367b1be795b10d825e91b195c2",
+      "decrypted": "1213ff15021701191a1b1c1d1e1f2021"
+    },
+    {
+      "counterStart": 55,
+      "command": 16,
+      "message": "3738ff3a103c013e3f40414243444546",
+      "key": "101112131415161718191a1b1c1d1e1f",
+      "iv": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+      "encrypted": "fa474c27da08264744d06d1052f12846",
+      "decrypted": "3738ff3a103c013e3f40414243444546"
+    },
+    {
+      "counterStart": 92,
+      "command": 21,
+      "message": "5c5dff5f156101636465666768696a6b",
+      "key": "101112131415161718191a1b1c1d1e1f",
+      "iv": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+      "encrypted": "100bc234632ba8e19f93facc5ca78d37",
+      "decrypted": "5c5dff5f156101636465666768696a6b"
+    },
+    {
+      "counterStart": 129,
+      "command": 31,
+      "message": "8182ff841f860188898a8b8c8d8e8f90",
+      "key": "101112131415161718191a1b1c1d1e1f",
+      "iv": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+      "encrypted": "aa2cfb87044bab6b4103b7f36d512bc4",
+      "decrypted": "8182ff841f860188898a8b8c8d8e8f90"
+    },
+    {
+      "counterStart": 166,
+      "command": 255,
+      "message": "a6a7ffa9ffab01adaeafb0b1b2b3b4b5",
+      "key": "101112131415161718191a1b1c1d1e1f",
+      "iv": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+      "encrypted": "d7f2fc0db8ed06a57d64db2c8d070d08",
+      "decrypted": "a6a7ffa9ffab01adaeafb0b1b2b3b4b5"
+    }
+  ],
+  "frame": [
+    {
+      "counterStart": 240,
+      "input": "",
+      "output": "f0f1f2f3f4f5f6f7f8f9fafbfcfdfeff000102030405060708090a0b0c0d0e10",
+      "counterAfter": 15,
+      "unframed": ""
+    },
+    {
+      "counterStart": 13,
+      "input": "60",
+      "output": "0d0e0f101112131415161718191a1b1c601d1e1f202122232425262728292a0f",
+      "counterAfter": 43,
+      "unframed": "60"
+    },
+    {
+      "counterStart": 42,
+      "input": "60656a6f74797e83888d92979ca1a6",
+      "output": "2a2b2c2d2e2f3031323334353637383960656a6f74797e83888d92979ca1a601",
+      "counterAfter": 58,
+      "unframed": "60656a6f74797e83888d92979ca1a6"
+    },
+    {
+      "counterStart": 71,
+      "input": "60656a6f74797e83888d92979ca1a6ab",
+      "output": "4748494a4b4c4d4e4f5051525354555660656a6f74797e83888d92979ca1a6ab5758595a5b5c5d5e5f60616263646510",
+      "counterAfter": 102,
+      "unframed": "60656a6f74797e83888d92979ca1a6ab"
+    },
+    {
+      "counterStart": 100,
+      "input": "60656a6f74797e83888d92979ca1a6abb0",
+      "output": "6465666768696a6b6c6d6e6f7071727360656a6f74797e83888d92979ca1a6abb07475767778797a7b7c7d7e7f80810f",
+      "counterAfter": 130,
+      "unframed": "60656a6f74797e83888d92979ca1a6abb0"
+    },
+    {
+      "counterStart": 129,
+      "input": "60656a6f74797e83888d92979ca1a6abb0b5babfc4c9ced3d8dde2e7ecf1f6",
+      "output": "8182838485868788898a8b8c8d8e8f9060656a6f74797e83888d92979ca1a6abb0b5babfc4c9ced3d8dde2e7ecf1f601",
+      "counterAfter": 145,
+      "unframed": "60656a6f74797e83888d92979ca1a6abb0b5babfc4c9ced3d8dde2e7ecf1f6"
+    },
+    {
+      "counterStart": 158,
+      "input": "60656a6f74797e83888d92979ca1a6abb0b5babfc4c9ced3d8dde2e7ecf1f6fb",
+      "output": "9e9fa0a1a2a3a4a5a6a7a8a9aaabacad60656a6f74797e83888d92979ca1a6abb0b5babfc4c9ced3d8dde2e7ecf1f6fbaeafb0b1b2b3b4b5b6b7b8b9babbbc10",
+      "counterAfter": 189,
+      "unframed": "60656a6f74797e83888d92979ca1a6abb0b5babfc4c9ced3d8dde2e7ecf1f6fb"
+    },
+    {
+      "counterStart": 187,
+      "input": "60656a6f74797e83888d92979ca1a6abb0b5babfc4c9ced3d8dde2e7ecf1f6fb00",
+      "output": "bbbcbdbebfc0c1c2c3c4c5c6c7c8c9ca60656a6f74797e83888d92979ca1a6abb0b5babfc4c9ced3d8dde2e7ecf1f6fb00cbcccdcecfd0d1d2d3d4d5d6d7d80f",
+      "counterAfter": 217,
+      "unframed": "60656a6f74797e83888d92979ca1a6abb0b5babfc4c9ced3d8dde2e7ecf1f6fb00"
+    },
+    {
+      "counterStart": 216,
+      "input": "60656a6f74797e83888d92979ca1a6abb0b5babfc4c9ced3d8dde2e7ecf1f6fb00050a0f14191e23282d32373c4146",
+      "output": "d8d9dadbdcdddedfe0e1e2e3e4e5e6e760656a6f74797e83888d92979ca1a6abb0b5babfc4c9ced3d8dde2e7ecf1f6fb00050a0f14191e23282d32373c414601",
+      "counterAfter": 232,
+      "unframed": "60656a6f74797e83888d92979ca1a6abb0b5babfc4c9ced3d8dde2e7ecf1f6fb00050a0f14191e23282d32373c4146"
+    }
+  ],
+  "unframe": [
+    {
+      "input": "000102030405060708090a0b0c0d0e0f05",
+      "output": ""
+    },
+    {
+      "input": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e04",
+      "output": "101112131415161718191a1b"
+    },
+    {
+      "input": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e10",
+      "output": ""
+    },
+    {
+      "input": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e00",
+      "output": "101112131415161718191a1b1c1d1e00"
+    },
+    {
+      "input": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1ec8",
+      "output": ""
+    },
+    {
+      "input": "000102030405060708090a0b0c0d0e0f",
+      "output": ""
+    },
+    {
+      "input": "",
+      "output": ""
+    }
+  ],
+  "encryptData": [
+    {
+      "counterStart": 5,
+      "payload": "",
+      "encrypted": "269296f8f3a2bb0235793f120d6be5242c7dadbe54302173ea9ebb5fbfd542ae",
+      "decrypted": ""
+    },
+    {
+      "counterStart": 66,
+      "payload": "33",
+      "encrypted": "c8c4c4cccc27dd0321083520aee4d9f03d3972d0b848b6a01bf45a9932152032",
+      "decrypted": "33"
+    },
+    {
+      "counterStart": 127,
+      "payload": "3336",
+      "encrypted": "4a102493f4240d1c1049a5e0898c832813f554ede5c92e46145f5ba68b8ac913",
+      "decrypted": "3336"
+    },
+    {
+      "counterStart": 188,
+      "payload": "3336393c3f4245484b4e5154575a5d",
+      "encrypted": "1b82162ea44e41c496dd9652808cecff7442a52ccc205b88b3356c66881a15d6",
+      "decrypted": "3336393c3f4245484b4e5154575a5d"
+    },
+    {
+      "counterStart": 249,
+      "payload": "3336393c3f4245484b4e5154575a5d60",
+      "encrypted": "2092996d57b2dfd4a75af93d781a4684f0851b950e3eed909ff5bb3df888a9b3e22bb744289fa16b74d5882230d64ebf",
+      "decrypted": "3336393c3f4245484b4e5154575a5d60"
+    },
+    {
+      "counterStart": 54,
+      "payload": "3336393c3f4245484b4e5154575a5d6063",
+      "encrypted": "13013873f5d2bdadf0c0404acb5329598d6c1bcd7afd9d03baf63907e19d000fb18775259363c61d07c407bfd6d71552",
+      "decrypted": "3336393c3f4245484b4e5154575a5d6063"
+    },
+    {
+      "counterStart": 115,
+      "payload": "3336393c3f4245484b4e5154575a5d606366696c6f7275787b7e8184878a8d909396999c9fa2a5a8",
+      "encrypted": "a118d5e65077df9feed37ad6664b34031d94562b8e65c7bd331bf274d5e2f9a92aca13419bc2680ead1dda40ee5c6fa490a833ac3cd67ff158a9fe41737e3c5d",
+      "decrypted": "3336393c3f4245484b4e5154575a5d606366696c6f7275787b7e8184878a8d909396999c9fa2a5a8"
+    }
+  ],
+  "elipse": [
+    {
+      "text": [],
+      "max": 1,
+      "output": []
+    },
+    {
+      "text": [97],
+      "max": 1,
+      "output": [97]
+    },
+    {
+      "text": [97, 98],
+      "max": 1,
+      "output": [97]
+    },
+    {
+      "text": [97, 98, 99],
+      "max": 1,
+      "output": [97]
+    },
+    {
+      "text": [97, 98, 99, 100],
+      "max": 1,
+      "output": [97]
+    },
+    {
+      "text": [97, 98, 99, 100, 101],
+      "max": 1,
+      "output": [97]
+    },
+    {
+      "text": [49, 50, 51, 52, 53, 54, 55, 56],
+      "max": 1,
+      "output": [49]
+    },
+    {
+      "text": [49, 50, 51, 52, 53, 54, 55, 56, 57],
+      "max": 1,
+      "output": [49]
+    },
+    {
+      "text": [72, 101, 97, 100, 32, 116, 111, 119, 97, 114, 100, 115, 32, 49, 115, 116, 32, 67, 114, 111, 115, 115, 32, 82, 100],
+      "max": 1,
+      "output": [72]
+    },
+    {
+      "text": [99, 97, 102, 233, 32, 97, 117, 32, 108, 97, 105, 116],
+      "max": 1,
+      "output": [99]
+    },
+    {
+      "text": [97, 98, 99, 100, 55357, 56832, 120, 121, 122],
+      "max": 1,
+      "output": [97]
+    },
+    {
+      "text": [97, 98, 99, 55357, 56832, 120, 121, 122, 119],
+      "max": 1,
+      "output": [97]
+    },
+    {
+      "text": [97, 98, 55357, 56832, 55357, 56832, 55357, 56832, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57],
+      "max": 1,
+      "output": [97]
+    },
+    {
+      "text": [2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354],
+      "max": 1,
+      "output": [2325]
+    },
+    {
+      "text": [32],
+      "max": 1,
+      "output": [32]
+    },
+    {
+      "text": [32, 32, 32],
+      "max": 1,
+      "output": [32]
+    },
+    {
+      "text": [120, 56320, 121],
+      "max": 1,
+      "output": [120]
+    },
+    {
+      "text": [55357, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112],
+      "max": 1,
+      "output": [55357]
+    },
+    {
+      "text": [],
+      "max": 2,
+      "output": []
+    },
+    {
+      "text": [97],
+      "max": 2,
+      "output": [97]
+    },
+    {
+      "text": [97, 98],
+      "max": 2,
+      "output": [97, 98]
+    },
+    {
+      "text": [97, 98, 99],
+      "max": 2,
+      "output": [97, 98]
+    },
+    {
+      "text": [97, 98, 99, 100],
+      "max": 2,
+      "output": [97, 98]
+    },
+    {
+      "text": [97, 98, 99, 100, 101],
+      "max": 2,
+      "output": [97, 98]
+    },
+    {
+      "text": [49, 50, 51, 52, 53, 54, 55, 56],
+      "max": 2,
+      "output": [49, 50]
+    },
+    {
+      "text": [49, 50, 51, 52, 53, 54, 55, 56, 57],
+      "max": 2,
+      "output": [49, 50]
+    },
+    {
+      "text": [72, 101, 97, 100, 32, 116, 111, 119, 97, 114, 100, 115, 32, 49, 115, 116, 32, 67, 114, 111, 115, 115, 32, 82, 100],
+      "max": 2,
+      "output": [72, 101]
+    },
+    {
+      "text": [99, 97, 102, 233, 32, 97, 117, 32, 108, 97, 105, 116],
+      "max": 2,
+      "output": [99, 97]
+    },
+    {
+      "text": [97, 98, 99, 100, 55357, 56832, 120, 121, 122],
+      "max": 2,
+      "output": [97, 98]
+    },
+    {
+      "text": [97, 98, 99, 55357, 56832, 120, 121, 122, 119],
+      "max": 2,
+      "output": [97, 98]
+    },
+    {
+      "text": [97, 98, 55357, 56832, 55357, 56832, 55357, 56832, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57],
+      "max": 2,
+      "output": [97, 98]
+    },
+    {
+      "text": [2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354],
+      "max": 2,
+      "output": [2325, 2375]
+    },
+    {
+      "text": [32],
+      "max": 2,
+      "output": [32]
+    },
+    {
+      "text": [32, 32, 32],
+      "max": 2,
+      "output": [32, 32]
+    },
+    {
+      "text": [120, 56320, 121],
+      "max": 2,
+      "output": [120, 56320]
+    },
+    {
+      "text": [55357, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112],
+      "max": 2,
+      "output": [55357, 97]
+    },
+    {
+      "text": [],
+      "max": 3,
+      "output": []
+    },
+    {
+      "text": [97],
+      "max": 3,
+      "output": [97]
+    },
+    {
+      "text": [97, 98],
+      "max": 3,
+      "output": [97, 98]
+    },
+    {
+      "text": [97, 98, 99],
+      "max": 3,
+      "output": [97, 98, 99]
+    },
+    {
+      "text": [97, 98, 99, 100],
+      "max": 3,
+      "output": [97, 98, 99]
+    },
+    {
+      "text": [97, 98, 99, 100, 101],
+      "max": 3,
+      "output": [97, 98, 99]
+    },
+    {
+      "text": [49, 50, 51, 52, 53, 54, 55, 56],
+      "max": 3,
+      "output": [49, 50, 51]
+    },
+    {
+      "text": [49, 50, 51, 52, 53, 54, 55, 56, 57],
+      "max": 3,
+      "output": [49, 50, 51]
+    },
+    {
+      "text": [72, 101, 97, 100, 32, 116, 111, 119, 97, 114, 100, 115, 32, 49, 115, 116, 32, 67, 114, 111, 115, 115, 32, 82, 100],
+      "max": 3,
+      "output": [72, 101, 97]
+    },
+    {
+      "text": [99, 97, 102, 233, 32, 97, 117, 32, 108, 97, 105, 116],
+      "max": 3,
+      "output": [99, 97, 102]
+    },
+    {
+      "text": [97, 98, 99, 100, 55357, 56832, 120, 121, 122],
+      "max": 3,
+      "output": [97, 98, 99]
+    },
+    {
+      "text": [97, 98, 99, 55357, 56832, 120, 121, 122, 119],
+      "max": 3,
+      "output": [97, 98, 99]
+    },
+    {
+      "text": [97, 98, 55357, 56832, 55357, 56832, 55357, 56832, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57],
+      "max": 3,
+      "output": [97, 98, 55357]
+    },
+    {
+      "text": [2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354],
+      "max": 3,
+      "output": [2325, 2375, 2354]
+    },
+    {
+      "text": [32],
+      "max": 3,
+      "output": [32]
+    },
+    {
+      "text": [32, 32, 32],
+      "max": 3,
+      "output": [32, 32, 32]
+    },
+    {
+      "text": [120, 56320, 121],
+      "max": 3,
+      "output": [120, 56320, 121]
+    },
+    {
+      "text": [55357, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112],
+      "max": 3,
+      "output": [55357, 97, 98]
+    },
+    {
+      "text": [],
+      "max": 4,
+      "output": []
+    },
+    {
+      "text": [97],
+      "max": 4,
+      "output": [97]
+    },
+    {
+      "text": [97, 98],
+      "max": 4,
+      "output": [97, 98]
+    },
+    {
+      "text": [97, 98, 99],
+      "max": 4,
+      "output": [97, 98, 99]
+    },
+    {
+      "text": [97, 98, 99, 100],
+      "max": 4,
+      "output": [97, 98, 99, 100]
+    },
+    {
+      "text": [97, 98, 99, 100, 101],
+      "max": 4,
+      "output": [97, 46, 46, 46]
+    },
+    {
+      "text": [49, 50, 51, 52, 53, 54, 55, 56],
+      "max": 4,
+      "output": [49, 46, 46, 46]
+    },
+    {
+      "text": [49, 50, 51, 52, 53, 54, 55, 56, 57],
+      "max": 4,
+      "output": [49, 46, 46, 46]
+    },
+    {
+      "text": [72, 101, 97, 100, 32, 116, 111, 119, 97, 114, 100, 115, 32, 49, 115, 116, 32, 67, 114, 111, 115, 115, 32, 82, 100],
+      "max": 4,
+      "output": [72, 46, 46, 46]
+    },
+    {
+      "text": [99, 97, 102, 233, 32, 97, 117, 32, 108, 97, 105, 116],
+      "max": 4,
+      "output": [99, 46, 46, 46]
+    },
+    {
+      "text": [97, 98, 99, 100, 55357, 56832, 120, 121, 122],
+      "max": 4,
+      "output": [97, 46, 46, 46]
+    },
+    {
+      "text": [97, 98, 99, 55357, 56832, 120, 121, 122, 119],
+      "max": 4,
+      "output": [97, 46, 46, 46]
+    },
+    {
+      "text": [97, 98, 55357, 56832, 55357, 56832, 55357, 56832, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57],
+      "max": 4,
+      "output": [97, 46, 46, 46]
+    },
+    {
+      "text": [2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354],
+      "max": 4,
+      "output": [2325, 46, 46, 46]
+    },
+    {
+      "text": [32],
+      "max": 4,
+      "output": [32]
+    },
+    {
+      "text": [32, 32, 32],
+      "max": 4,
+      "output": [32, 32, 32]
+    },
+    {
+      "text": [120, 56320, 121],
+      "max": 4,
+      "output": [120, 56320, 121]
+    },
+    {
+      "text": [55357, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112],
+      "max": 4,
+      "output": [55357, 46, 46, 46]
+    },
+    {
+      "text": [],
+      "max": 5,
+      "output": []
+    },
+    {
+      "text": [97],
+      "max": 5,
+      "output": [97]
+    },
+    {
+      "text": [97, 98],
+      "max": 5,
+      "output": [97, 98]
+    },
+    {
+      "text": [97, 98, 99],
+      "max": 5,
+      "output": [97, 98, 99]
+    },
+    {
+      "text": [97, 98, 99, 100],
+      "max": 5,
+      "output": [97, 98, 99, 100]
+    },
+    {
+      "text": [97, 98, 99, 100, 101],
+      "max": 5,
+      "output": [97, 98, 99, 100, 101]
+    },
+    {
+      "text": [49, 50, 51, 52, 53, 54, 55, 56],
+      "max": 5,
+      "output": [49, 50, 46, 46, 46]
+    },
+    {
+      "text": [49, 50, 51, 52, 53, 54, 55, 56, 57],
+      "max": 5,
+      "output": [49, 50, 46, 46, 46]
+    },
+    {
+      "text": [72, 101, 97, 100, 32, 116, 111, 119, 97, 114, 100, 115, 32, 49, 115, 116, 32, 67, 114, 111, 115, 115, 32, 82, 100],
+      "max": 5,
+      "output": [72, 101, 46, 46, 46]
+    },
+    {
+      "text": [99, 97, 102, 233, 32, 97, 117, 32, 108, 97, 105, 116],
+      "max": 5,
+      "output": [99, 97, 46, 46, 46]
+    },
+    {
+      "text": [97, 98, 99, 100, 55357, 56832, 120, 121, 122],
+      "max": 5,
+      "output": [97, 98, 46, 46, 46]
+    },
+    {
+      "text": [97, 98, 99, 55357, 56832, 120, 121, 122, 119],
+      "max": 5,
+      "output": [97, 98, 46, 46, 46]
+    },
+    {
+      "text": [97, 98, 55357, 56832, 55357, 56832, 55357, 56832, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57],
+      "max": 5,
+      "output": [97, 98, 46, 46, 46]
+    },
+    {
+      "text": [2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354],
+      "max": 5,
+      "output": [2325, 2375, 46, 46, 46]
+    },
+    {
+      "text": [32],
+      "max": 5,
+      "output": [32]
+    },
+    {
+      "text": [32, 32, 32],
+      "max": 5,
+      "output": [32, 32, 32]
+    },
+    {
+      "text": [120, 56320, 121],
+      "max": 5,
+      "output": [120, 56320, 121]
+    },
+    {
+      "text": [55357, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112],
+      "max": 5,
+      "output": [55357, 97, 46, 46, 46]
+    },
+    {
+      "text": [],
+      "max": 8,
+      "output": []
+    },
+    {
+      "text": [97],
+      "max": 8,
+      "output": [97]
+    },
+    {
+      "text": [97, 98],
+      "max": 8,
+      "output": [97, 98]
+    },
+    {
+      "text": [97, 98, 99],
+      "max": 8,
+      "output": [97, 98, 99]
+    },
+    {
+      "text": [97, 98, 99, 100],
+      "max": 8,
+      "output": [97, 98, 99, 100]
+    },
+    {
+      "text": [97, 98, 99, 100, 101],
+      "max": 8,
+      "output": [97, 98, 99, 100, 101]
+    },
+    {
+      "text": [49, 50, 51, 52, 53, 54, 55, 56],
+      "max": 8,
+      "output": [49, 50, 51, 52, 53, 54, 55, 56]
+    },
+    {
+      "text": [49, 50, 51, 52, 53, 54, 55, 56, 57],
+      "max": 8,
+      "output": [49, 50, 51, 52, 53, 46, 46, 46]
+    },
+    {
+      "text": [72, 101, 97, 100, 32, 116, 111, 119, 97, 114, 100, 115, 32, 49, 115, 116, 32, 67, 114, 111, 115, 115, 32, 82, 100],
+      "max": 8,
+      "output": [72, 101, 97, 100, 32, 46, 46, 46]
+    },
+    {
+      "text": [99, 97, 102, 233, 32, 97, 117, 32, 108, 97, 105, 116],
+      "max": 8,
+      "output": [99, 97, 102, 233, 32, 46, 46, 46]
+    },
+    {
+      "text": [97, 98, 99, 100, 55357, 56832, 120, 121, 122],
+      "max": 8,
+      "output": [97, 98, 99, 100, 55357, 46, 46, 46]
+    },
+    {
+      "text": [97, 98, 99, 55357, 56832, 120, 121, 122, 119],
+      "max": 8,
+      "output": [97, 98, 99, 55357, 56832, 46, 46, 46]
+    },
+    {
+      "text": [97, 98, 55357, 56832, 55357, 56832, 55357, 56832, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57],
+      "max": 8,
+      "output": [97, 98, 55357, 56832, 55357, 46, 46, 46]
+    },
+    {
+      "text": [2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354],
+      "max": 8,
+      "output": [2325, 2375, 2354, 2325, 2375, 46, 46, 46]
+    },
+    {
+      "text": [32],
+      "max": 8,
+      "output": [32]
+    },
+    {
+      "text": [32, 32, 32],
+      "max": 8,
+      "output": [32, 32, 32]
+    },
+    {
+      "text": [120, 56320, 121],
+      "max": 8,
+      "output": [120, 56320, 121]
+    },
+    {
+      "text": [55357, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112],
+      "max": 8,
+      "output": [55357, 97, 98, 99, 100, 46, 46, 46]
+    },
+    {
+      "text": [],
+      "max": 16,
+      "output": []
+    },
+    {
+      "text": [97],
+      "max": 16,
+      "output": [97]
+    },
+    {
+      "text": [97, 98],
+      "max": 16,
+      "output": [97, 98]
+    },
+    {
+      "text": [97, 98, 99],
+      "max": 16,
+      "output": [97, 98, 99]
+    },
+    {
+      "text": [97, 98, 99, 100],
+      "max": 16,
+      "output": [97, 98, 99, 100]
+    },
+    {
+      "text": [97, 98, 99, 100, 101],
+      "max": 16,
+      "output": [97, 98, 99, 100, 101]
+    },
+    {
+      "text": [49, 50, 51, 52, 53, 54, 55, 56],
+      "max": 16,
+      "output": [49, 50, 51, 52, 53, 54, 55, 56]
+    },
+    {
+      "text": [49, 50, 51, 52, 53, 54, 55, 56, 57],
+      "max": 16,
+      "output": [49, 50, 51, 52, 53, 54, 55, 56, 57]
+    },
+    {
+      "text": [72, 101, 97, 100, 32, 116, 111, 119, 97, 114, 100, 115, 32, 49, 115, 116, 32, 67, 114, 111, 115, 115, 32, 82, 100],
+      "max": 16,
+      "output": [72, 101, 97, 100, 32, 116, 111, 119, 97, 114, 100, 115, 32, 46, 46, 46]
+    },
+    {
+      "text": [99, 97, 102, 233, 32, 97, 117, 32, 108, 97, 105, 116],
+      "max": 16,
+      "output": [99, 97, 102, 233, 32, 97, 117, 32, 108, 97, 105, 116]
+    },
+    {
+      "text": [97, 98, 99, 100, 55357, 56832, 120, 121, 122],
+      "max": 16,
+      "output": [97, 98, 99, 100, 55357, 56832, 120, 121, 122]
+    },
+    {
+      "text": [97, 98, 99, 55357, 56832, 120, 121, 122, 119],
+      "max": 16,
+      "output": [97, 98, 99, 55357, 56832, 120, 121, 122, 119]
+    },
+    {
+      "text": [97, 98, 55357, 56832, 55357, 56832, 55357, 56832, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57],
+      "max": 16,
+      "output": [97, 98, 55357, 56832, 55357, 56832, 55357, 56832, 99, 100, 101, 102, 103, 46, 46, 46]
+    },
+    {
+      "text": [2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354],
+      "max": 16,
+      "output": [2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354]
+    },
+    {
+      "text": [32],
+      "max": 16,
+      "output": [32]
+    },
+    {
+      "text": [32, 32, 32],
+      "max": 16,
+      "output": [32, 32, 32]
+    },
+    {
+      "text": [120, 56320, 121],
+      "max": 16,
+      "output": [120, 56320, 121]
+    },
+    {
+      "text": [55357, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112],
+      "max": 16,
+      "output": [55357, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 46, 46, 46]
+    },
+    {
+      "text": [],
+      "max": 32,
+      "output": []
+    },
+    {
+      "text": [97],
+      "max": 32,
+      "output": [97]
+    },
+    {
+      "text": [97, 98],
+      "max": 32,
+      "output": [97, 98]
+    },
+    {
+      "text": [97, 98, 99],
+      "max": 32,
+      "output": [97, 98, 99]
+    },
+    {
+      "text": [97, 98, 99, 100],
+      "max": 32,
+      "output": [97, 98, 99, 100]
+    },
+    {
+      "text": [97, 98, 99, 100, 101],
+      "max": 32,
+      "output": [97, 98, 99, 100, 101]
+    },
+    {
+      "text": [49, 50, 51, 52, 53, 54, 55, 56],
+      "max": 32,
+      "output": [49, 50, 51, 52, 53, 54, 55, 56]
+    },
+    {
+      "text": [49, 50, 51, 52, 53, 54, 55, 56, 57],
+      "max": 32,
+      "output": [49, 50, 51, 52, 53, 54, 55, 56, 57]
+    },
+    {
+      "text": [72, 101, 97, 100, 32, 116, 111, 119, 97, 114, 100, 115, 32, 49, 115, 116, 32, 67, 114, 111, 115, 115, 32, 82, 100],
+      "max": 32,
+      "output": [72, 101, 97, 100, 32, 116, 111, 119, 97, 114, 100, 115, 32, 49, 115, 116, 32, 67, 114, 111, 115, 115, 32, 82, 100]
+    },
+    {
+      "text": [99, 97, 102, 233, 32, 97, 117, 32, 108, 97, 105, 116],
+      "max": 32,
+      "output": [99, 97, 102, 233, 32, 97, 117, 32, 108, 97, 105, 116]
+    },
+    {
+      "text": [97, 98, 99, 100, 55357, 56832, 120, 121, 122],
+      "max": 32,
+      "output": [97, 98, 99, 100, 55357, 56832, 120, 121, 122]
+    },
+    {
+      "text": [97, 98, 99, 55357, 56832, 120, 121, 122, 119],
+      "max": 32,
+      "output": [97, 98, 99, 55357, 56832, 120, 121, 122, 119]
+    },
+    {
+      "text": [97, 98, 55357, 56832, 55357, 56832, 55357, 56832, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57],
+      "max": 32,
+      "output": [97, 98, 55357, 56832, 55357, 56832, 55357, 56832, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 46, 46, 46]
+    },
+    {
+      "text": [2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354],
+      "max": 32,
+      "output": [2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354]
+    },
+    {
+      "text": [32],
+      "max": 32,
+      "output": [32]
+    },
+    {
+      "text": [32, 32, 32],
+      "max": 32,
+      "output": [32, 32, 32]
+    },
+    {
+      "text": [120, 56320, 121],
+      "max": 32,
+      "output": [120, 56320, 121]
+    },
+    {
+      "text": [55357, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112],
+      "max": 32,
+      "output": [55357, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112]
+    }
+  ],
+  "payloads": [
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 0,
+        "name": "UNKNOWN",
+        "visibility": 3
+      },
+      "counterStart": 11,
+      "plaintext": "0300",
+      "encrypted": "f6332b273c041088cc13c43cec6d5784ec9fdf2e99f285a0a0a6d84478a95d65"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 1,
+        "name": "UNDEFINED",
+        "visibility": 3
+      },
+      "counterStart": 34,
+      "plaintext": "0301",
+      "encrypted": "05a47730e97cd8632d772763fe6b39a6e020f5b7ad33371cb2e1c35ce6fe5817"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 2,
+        "name": "GO_STRAIGHT",
+        "visibility": 3
+      },
+      "counterStart": 57,
+      "plaintext": "0302",
+      "encrypted": "ea99a2e4cd1c0ddcf05d2db3eeaed9590e16263d4f474ccffba875f78fdfccce"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 3,
+        "name": "UTURN_RIGHT",
+        "visibility": 3
+      },
+      "counterStart": 80,
+      "plaintext": "0303",
+      "encrypted": "45b77c9b85b919865ea6b67b3095b6bb7c424a119029abfb8d0ba18e796b8236"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 4,
+        "name": "UTURN_LEFT",
+        "visibility": 3
+      },
+      "counterStart": 103,
+      "plaintext": "0304",
+      "encrypted": "b08c1d0bcbe78fa82526efa5523b2c0aae6b806b0b834b3f8bc8ce4cd09a7a05"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 5,
+        "name": "KEEP_RIGHT",
+        "visibility": 3
+      },
+      "counterStart": 126,
+      "plaintext": "0305",
+      "encrypted": "25a04a32c8d764ec7aa42af3eb2515367bbc847be198e7e4da2f83b28cbfa4c8"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 6,
+        "name": "LIGHT_RIGHT",
+        "visibility": 3
+      },
+      "counterStart": 149,
+      "plaintext": "0306",
+      "encrypted": "c01ebca5df8570fd4e47fd13eb6a60de62febb5b2f9f8189daf3926b0833d249"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 7,
+        "name": "QUITE_RIGHT",
+        "visibility": 3
+      },
+      "counterStart": 172,
+      "plaintext": "0307",
+      "encrypted": "977883a7373e84ce5b5c49fb15bbcabc86d4066d244efe6fc6ea4b053d58d269"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 8,
+        "name": "HEAVY_RIGHT",
+        "visibility": 3
+      },
+      "counterStart": 195,
+      "plaintext": "0308",
+      "encrypted": "05f77a0d72a66281ce10f721a226e4a809d831c2cf87125d012dfc0f91ba002f"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 9,
+        "name": "KEEP_MIDDLE",
+        "visibility": 3
+      },
+      "counterStart": 218,
+      "plaintext": "0309",
+      "encrypted": "9f9d8cfd078af05839125cae27ecb7278abaf47d957116002ff56f86cb9cea0d"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 10,
+        "name": "KEEP_LEFT",
+        "visibility": 3
+      },
+      "counterStart": 241,
+      "plaintext": "030a",
+      "encrypted": "a23e789f62d143faba894b6cf1d42d2ddaacf151a89740091675b3d61452006e"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 11,
+        "name": "LIGHT_LEFT",
+        "visibility": 3
+      },
+      "counterStart": 8,
+      "plaintext": "030b",
+      "encrypted": "da8702bf7f8c5f1277327bd1fb4fc1374a1d39bebed0487bfe9d9d2188f0c9c9"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 12,
+        "name": "QUITE_LEFT",
+        "visibility": 3
+      },
+      "counterStart": 31,
+      "plaintext": "030c",
+      "encrypted": "6721bb0a8aa78af66b33717b39d83c7709c034b9e10d8e765ab5d640d5644c14"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 13,
+        "name": "HEAVY_LEFT",
+        "visibility": 3
+      },
+      "counterStart": 54,
+      "plaintext": "030d",
+      "encrypted": "13013873f5d2bdadf0c0404acb532959b114c1eee2bc073fe07bc71a98188e8c"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 14,
+        "name": "ENTER_HIGHWAY_RIGHT_LANE",
+        "visibility": 3
+      },
+      "counterStart": 77,
+      "plaintext": "030e",
+      "encrypted": "213792078a7bb665d7b9d2bc31c219cc907b28971ebe9e627510830db912086a"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 15,
+        "name": "ENTER_HIGHWAY_LEFT_LANE",
+        "visibility": 3
+      },
+      "counterStart": 100,
+      "plaintext": "030f",
+      "encrypted": "0088c39140c5bfad1ab6ef2614a1a69e2149b20ba5da45f9352f821d66a40c38"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 16,
+        "name": "LEAVE_HIGHWAY_RIGHT_LANE",
+        "visibility": 3
+      },
+      "counterStart": 123,
+      "plaintext": "0310",
+      "encrypted": "a22154f2fc2ba793b1a144315bed16a8c9623be9ef7b0d5f0664f374df559a23"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 17,
+        "name": "LEAVE_HIGHWAY_LEFT_LANE",
+        "visibility": 3
+      },
+      "counterStart": 146,
+      "plaintext": "0311",
+      "encrypted": "04da12a2176da8906e43128ee338ab4bde163ec4782567867dfa293a92c6aa90"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 18,
+        "name": "HIGHWAY_KEEP_RIGHT",
+        "visibility": 3
+      },
+      "counterStart": 169,
+      "plaintext": "0312",
+      "encrypted": "833f9788a8f028c14fe696341611c57d2564006586d67faa8243c54c5985a5cb"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 19,
+        "name": "HIGHWAY_KEEP_LEFT",
+        "visibility": 3
+      },
+      "counterStart": 192,
+      "plaintext": "0313",
+      "encrypted": "4a8c4a1004e4144a079da4a410e513b54076f3a97a64b20079d71d39db047684"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 20,
+        "name": "START",
+        "visibility": 3
+      },
+      "counterStart": 215,
+      "plaintext": "0314",
+      "encrypted": "342e537c8dcdc895980c1b85d5f50d1f8cfa610575c3c7b987fbcff99b7b9b4b"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 21,
+        "name": "END",
+        "visibility": 3
+      },
+      "counterStart": 238,
+      "plaintext": "0315",
+      "encrypted": "64f2e9d41195acb36a8bbfbd2dd63477bfe121abfefb28a1d76cd4ff2a9f0092"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 22,
+        "name": "FERRY",
+        "visibility": 3
+      },
+      "counterStart": 5,
+      "plaintext": "0316",
+      "encrypted": "269296f8f3a2bb0235793f120d6be52463f493812b9452cb26c53f37bea24f33"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 23,
+        "name": "PASS_STATION",
+        "visibility": 3
+      },
+      "counterStart": 28,
+      "plaintext": "0317",
+      "encrypted": "25298141b344e90d981ae20b7fc70a98137d50d1c93497b04c45fdd5dd963d7b"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 24,
+        "name": "HEAD_TO",
+        "visibility": 3
+      },
+      "counterStart": 51,
+      "plaintext": "0318",
+      "encrypted": "aca97929b563b99e34b76426a11f342251221a16877a1b2f011ce90a874fa505"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 25,
+        "name": "CHANGE_LINE",
+        "visibility": 3
+      },
+      "counterStart": 74,
+      "plaintext": "0319",
+      "encrypted": "838cc2dd2d81b6c28bd0677fc67044b0bc57d806a6476bdb25ab2c6b7b2f2986"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 26,
+        "name": "RAB_SECT_1_RH",
+        "visibility": 3
+      },
+      "counterStart": 97,
+      "plaintext": "031a",
+      "encrypted": "7bab98e90b0cfc0588807dc42b2b943d7d5c64fa2cb40f670e20a6f82348acc0"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 27,
+        "name": "RAB_SECT_2_RH",
+        "visibility": 3
+      },
+      "counterStart": 120,
+      "plaintext": "031b",
+      "encrypted": "5ac324c21f15d48e98f82870a8cd4cd00c5348ca4092094b3a5d77b78754dcdb"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 28,
+        "name": "RAB_SECT_3_RH",
+        "visibility": 3
+      },
+      "counterStart": 143,
+      "plaintext": "031c",
+      "encrypted": "2059a96c83ee4b477e5396e79b677abd437063ea04d383f165ae76259bf253c6"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 29,
+        "name": "RAB_SECT_4_RH",
+        "visibility": 3
+      },
+      "counterStart": 166,
+      "plaintext": "031d",
+      "encrypted": "77f46cae8cb495fe668abe2a9fbae2c0a06ad15e53c4e815e8ee19e7cae51588"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 30,
+        "name": "RAB_SECT_5_RH",
+        "visibility": 3
+      },
+      "counterStart": 189,
+      "plaintext": "031e",
+      "encrypted": "3436d88fcfdae77a608680477928ae67c16eca5f9a661a5ef15d061f2e9b6ab9"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 31,
+        "name": "RAB_SECT_6_RH",
+        "visibility": 3
+      },
+      "counterStart": 212,
+      "plaintext": "031f",
+      "encrypted": "f55fb0be5b6375e4e92825d9969b84ba936db45547374d97f76c146f9a22c566"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 32,
+        "name": "RAB_SECT_7_RH",
+        "visibility": 3
+      },
+      "counterStart": 235,
+      "plaintext": "0320",
+      "encrypted": "34519a1895cdd449141a6fe41ee4193a4c52bdd26a9b5dd1a07316e1fb5a2032"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 33,
+        "name": "RAB_SECT_8_RH",
+        "visibility": 3
+      },
+      "counterStart": 2,
+      "plaintext": "0321",
+      "encrypted": "c1ff306eaf7d6ae6ad40ef4fe7793d6164582fed47e050542ebaa14ce10545ec"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 34,
+        "name": "RAB_SECT_9_RH",
+        "visibility": 3
+      },
+      "counterStart": 25,
+      "plaintext": "0322",
+      "encrypted": "682ec8cba86738ef6a6712026abf8dde84078f3e8ab6659935f59dfff7431260"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 35,
+        "name": "RAB_SECT_10_RH",
+        "visibility": 3
+      },
+      "counterStart": 48,
+      "plaintext": "0323",
+      "encrypted": "f7323b5c1dc257557db0c7476be238a05d99295e887be6c84c89ec6ecaa814ae"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 36,
+        "name": "RAB_SECT_11_RH",
+        "visibility": 3
+      },
+      "counterStart": 71,
+      "plaintext": "0324",
+      "encrypted": "067c18eee81be99d6721aef1c393d0323f8f7f172557979e506f6fe81694118f"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 37,
+        "name": "RAB_SECT_12_RH",
+        "visibility": 3
+      },
+      "counterStart": 94,
+      "plaintext": "0325",
+      "encrypted": "e27b86cc80faf8e309718dec390184f4a21054b622c1c131a3e0bca249037bed"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 38,
+        "name": "RAB_SECT_13_RH",
+        "visibility": 3
+      },
+      "counterStart": 117,
+      "plaintext": "0326",
+      "encrypted": "bf136322c4aae113e09ac355e6e7a0c4082bb3012e5722cf6a2e12c43b6bf1f5"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 39,
+        "name": "RAB_SECT_14_RH",
+        "visibility": 3
+      },
+      "counterStart": 140,
+      "plaintext": "0327",
+      "encrypted": "6552d7152582ced34a07bf40ba6a8c4750fcccfbc0fd3fb6ac54a3b66f5498c6"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 40,
+        "name": "RAB_SECT_15_RH",
+        "visibility": 3
+      },
+      "counterStart": 163,
+      "plaintext": "0328",
+      "encrypted": "2680db78ea3e2e8bc6540829fe3493b550d4ed28174f9f9cdc83ca8566810ac1"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 41,
+        "name": "RAB_SECT_16_RH",
+        "visibility": 3
+      },
+      "counterStart": 186,
+      "plaintext": "0329",
+      "encrypted": "84c2a759947a303059354baf3111737fb193ce110503a139bb247405ef85263d"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 42,
+        "name": "RAB_SECT_1_LH",
+        "visibility": 3
+      },
+      "counterStart": 209,
+      "plaintext": "032a",
+      "encrypted": "8924eb7f6f1541cfeeab020ab3d9a5fb8a5eb69950361640ff0974665d7a2ca2"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 43,
+        "name": "RAB_SECT_2_LH",
+        "visibility": 3
+      },
+      "counterStart": 232,
+      "plaintext": "032b",
+      "encrypted": "ec0e247c61a4a4a74356ba65015e91264f6360eb5790628a29af03d8fc50b6f9"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 44,
+        "name": "RAB_SECT_3_LH",
+        "visibility": 3
+      },
+      "counterStart": 255,
+      "plaintext": "032c",
+      "encrypted": "7df3331926dd0012cacaf11fa63d9ae21d0f55a23f4e35ac69b9a60fa95b40b8"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 45,
+        "name": "RAB_SECT_4_LH",
+        "visibility": 3
+      },
+      "counterStart": 22,
+      "plaintext": "032d",
+      "encrypted": "e4a5a0c5ad223d2eb984e503713d10afef027f261ca9bedf5bcaa2b73da4633e"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 46,
+        "name": "RAB_SECT_5_LH",
+        "visibility": 3
+      },
+      "counterStart": 45,
+      "plaintext": "032e",
+      "encrypted": "6288e3d40ebf150a102861ca9089ab3bd7b78ea31363148d41e8856d43601a8c"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 47,
+        "name": "RAB_SECT_6_LH",
+        "visibility": 3
+      },
+      "counterStart": 68,
+      "plaintext": "032f",
+      "encrypted": "e935c31589355080b69a7dc399a134fc67b750829a3c2de3f065456387cc17b7"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 48,
+        "name": "RAB_SECT_7_LH",
+        "visibility": 3
+      },
+      "counterStart": 91,
+      "plaintext": "0330",
+      "encrypted": "34f2a957e6981f4c074bbf735cce0fb7c1e1fe896bae9da01d856dc1fa99a190"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 49,
+        "name": "RAB_SECT_8_LH",
+        "visibility": 3
+      },
+      "counterStart": 114,
+      "plaintext": "0331",
+      "encrypted": "460e752919a81de60d2501a5b075984b0dde832f8a87c2755eb2a67ce015a7c6"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 50,
+        "name": "RAB_SECT_9_LH",
+        "visibility": 3
+      },
+      "counterStart": 137,
+      "plaintext": "0332",
+      "encrypted": "66ab25f524cbbfcc548a1ac87eb8003011bd613fdeed122022fc0fd2c69ab9ba"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 51,
+        "name": "RAB_SECT_10_LH",
+        "visibility": 3
+      },
+      "counterStart": 160,
+      "plaintext": "0333",
+      "encrypted": "eda330f90eecd16c003e5fb09bcff358865f3ce94cf3d9d9f878c1c9af7d7caf"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 52,
+        "name": "RAB_SECT_11_LH",
+        "visibility": 3
+      },
+      "counterStart": 183,
+      "plaintext": "0334",
+      "encrypted": "6a62307ab8e748dede8dc08136f20a9da5e5ae4cbd6d03f473ed1b0adc49b466"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 53,
+        "name": "RAB_SECT_12_LH",
+        "visibility": 3
+      },
+      "counterStart": 206,
+      "plaintext": "0335",
+      "encrypted": "821da7e00acdb1ea4005763046a004ee11d14ba815a4b44a16b413cab9959e8d"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 54,
+        "name": "RAB_SECT_13_LH",
+        "visibility": 3
+      },
+      "counterStart": 229,
+      "plaintext": "0336",
+      "encrypted": "d1d0010010bfefa920c5ce15229cb12768610c4c5f01a624b06502bf51228dff"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 55,
+        "name": "RAB_SECT_14_LH",
+        "visibility": 3
+      },
+      "counterStart": 252,
+      "plaintext": "0337",
+      "encrypted": "fce5285f35bd4d0fb2d56c21f24f28f417bea5d2d780470c0691186735d0e370"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 56,
+        "name": "RAB_SECT_15_LH",
+        "visibility": 3
+      },
+      "counterStart": 19,
+      "plaintext": "0338",
+      "encrypted": "121831c95841f3e9a7cd5ef6be4c29ce587bc50fbdcfa50c938ab76dba39edb9"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 57,
+        "name": "RAB_SECT_16_LH",
+        "visibility": 3
+      },
+      "counterStart": 42,
+      "plaintext": "0339",
+      "encrypted": "12baca8baea6e6bc8b687a809bdeab1267c7b0d66b46ea3edfe907849412b628"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 1,
+        "name": "UNDEFINED",
+        "visibility": 3
+      },
+      "counterStart": 65,
+      "plaintext": "0301",
+      "encrypted": "c20eeccf8948b18f84b4a34d6e5e24bf1ed85a33f1bfd54a171278bc57c0d318"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 57,
+        "name": "RAB_SECT_16_LH",
+        "visibility": 3
+      },
+      "counterStart": 88,
+      "plaintext": "0339",
+      "encrypted": "fd9f636c7a8f30f62c46c01fbe21017fad631de1af8a6b704cdb4df3ab6a29cb"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 1,
+        "name": "UNDEFINED",
+        "visibility": 2
+      },
+      "counterStart": 111,
+      "plaintext": "0201",
+      "encrypted": "1434f117e4acc65552d622cbd8578a8601f549f3eff097e7eba7a23622ab0455"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 57,
+        "name": "RAB_SECT_16_LH",
+        "visibility": 2
+      },
+      "counterStart": 134,
+      "plaintext": "0239",
+      "encrypted": "c1115c2ace02e294c90b5e0c73a9e70f5bdb2295d5a601b2f9b4052228f03c8b"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 1,
+        "name": "UNDEFINED",
+        "visibility": 1
+      },
+      "counterStart": 157,
+      "plaintext": "0101",
+      "encrypted": "42523bd64327943d862211f2c0e206b1ce29d15a7549ee5fb0542bed5bd57b25"
+    },
+    {
+      "kind": "turnIcon",
+      "params": {
+        "icon": 57,
+        "name": "RAB_SECT_16_LH",
+        "visibility": 1
+      },
+      "counterStart": 180,
+      "plaintext": "0139",
+      "encrypted": "26fee92d754465d5b437a2e942f747d5005af5e988c9faa058721be946d55d79"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [],
+        "visibility": 3
+      },
+      "counterStart": 203,
+      "plaintext": "03",
+      "encrypted": "8a0b9cf7e9b7c5280aa1565fbfa8f7de2ab9b9a0ca9d4810939694034a92f310"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [97],
+        "visibility": 3
+      },
+      "counterStart": 226,
+      "plaintext": "0361",
+      "encrypted": "19ad353aca743c58f6710e9cc74f197037ca19390f59f399cb35eff56a63ae68"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [97, 98],
+        "visibility": 3
+      },
+      "counterStart": 249,
+      "plaintext": "036162",
+      "encrypted": "2092996d57b2dfd4a75af93d781a46845e2f91abd5f60525d81ac7879d404465"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [97, 98, 99],
+        "visibility": 3
+      },
+      "counterStart": 16,
+      "plaintext": "03616263",
+      "encrypted": "324fe7294054beca20f91307639cb094e98efeb1b9f964c748c182bb89a8bf79"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [97, 98, 99, 100],
+        "visibility": 3
+      },
+      "counterStart": 39,
+      "plaintext": "0361626364",
+      "encrypted": "ea1325a10d2a8ee36d70d50af5ea4597e83fe48d5a383e24d3f1e10403aedeef"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [97, 98, 99, 100, 101],
+        "visibility": 3
+      },
+      "counterStart": 62,
+      "plaintext": "036162636465",
+      "encrypted": "4935eaf8148873103b7202e5b1f0c9b5bcf29ab1b9d0ab6dd46b338648750768"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [49, 50, 51, 52, 53, 54, 55, 56],
+        "visibility": 3
+      },
+      "counterStart": 85,
+      "plaintext": "033132333435363738",
+      "encrypted": "86b1894d28341af590bbff151c768dbe58879763e8d32a55eb2d659db6368f20"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [49, 50, 51, 52, 53, 54, 55, 56, 57],
+        "visibility": 3
+      },
+      "counterStart": 108,
+      "plaintext": "0331323334352e2e2e",
+      "encrypted": "6e695cf76ec4a533be47367d4b8dfb352f3cd48f3b6d8b055b447c371f9e1558"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [72, 101, 97, 100, 32, 116, 111, 119, 97, 114, 100, 115, 32, 49, 115, 116, 32, 67, 114, 111, 115, 115, 32, 82, 100],
+        "visibility": 3
+      },
+      "counterStart": 131,
+      "plaintext": "0348656164202e2e2e",
+      "encrypted": "bcbf04ba0922ece262e3743e0b7022da0ae5e80a55b135faf5ec9f7d76b02d7a"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [99, 97, 102, 233, 32, 97, 117, 32, 108, 97, 105, 116],
+        "visibility": 3
+      },
+      "counterStart": 154,
+      "plaintext": "03636166c3a9202e2e2e",
+      "encrypted": "6e34a4dcc47de428f2b8a1a238883614250f1f32deb6038726a197594b4b90cf"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [97, 98, 99, 100, 55357, 56832, 120, 121, 122],
+        "visibility": 3
+      },
+      "counterStart": 177,
+      "plaintext": "03616263643f2e2e2e",
+      "encrypted": "f40c8c6edd360111fd5db32cf6a30d059bff96bde4e59bd5fdabf53d7de9badb"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [97, 98, 99, 55357, 56832, 120, 121, 122, 119],
+        "visibility": 3
+      },
+      "counterStart": 200,
+      "plaintext": "03616263f09f98802e2e2e",
+      "encrypted": "802e04c3927683a662e2d0d7b318a26506de19e7c5d7779994b3b4811263230c"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [97, 98, 55357, 56832, 55357, 56832, 55357, 56832, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57],
+        "visibility": 3
+      },
+      "counterStart": 223,
+      "plaintext": "036162f09f98803f2e2e2e",
+      "encrypted": "96f71eec34e3d35282dd6977dfd6bf0b5b855e5febec394e437a7d04b2693180"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354],
+        "visibility": 3
+      },
+      "counterStart": 246,
+      "plaintext": "03e0a495e0a587e0a4b2e0a495e0a5872e2e2e",
+      "encrypted": "8776b38fe0ead895dd97c60d8b871e8a3b3c80ba509b325ba1ffd7e57a540830f7911a2dad0905c26f3fa53b8f3d34a0"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [32],
+        "visibility": 3
+      },
+      "counterStart": 13,
+      "plaintext": "0320",
+      "encrypted": "77c82fad4ba03db32264aaa6d9ea3b07eb106849a8dbcaf6aa9de5ffb1bd493e"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [32, 32, 32],
+        "visibility": 3
+      },
+      "counterStart": 36,
+      "plaintext": "03202020",
+      "encrypted": "d1842ab72916824896c677bcec9c65ccf4c9104101ce149db392430182045fbe"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [120, 56320, 121],
+        "visibility": 3
+      },
+      "counterStart": 59,
+      "plaintext": "03783f79",
+      "encrypted": "dc9ba7fd1388da358d14150aa1cb9c95780ebaf03fe3ecd05a440658b72d2653"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [55357, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112],
+        "visibility": 3
+      },
+      "counterStart": 82,
+      "plaintext": "033f616263642e2e2e",
+      "encrypted": "2e80abaa604d0e9811a71034ea3f0d37d60f87dfc5d891bc757fde8ff025cb90"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [120, 120, 120, 120, 120, 120, 120, 120],
+        "visibility": 3
+      },
+      "counterStart": 105,
+      "plaintext": "037878787878787878",
+      "encrypted": "1668ee734715001cb04a2683a57c48eef759bc3326d009e6f8a366b51bf1b6df"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [120, 120, 120, 120, 120, 120, 120, 120, 120],
+        "visibility": 3
+      },
+      "counterStart": 128,
+      "plaintext": "0378787878782e2e2e",
+      "encrypted": "10a9eca095d483c8df71ea2e41a1cd282f000bd1d37bc156a2582c19cb84af29"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [121, 121, 121, 121, 55357, 56832, 122, 122, 122, 122],
+        "visibility": 3
+      },
+      "counterStart": 151,
+      "plaintext": "03797979793f2e2e2e",
+      "encrypted": "89e53228622f4953127d0b152366ae1cf8804cce3192527d332502855a946be7"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [121, 121, 121, 121, 121, 55357, 56832, 122, 122],
+        "visibility": 3
+      },
+      "counterStart": 174,
+      "plaintext": "0379797979792e2e2e",
+      "encrypted": "4c35b99d37c4efe8bff50b1528c4f53952b1b42b7c2b283ae18cbfa6ea4237de"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [121, 121, 121, 121, 121, 121, 55357, 56832],
+        "visibility": 3
+      },
+      "counterStart": 197,
+      "plaintext": "03797979797979f09f9880",
+      "encrypted": "ab0161f0e07f15a8470918f121b9402afde501edab63299ea828fa63089c5e5d"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [233, 233, 233, 233, 233, 233, 233, 233],
+        "visibility": 3
+      },
+      "counterStart": 220,
+      "plaintext": "03c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9",
+      "encrypted": "a0757c7b97e2bc3a41735675c10bf8eead4eff1b89cce375f0f5a1eaf4e6af59a1b2aa8743bb05701f5e0d1cbd4ac423"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364],
+        "visibility": 3
+      },
+      "counterStart": 243,
+      "plaintext": "03e282ace282ace282ace282ace282ac2e2e2e",
+      "encrypted": "7f1484e2c9977fd9893a2245f46690358712451f7e027aad0ef72abda16414d16b0c5e8db18b6136fdd58529440578a7"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [49, 50, 58, 52, 53],
+        "visibility": 2
+      },
+      "counterStart": 10,
+      "plaintext": "0231323a3435",
+      "encrypted": "687bbd0bb8ce13c99147888eb643ff0f7bee968799f0873c9a6e82946f5d19fe"
+    },
+    {
+      "kind": "turnDistance",
+      "params": {
+        "text": [49, 50, 58, 52, 53],
+        "visibility": 1
+      },
+      "counterStart": 33,
+      "plaintext": "0131323a3435",
+      "encrypted": "4bf7c5e27e5d950b9af317c2658b7c7375b2fda70462d7ce6b8be7463b277eac"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [],
+        "visibility": 3
+      },
+      "counterStart": 56,
+      "plaintext": "03",
+      "encrypted": "eabc82c0e308c3f80d3241b162902edf6ee1fe64d8c30564d23642ef6a37eaef"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [97],
+        "visibility": 3
+      },
+      "counterStart": 79,
+      "plaintext": "0361",
+      "encrypted": "4bebbaae955ce1a0e68a66da4a65bfbc02150a2e95abb6e9acf6cefe3db88c89"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [97, 98],
+        "visibility": 3
+      },
+      "counterStart": 102,
+      "plaintext": "036162",
+      "encrypted": "635dacc995749cdd583fc7fff686762374e3479baeb550407d5025d295b192d5"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [97, 98, 99],
+        "visibility": 3
+      },
+      "counterStart": 125,
+      "plaintext": "03616263",
+      "encrypted": "a7ee393901b660667af755a22776d7d6cf08e4f8459d742994461b0775516a00"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [97, 98, 99, 100],
+        "visibility": 3
+      },
+      "counterStart": 148,
+      "plaintext": "0361626364",
+      "encrypted": "6b9381a89970fdf260bf45537eba16393c6e59c08e780abfad864cd6730cf953"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [97, 98, 99, 100, 101],
+        "visibility": 3
+      },
+      "counterStart": 171,
+      "plaintext": "036162636465",
+      "encrypted": "db581e41235fc160921eb5324265e322478ede78d7aef84b3c980ad64ecd8e81"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [49, 50, 51, 52, 53, 54, 55, 56],
+        "visibility": 3
+      },
+      "counterStart": 194,
+      "plaintext": "033132333435363738",
+      "encrypted": "1e27b9e7514c887a084efa7fe8871f046ebf51bac41984453755a30689010663"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [49, 50, 51, 52, 53, 54, 55, 56, 57],
+        "visibility": 3
+      },
+      "counterStart": 217,
+      "plaintext": "03313233343536373839",
+      "encrypted": "7cd630dc0c04a37abd231e0a2dcbbdaaf1f60e9e2936493e62472825b6b8055b"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [72, 101, 97, 100, 32, 116, 111, 119, 97, 114, 100, 115, 32, 49, 115, 116, 32, 67, 114, 111, 115, 115, 32, 82, 100],
+        "visibility": 3
+      },
+      "counterStart": 240,
+      "plaintext": "034865616420746f7761726473202e2e2e",
+      "encrypted": "fb4a3b07223b37da24c7ca6ed2a252e03b80fe1b7d2a359afbbd216b3d9dc0df60473e93e4755c9ebe3496413e8d4103"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [99, 97, 102, 233, 32, 97, 117, 32, 108, 97, 105, 116],
+        "visibility": 3
+      },
+      "counterStart": 7,
+      "plaintext": "03636166c3a9206175206c616974",
+      "encrypted": "8ad96818cd34d5cc5c165217193b089654efee7ab1443c222c58f20f9cee51f4"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [97, 98, 99, 100, 55357, 56832, 120, 121, 122],
+        "visibility": 3
+      },
+      "counterStart": 30,
+      "plaintext": "0361626364f09f988078797a",
+      "encrypted": "872a26d68f72493691e1f6b133ebdbb320834a38eac0571f1d16d35fb920dadb"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [97, 98, 99, 55357, 56832, 120, 121, 122, 119],
+        "visibility": 3
+      },
+      "counterStart": 53,
+      "plaintext": "03616263f09f988078797a77",
+      "encrypted": "a65cb81b7d923ca8aee918f16be62816b8d2b88c107bd21714131714b5d3f155"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [97, 98, 55357, 56832, 55357, 56832, 55357, 56832, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57],
+        "visibility": 3
+      },
+      "counterStart": 76,
+      "plaintext": "036162f09f9880f09f9880f09f988063646566672e2e2e",
+      "encrypted": "5b7e50fcb21c9bca70fbd50180943d01cb1a3e5b7780bc8846a10aedbc640f3bb80192726a201508abb8ebcf7200b0ec"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354],
+        "visibility": 3
+      },
+      "counterStart": 99,
+      "plaintext": "03e0a495e0a587e0a4b2e0a495e0a587e0a4b2e0a495e0a587e0a4b2e0a495e0a587e0a4b2e0a495e0a587e0a4b2",
+      "encrypted": "510d3fcfb79872542ae3de41f00f3cc21f187df9e93ffd2c0ae5cf1e523af118fdee5f8237927e6f6eb3db1994f90dc14717f80e71e4f496591730b0335cd5ba"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [32],
+        "visibility": 3
+      },
+      "counterStart": 122,
+      "plaintext": "0320",
+      "encrypted": "192f0fc05b396e7bb74a6f420a0dc3a3da980fa1232d206a24099a941719de39"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [32, 32, 32],
+        "visibility": 3
+      },
+      "counterStart": 145,
+      "plaintext": "03202020",
+      "encrypted": "cb4ce21807027c7d9c447869f223b409945a0568a7b52bdd2a6126f3645a4168"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [120, 56320, 121],
+        "visibility": 3
+      },
+      "counterStart": 168,
+      "plaintext": "03783f79",
+      "encrypted": "9c2343a892943218af3cbca6bcd4c4acd5d91d4678cbea9885b2d4937f3f7e93"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [55357, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112],
+        "visibility": 3
+      },
+      "counterStart": 191,
+      "plaintext": "033f6162636465666768696a6b6c2e2e2e",
+      "encrypted": "24295dd76128c453abe155e1179cb0149251d40036d89eca29cd837a0455b0ab3fa07e9216e8d8f0099a2eb5b1196728"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120],
+        "visibility": 3
+      },
+      "counterStart": 214,
+      "plaintext": "0378787878787878787878787878787878",
+      "encrypted": "0d3372735d68f2583b28e786574e8c20d3ddf3820a16e9fb6350c8e416f6b3533aa665888cb5e2c2e1673f13fff518f2"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120],
+        "visibility": 3
+      },
+      "counterStart": 237,
+      "plaintext": "03787878787878787878787878782e2e2e",
+      "encrypted": "c0567d61c118277a6d7bf29b1446acec721c7c6560029c3c40ddebe619d096323791e0245b46c84f9f14107fb4b3ddc6"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 55357, 56832, 122, 122, 122, 122],
+        "visibility": 3
+      },
+      "counterStart": 4,
+      "plaintext": "037979797979797979797979793f2e2e2e",
+      "encrypted": "707737dc0073e9e1cf921feb294f9149ee28c1e9b5a6a46e2ed820dd169d0d6390c602917e174297027bc967152cbaac"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 55357, 56832, 122, 122],
+        "visibility": 3
+      },
+      "counterStart": 27,
+      "plaintext": "03797979797979797979797979792e2e2e",
+      "encrypted": "c7ff38671b45f89a0799df6b30ab9b9959974d01910673d034eb18ad196954fa217dd0f4795fbc4ec645ed80a38cca7d"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 55357, 56832],
+        "visibility": 3
+      },
+      "counterStart": 50,
+      "plaintext": "037979797979797979797979797979f09f9880",
+      "encrypted": "bef96468b1adf67610afd4c552962f88e9a4f8e366ee205a466a1bfa8310148db1304cec74f7c048f959d976f261c48f"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233],
+        "visibility": 3
+      },
+      "counterStart": 73,
+      "plaintext": "03c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9",
+      "encrypted": "2ae4683f0ef2493a271cac67de4c28cf3373c5029cfc4a919173792c8e6af1298935c94f200b89c4d980fa7399a7a47bc41bac5040bfacabe59c8f24bc667877"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364],
+        "visibility": 3
+      },
+      "counterStart": 96,
+      "plaintext": "03e282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ac2e2e2e",
+      "encrypted": "1e03a4d15ac3e32ad21ddb292cf72b32978fe6e5849aefefebb80f2ba1bee21faf5d2dd57026bfa3c567a0535ecf2f9d733ad90c1ad7b0d7e3465cdb708b4158"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [49, 50, 58, 52, 53],
+        "visibility": 2
+      },
+      "counterStart": 119,
+      "plaintext": "0231323a3435",
+      "encrypted": "c73976802022ed8e701b950a919abbf9a7dc3ff4377a95319bc62b9ca4f2881f"
+    },
+    {
+      "kind": "turnInfo",
+      "params": {
+        "text": [49, 50, 58, 52, 53],
+        "visibility": 1
+      },
+      "counterStart": 142,
+      "plaintext": "0131323a3435",
+      "encrypted": "4fe18b1b3ed51b4e3f1006ca83153276827d52c68e5d44a0f1f802a70a4016e1"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [],
+        "visibility": 3
+      },
+      "counterStart": 165,
+      "plaintext": "03",
+      "encrypted": "bcc6a5e016e3cc6bf7f2949c590c4a4e6176384bc67180b4cc193a84912960f6"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [97],
+        "visibility": 3
+      },
+      "counterStart": 188,
+      "plaintext": "0361",
+      "encrypted": "1b82162ea44e41c496dd9652808cecff6bedea6a9cd84aa8e16b7938e62e35aa"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [97, 98],
+        "visibility": 3
+      },
+      "counterStart": 211,
+      "plaintext": "036162",
+      "encrypted": "1a80d2eb6a86f026e27f52dc2bc8205af2e5ce9f5de7582999d863c00d641d30"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [97, 98, 99],
+        "visibility": 3
+      },
+      "counterStart": 234,
+      "plaintext": "03616263",
+      "encrypted": "0bac7ed085ef9518490a1e518afa82f8d0d1a9801738c15b0ddc7dda7ec6c480"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [97, 98, 99, 100],
+        "visibility": 3
+      },
+      "counterStart": 1,
+      "plaintext": "0361626364",
+      "encrypted": "e7088f993860ad65c9e102abffb5774d314ace2e95261aebfcfa212fba71027b"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [97, 98, 99, 100, 101],
+        "visibility": 3
+      },
+      "counterStart": 24,
+      "plaintext": "036162636465",
+      "encrypted": "3390008b1532dfd20488173db2ed97b1241e18a3a84b01b719f4afebc8a08839"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [49, 50, 51, 52, 53, 54, 55, 56],
+        "visibility": 3
+      },
+      "counterStart": 47,
+      "plaintext": "033132333435363738",
+      "encrypted": "1d5a039917fd9fcf62e581d1a73ff381aa7c44e9621b557d0c387ac5114c9afe"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [49, 50, 51, 52, 53, 54, 55, 56, 57],
+        "visibility": 3
+      },
+      "counterStart": 70,
+      "plaintext": "03313233343536373839",
+      "encrypted": "c3f5b51823e3d9af2a1667d6a8b47f0e6e5f887418957e2455c12d5911c0133e"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [72, 101, 97, 100, 32, 116, 111, 119, 97, 114, 100, 115, 32, 49, 115, 116, 32, 67, 114, 111, 115, 115, 32, 82, 100],
+        "visibility": 3
+      },
+      "counterStart": 93,
+      "plaintext": "034865616420746f7761726473203173742043726f7373205264",
+      "encrypted": "64fb450258f02229254baa8d8ccc68730c6aa7a5a00542b430dc246b17407667007245bb2875564e5172d7a6292697c0"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [99, 97, 102, 233, 32, 97, 117, 32, 108, 97, 105, 116],
+        "visibility": 3
+      },
+      "counterStart": 116,
+      "plaintext": "03636166c3a9206175206c616974",
+      "encrypted": "860f3eb9829530b7f56a8986e7456a71aeda2c873654123fb0fdd60cc0d0f3f4"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [97, 98, 99, 100, 55357, 56832, 120, 121, 122],
+        "visibility": 3
+      },
+      "counterStart": 139,
+      "plaintext": "0361626364f09f988078797a",
+      "encrypted": "13331888077e783e8d8408b2a2acb1ffa9144f87777735548af8a2c96d14246a"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [97, 98, 99, 55357, 56832, 120, 121, 122, 119],
+        "visibility": 3
+      },
+      "counterStart": 162,
+      "plaintext": "03616263f09f988078797a77",
+      "encrypted": "f97ba1c7e71e0416d3a204042e86376919855f073efcae69deec231738eb67ff"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [97, 98, 55357, 56832, 55357, 56832, 55357, 56832, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57],
+        "visibility": 3
+      },
+      "counterStart": 185,
+      "plaintext": "036162f09f9880f09f9880f09f9880636465666768696a6b6c6d6e6f70717273747576772e2e2e",
+      "encrypted": "a52a23fbd628ebaf5280151a0a233f583388fc0482a7aaa1658f94070951f936bfab164f1f841f6011a21040c9ee36ef8ea55d6b6dfcfe08e919c23b3cbd06ef"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354],
+        "visibility": 3
+      },
+      "counterStart": 208,
+      "plaintext": "03e0a495e0a587e0a4b2e0a495e0a587e0a4b2e0a495e0a587e0a4b2e0a495e0a587e0a4b2e0a495e0a587e0a4b2",
+      "encrypted": "76201e3f4205e0ffd08c02ece1b850b4d4219eaae66ec2e1c7e9547915c27920d406cf351c8cd5813fc82837fa76a8837f0790a943ef7b1d2ca3fa7448ba2dca"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [32],
+        "visibility": 3
+      },
+      "counterStart": 231,
+      "plaintext": "0320",
+      "encrypted": "84b10e5954fa817eeaa1a6eeddb2d2ad93b95213915e188fffdd1872138bca8c"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [32, 32, 32],
+        "visibility": 3
+      },
+      "counterStart": 254,
+      "plaintext": "03202020",
+      "encrypted": "3417499c56873eb3dc8b5e75a77cc4b6eeb53068ba1a4ee623648ea252d75413"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [120, 56320, 121],
+        "visibility": 3
+      },
+      "counterStart": 21,
+      "plaintext": "03783f79",
+      "encrypted": "34ce49889d09a7c3966f1a538ce72fd78f1dc9f85c0e9056654b02d8dfced80e"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [55357, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112],
+        "visibility": 3
+      },
+      "counterStart": 44,
+      "plaintext": "033f6162636465666768696a6b6c6d6e6f70",
+      "encrypted": "c0618e2765cf45c3835e0d5d43b285be3ac2e223919adbb015a88bd94adc5f83ea035a6c1bf18c0d48d3af76c320f71c"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120],
+        "visibility": 3
+      },
+      "counterStart": 67,
+      "plaintext": "037878787878787878787878787878787878787878787878787878787878787878",
+      "encrypted": "c7ccb322e49f10ea674fd5c77b778365ea6fe0af59b3ad9f2b6781a21d35a4de5d02199b49296c3f361aed1fa50809b451c52d7e1b28476f1f22f321a7857175"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120],
+        "visibility": 3
+      },
+      "counterStart": 90,
+      "plaintext": "0378787878787878787878787878787878787878787878787878787878782e2e2e",
+      "encrypted": "09786e33725c2ab09741112e5d27cdd85ac5e2d4ef3cc2b3f85bfba1e8eeaadc86e55df11bb8fc4954d60a41605d3b8c62cf23b1f71b933912de61d391ffc3df"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 55357, 56832, 122, 122, 122, 122],
+        "visibility": 3
+      },
+      "counterStart": 113,
+      "plaintext": "03797979797979797979797979797979797979797979797979797979793f2e2e2e",
+      "encrypted": "bc01c9f5c25a8652f4eaaf83151accfcc1c9fad0e66d8e3f6020d13624e936d1ad09b5e5599d8f850bfcba76bfd151ef66e64edde8388b3d66366533e1519aea"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 55357, 56832, 122, 122],
+        "visibility": 3
+      },
+      "counterStart": 136,
+      "plaintext": "0379797979797979797979797979797979797979797979797979797979792e2e2e",
+      "encrypted": "c9a83f657eab3696a5b8816c1e7425495fd4521e30e9c2edeaa7a73580514d80d55df3a1fa8242c72c15c9d4579e52d74068d2b977acab961da5bb99d02735eb"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 55357, 56832],
+        "visibility": 3
+      },
+      "counterStart": 159,
+      "plaintext": "03797979797979797979797979797979797979797979797979797979797979f09f9880",
+      "encrypted": "afa81ee60f179b3fc05933aa365053b2f967d3a83661eefc0d0c0ab057f98737290b46cb1d064d7ee437c71af51b741f8ac2c6c92c8cf83de44aeb4144bf7761"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233, 233],
+        "visibility": 3
+      },
+      "counterStart": 182,
+      "plaintext": "03c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9",
+      "encrypted": "5ae1fb82414ded140fc1fdd892b1ed9258fef63ab1e4643df09c70db27553f07f60fd8439423262257e25c1bc28b41dc01e69e95670912e1fb69009f9669adebfd0e3b31450df911f1939fc4f95988940501c122507fa6b74330d80b47946a41"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364],
+        "visibility": 3
+      },
+      "counterStart": 205,
+      "plaintext": "03e282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ace282ac2e2e2e",
+      "encrypted": "a188360a340e5e136f9d14d7c2ec025ecc92dbfb6ac52d082dc62063b347a6094442a44d746e56ffef709a76277348228ff61227205f5f9b1199bdb254b79488a2ee17a794918104bfd589a1d3797d4e77b8fbb8fc1b27f39c58f2b64e8a44fd72b9e1839469298b1720413b1a835fe9"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [49, 50, 58, 52, 53],
+        "visibility": 2
+      },
+      "counterStart": 228,
+      "plaintext": "0231323a3435",
+      "encrypted": "a0f52e06dd6dfc4cc89cca42d765e93617352d0def29076c994bbe7338ea74f2"
+    },
+    {
+      "kind": "turnRoad",
+      "params": {
+        "text": [49, 50, 58, 52, 53],
+        "visibility": 1
+      },
+      "counterStart": 251,
+      "plaintext": "0131323a3435",
+      "encrypted": "6c73da2274d46e932944f9029e579f5672ee895576fe042ed747df0dc9f5ae51"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [],
+        "visibility": 3
+      },
+      "counterStart": 18,
+      "plaintext": "03",
+      "encrypted": "f9b05681c11efa96efd969625bbf5fdabf4214f27d3f1bd835fd2e6079b50997"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [97],
+        "visibility": 3
+      },
+      "counterStart": 41,
+      "plaintext": "0361",
+      "encrypted": "5ca7492247d76771e4361a5b209c8f60d612108e642682b130326e3bd2c74115"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [97, 98],
+        "visibility": 3
+      },
+      "counterStart": 64,
+      "plaintext": "036162",
+      "encrypted": "b61dac076626446e6ff321a21780be980bab87633ee2c12081907f1ee467b19d"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [97, 98, 99],
+        "visibility": 3
+      },
+      "counterStart": 87,
+      "plaintext": "03616263",
+      "encrypted": "f23f2190f8a087cd2e9c1848ad14272abb2b2d7f61e33c7d80c6eff8c4438026"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [97, 98, 99, 100],
+        "visibility": 3
+      },
+      "counterStart": 110,
+      "plaintext": "0361626364",
+      "encrypted": "35dba2dc6cd56e5af81c51a79e7bad073ad6f5171cbeb58dc4ce41cbf6f885ad"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [97, 98, 99, 100, 101],
+        "visibility": 3
+      },
+      "counterStart": 133,
+      "plaintext": "036162636465",
+      "encrypted": "831cda202b8b6cdc550a8dec3b819e0ed008abb5ac34827c51a0157975515ef3"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [49, 50, 51, 52, 53, 54, 55, 56],
+        "visibility": 3
+      },
+      "counterStart": 156,
+      "plaintext": "033132333435363738",
+      "encrypted": "aaafc82f55826748f8ed066f88961760bf5f23ed8c30ee213fd623dfb11254db"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [49, 50, 51, 52, 53, 54, 55, 56, 57],
+        "visibility": 3
+      },
+      "counterStart": 179,
+      "plaintext": "0331323334352e2e2e",
+      "encrypted": "4a3f14d93e78ff19efc65df3b017bded632066e64404a8e659834b6f54a355d1"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [72, 101, 97, 100, 32, 116, 111, 119, 97, 114, 100, 115, 32, 49, 115, 116, 32, 67, 114, 111, 115, 115, 32, 82, 100],
+        "visibility": 3
+      },
+      "counterStart": 202,
+      "plaintext": "0348656164202e2e2e",
+      "encrypted": "cf7ca8acf7b207cf591ad3be21234513e791e5f7fc5f5feb7ac92406da3e0194"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [99, 97, 102, 233, 32, 97, 117, 32, 108, 97, 105, 116],
+        "visibility": 3
+      },
+      "counterStart": 225,
+      "plaintext": "03636166c3a9202e2e2e",
+      "encrypted": "c791cc105f8d937258797b2f29473a2999b127115831947505b78af93e446b34"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [97, 98, 99, 100, 55357, 56832, 120, 121, 122],
+        "visibility": 3
+      },
+      "counterStart": 248,
+      "plaintext": "03616263643f2e2e2e",
+      "encrypted": "a7aa40b859fb038c4c6bc63c005112c40942a9e835f0f41b39616ff15f37c0eb"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [97, 98, 99, 55357, 56832, 120, 121, 122, 119],
+        "visibility": 3
+      },
+      "counterStart": 15,
+      "plaintext": "03616263f09f98802e2e2e",
+      "encrypted": "a0698749ffa5da7e750433fe6637c8d5e70acb88918eeab75a94099c9a6291c1"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [97, 98, 55357, 56832, 55357, 56832, 55357, 56832, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57],
+        "visibility": 3
+      },
+      "counterStart": 38,
+      "plaintext": "036162f09f98803f2e2e2e",
+      "encrypted": "30b2da1c346f171a283d9c00bd53a1076ea7687a23fa71ae225d2ee12b79fbfa"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354],
+        "visibility": 3
+      },
+      "counterStart": 61,
+      "plaintext": "03e0a495e0a587e0a4b2e0a495e0a5872e2e2e",
+      "encrypted": "45d81e7c9a690fd135418289fb956e68e9abb7251b4b9b2ca0ccf53e964feb07cb04f1afad7d652af2a6f7980210b91b"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [32],
+        "visibility": 3
+      },
+      "counterStart": 84,
+      "plaintext": "0320",
+      "encrypted": "ef094906ed5835bed76ae513f5cad39bb1e0972e5da0462ae30c457b19ae3f48"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [32, 32, 32],
+        "visibility": 3
+      },
+      "counterStart": 107,
+      "plaintext": "03202020",
+      "encrypted": "261e5d2696a57041a23b8a24de07aa7d8c1f10f83ef91445de4eacde5c41b285"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [120, 56320, 121],
+        "visibility": 3
+      },
+      "counterStart": 130,
+      "plaintext": "03783f79",
+      "encrypted": "61719b383592dea8a3d01dd89cfcb5d8e0c5fe2bd49c4ee2ec9e86e3fd3afaea"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [55357, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112],
+        "visibility": 3
+      },
+      "counterStart": 153,
+      "plaintext": "033f616263642e2e2e",
+      "encrypted": "ae041a098bdd087d64294c1fef59232e18a66610276f17c3362a0bf83242ed8d"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [120, 120, 120, 120, 120, 120, 120, 120],
+        "visibility": 3
+      },
+      "counterStart": 176,
+      "plaintext": "037878787878787878",
+      "encrypted": "cd4df98f6a4b455760a523afa0687dfccf95963f016df81a7488addcacd89b8b"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [120, 120, 120, 120, 120, 120, 120, 120, 120],
+        "visibility": 3
+      },
+      "counterStart": 199,
+      "plaintext": "0378787878782e2e2e",
+      "encrypted": "8dfa0a62b57d438bed225bf87abb80dcae9c7caa0c733692afe0761e05095124"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [121, 121, 121, 121, 55357, 56832, 122, 122, 122, 122],
+        "visibility": 3
+      },
+      "counterStart": 222,
+      "plaintext": "03797979793f2e2e2e",
+      "encrypted": "9241d2a7508541df36d1254a1f9cdc0bc173494503cf1913d931d24d8f80c70e"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [121, 121, 121, 121, 121, 55357, 56832, 122, 122],
+        "visibility": 3
+      },
+      "counterStart": 245,
+      "plaintext": "0379797979792e2e2e",
+      "encrypted": "af5ef26386f9bff090208afd7b69eaeb2e8de1f18c3096c23341cd786688514b"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [121, 121, 121, 121, 121, 121, 55357, 56832],
+        "visibility": 3
+      },
+      "counterStart": 12,
+      "plaintext": "03797979797979f09f9880",
+      "encrypted": "1eff2e357cc999fdb2ea5f02444d731292830c541b470170384c91c9f0df3a61"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [233, 233, 233, 233, 233, 233, 233, 233],
+        "visibility": 3
+      },
+      "counterStart": 35,
+      "plaintext": "03c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9",
+      "encrypted": "377482bc565c6e1c88a116c8e28c3c21bdfade2d9ec2075e700f570517e8c5666f165b016d3e010223f3096077279a6b"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364],
+        "visibility": 3
+      },
+      "counterStart": 58,
+      "plaintext": "03e282ace282ace282ace282ace282ac2e2e2e",
+      "encrypted": "e3c92b4fefcc169f7f8b9b253670c1bde1a695e0855298b76cde53b5a9092ec8526e190197c309b29fb622889339df51"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [49, 50, 58, 52, 53],
+        "visibility": 2
+      },
+      "counterStart": 81,
+      "plaintext": "0231323a3435",
+      "encrypted": "494f1f989a5a301f7bbb4bfa8a0307a36316c03c67914d7be1d34bb73203b200"
+    },
+    {
+      "kind": "eta",
+      "params": {
+        "text": [49, 50, 58, 52, 53],
+        "visibility": 1
+      },
+      "counterStart": 104,
+      "plaintext": "0131323a3435",
+      "encrypted": "624cbae54d2ce8c07c0d7408eb8549e8fcd4645ee9811dbce8a754aea3808ec0"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [],
+        "visibility": 3
+      },
+      "counterStart": 127,
+      "plaintext": "03",
+      "encrypted": "4a102493f4240d1c1049a5e0898c8328ee76b6ab831e6e444312ec2ebb4a6f32"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [97],
+        "visibility": 3
+      },
+      "counterStart": 150,
+      "plaintext": "0361",
+      "encrypted": "d380d816fa98a8544271c56e15196b06f22491932d3a82b12cf226256c135112"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [97, 98],
+        "visibility": 3
+      },
+      "counterStart": 173,
+      "plaintext": "036162",
+      "encrypted": "49270194f96d57ad0c56a62ba29d34fc4718593c2a5ca04ffafe26bd83599c54"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [97, 98, 99],
+        "visibility": 3
+      },
+      "counterStart": 196,
+      "plaintext": "03616263",
+      "encrypted": "d02c13873be10313016f347c619cdf5fe6e878dd1ffc8763266719583a696904"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [97, 98, 99, 100],
+        "visibility": 3
+      },
+      "counterStart": 219,
+      "plaintext": "0361626364",
+      "encrypted": "8bff21e1a097ba4b73e2bb84ab6c06de0d773f6a1ee9b5735c264cc6a3d2b051"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [97, 98, 99, 100, 101],
+        "visibility": 3
+      },
+      "counterStart": 242,
+      "plaintext": "036162636465",
+      "encrypted": "b5f29a0b32116bc5053e0d57da9e77ecebd1cf3ba78d76a47516de9b01a761f4"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [49, 50, 51, 52, 53, 54, 55, 56],
+        "visibility": 3
+      },
+      "counterStart": 9,
+      "plaintext": "033132333435363738",
+      "encrypted": "35a27414b29ae5562fca77b336c4b22f2c6b266ee8ca8906f997ac73c19d32f7"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [49, 50, 51, 52, 53, 54, 55, 56, 57],
+        "visibility": 3
+      },
+      "counterStart": 32,
+      "plaintext": "0331323334352e2e2e",
+      "encrypted": "38a8fd08bb8d0e9fc008a1cbe3308089b7dc96420754d662abe1f7aab718d89f"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [72, 101, 97, 100, 32, 116, 111, 119, 97, 114, 100, 115, 32, 49, 115, 116, 32, 67, 114, 111, 115, 115, 32, 82, 100],
+        "visibility": 3
+      },
+      "counterStart": 55,
+      "plaintext": "0348656164202e2e2e",
+      "encrypted": "9bbc67051f9b622ac3f3aa61907d2b39ce7576f6f687785948012a9157243267"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [99, 97, 102, 233, 32, 97, 117, 32, 108, 97, 105, 116],
+        "visibility": 3
+      },
+      "counterStart": 78,
+      "plaintext": "03636166c3a9202e2e2e",
+      "encrypted": "f16263506cd46bd9be92e6cc843b35ca16c19956f66851a10cfe13c99ab21996"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [97, 98, 99, 100, 55357, 56832, 120, 121, 122],
+        "visibility": 3
+      },
+      "counterStart": 101,
+      "plaintext": "03616263643f2e2e2e",
+      "encrypted": "c5b0bc5a94069554df951596620b4d1f03921a5f8f22604ad3d16a872c6cf20e"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [97, 98, 99, 55357, 56832, 120, 121, 122, 119],
+        "visibility": 3
+      },
+      "counterStart": 124,
+      "plaintext": "03616263f09f98802e2e2e",
+      "encrypted": "579e14da620c300f36bd17212b7a330ad5325591f5ff694de9a036adbec003c8"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [97, 98, 55357, 56832, 55357, 56832, 55357, 56832, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57],
+        "visibility": 3
+      },
+      "counterStart": 147,
+      "plaintext": "036162f09f98803f2e2e2e",
+      "encrypted": "57b5ce4a254e69fda5e8b981c71bcf425c3f311cbfdce0ad822424d439d249f5"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354, 2325, 2375, 2354],
+        "visibility": 3
+      },
+      "counterStart": 170,
+      "plaintext": "03e0a495e0a587e0a4b2e0a495e0a5872e2e2e",
+      "encrypted": "24ce34a9668793eabec00c75ad59f320e03702c11c6ff5443ab8c65727ac6c2e235a1ace09445ea0c76fc4ab51bcf1ce"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [32],
+        "visibility": 3
+      },
+      "counterStart": 193,
+      "plaintext": "0320",
+      "encrypted": "abb1ab7f1777aa0b5e18f727c4b2a80ef42c1c179d05f9f4be87aef8841865b4"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [32, 32, 32],
+        "visibility": 3
+      },
+      "counterStart": 216,
+      "plaintext": "03202020",
+      "encrypted": "183eaf10a8d096d7bda9d569ba45980d1f9cb9a75942efe63a6b2bbbd1d1dffd"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [120, 56320, 121],
+        "visibility": 3
+      },
+      "counterStart": 239,
+      "plaintext": "03783f79",
+      "encrypted": "fb8f78f4f88d98eb37d66f04e168167f8aae9cb1d55d83795168273785b5a857"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [55357, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112],
+        "visibility": 3
+      },
+      "counterStart": 6,
+      "plaintext": "033f616263642e2e2e",
+      "encrypted": "f35f35533b6ff05004a2da73ef14388fecea7d264a7b54487b1e915f739a9d80"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [120, 120, 120, 120, 120, 120, 120, 120],
+        "visibility": 3
+      },
+      "counterStart": 29,
+      "plaintext": "037878787878787878",
+      "encrypted": "9db276f44f99c61232ad8de10977af95dd1d4f4088f26ef2ad5b9195910eabf1"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [120, 120, 120, 120, 120, 120, 120, 120, 120],
+        "visibility": 3
+      },
+      "counterStart": 52,
+      "plaintext": "0378787878782e2e2e",
+      "encrypted": "a6acc5ede5f0c296c46bade4e22dd4fd6d9e0a524f480740f1f6f2a3b4caba0a"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [121, 121, 121, 121, 55357, 56832, 122, 122, 122, 122],
+        "visibility": 3
+      },
+      "counterStart": 75,
+      "plaintext": "03797979793f2e2e2e",
+      "encrypted": "8e816b22da148419d4356ddc73c18ecd28ebc6b58a05355b31b02e5d4a67ad15"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [121, 121, 121, 121, 121, 55357, 56832, 122, 122],
+        "visibility": 3
+      },
+      "counterStart": 98,
+      "plaintext": "0379797979792e2e2e",
+      "encrypted": "e16e0cd6716db38f8ee6b21b8627fdcd75dd3d9be6cc7c3cba9c7ae3f49f6349"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [121, 121, 121, 121, 121, 121, 55357, 56832],
+        "visibility": 3
+      },
+      "counterStart": 121,
+      "plaintext": "03797979797979f09f9880",
+      "encrypted": "d8f73345a6946ebd3a8e9425a0f5d836d24b87e88f0cdb51e6efb0d7654b9a03"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [233, 233, 233, 233, 233, 233, 233, 233],
+        "visibility": 3
+      },
+      "counterStart": 144,
+      "plaintext": "03c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9",
+      "encrypted": "3132628c55d406661ee385937558f5c719c1ddff2042d8841a036618a7ec5f29ce197058eca7e91348badf064dd52d85"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364, 8364],
+        "visibility": 3
+      },
+      "counterStart": 167,
+      "plaintext": "03e282ace282ace282ace282ace282ac2e2e2e",
+      "encrypted": "919c055a73bb27c9f84aedc1685b5910d990209479431a6fe6665be579ef80bfd333e2c84aab78b7e292d33b0477d281"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [49, 50, 58, 52, 53],
+        "visibility": 2
+      },
+      "counterStart": 190,
+      "plaintext": "0231323a3435",
+      "encrypted": "bbbacc95b1c8df881a2b9c4e080be44083a421a267161be5043e2356f0197822"
+    },
+    {
+      "kind": "remainingDistance",
+      "params": {
+        "text": [49, 50, 58, 52, 53],
+        "visibility": 1
+      },
+      "counterStart": 213,
+      "plaintext": "0131323a3435",
+      "encrypted": "53a7d517d833ce94fdc12218381afefc1a3ac0326d7d2b40b8d40611ac43b4d3"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 0,
+        "text": [72, 105],
+        "visibility": 3
+      },
+      "counterStart": 236,
+      "plaintext": "03004869",
+      "encrypted": "47e98d281a6c7594e7d39e4ee85f3c9e626879982d1050170b0134c5766b8dbf"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 1,
+        "text": [72, 105],
+        "visibility": 3
+      },
+      "counterStart": 3,
+      "plaintext": "03014869",
+      "encrypted": "1e9f21cc1251d7f61968417f87d703a32757844e53601b8262d32533dcafa6cf"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 2,
+        "text": [72, 105],
+        "visibility": 3
+      },
+      "counterStart": 26,
+      "plaintext": "03024869",
+      "encrypted": "1d5467efa609357a286cbc9162d85da45ea551143537c340efc4000e633a4c15"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 3,
+        "text": [72, 105],
+        "visibility": 3
+      },
+      "counterStart": 49,
+      "plaintext": "03034869",
+      "encrypted": "e7487a25e6f7203b4167f31702f4091b3a1a9007b49ac2efbb344f9ee5189f08"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 4,
+        "text": [72, 105],
+        "visibility": 3
+      },
+      "counterStart": 72,
+      "plaintext": "03044869",
+      "encrypted": "b9f134203cfed401bac12623dd715d8935ca4aa81aeb5b0686735e02b70de6c5"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 5,
+        "text": [72, 105],
+        "visibility": 3
+      },
+      "counterStart": 95,
+      "plaintext": "03054869",
+      "encrypted": "00e9db9a4f15fc5e8b0cd592dc1fbca72187bea6c0b237f056c59eada51cb7a4"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 6,
+        "text": [72, 105],
+        "visibility": 3
+      },
+      "counterStart": 118,
+      "plaintext": "03064869",
+      "encrypted": "0c20d3f828d8526b60b6942053dcf1fe61ec8e1c45990c83f52f6b3661ab0e28"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 7,
+        "text": [72, 105],
+        "visibility": 3
+      },
+      "counterStart": 141,
+      "plaintext": "03074869",
+      "encrypted": "d0803381543ea1950c5870070a7c0507499c14377da214b649fe2f1d87bdfe84"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 6,
+        "text": [],
+        "visibility": 3
+      },
+      "counterStart": 164,
+      "plaintext": "0306",
+      "encrypted": "284eaa687ae24d8240b02eb15045642a0d11fe45d193dcd4838d0ae8c1fdede0"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 6,
+        "text": [72, 105],
+        "visibility": 3
+      },
+      "counterStart": 187,
+      "plaintext": "03064869",
+      "encrypted": "7679e3d578baebcd2f8cba876661098cffb5f11b5b4f9b25bb7c795c995033a7"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 6,
+        "text": [48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 97, 98, 99, 100, 101, 102],
+        "visibility": 3
+      },
+      "counterStart": 210,
+      "plaintext": "030630313233343536373839616263646566",
+      "encrypted": "29f9dbf425ae27114c76950c8a080a83a2d1ac5332b268f6d33dddf37f62c117d5a0ddea6383b0505d9846872b34a576"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 6,
+        "text": [48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 97, 98, 99, 100, 101, 102, 103],
+        "visibility": 3
+      },
+      "counterStart": 233,
+      "plaintext": "030630313233343536373839616263646566",
+      "encrypted": "0a6c4e93617e6872d2b5193d73c3a3e080cd5c3898af578ab02151d7d4ee46d3c7d8e54e99051f786bb8707c3f66704e"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 6,
+        "text": [48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 97, 98, 99, 100, 101, 55357, 56832],
+        "visibility": 3
+      },
+      "counterStart": 0,
+      "plaintext": "03063031323334353637383961626364653f",
+      "encrypted": "3a5eb8fc7284be1035c8c6dc6c30aafa8c0da37e0f365a025b589414c91ccabd1cf7b576752021fc11c80db462daeaae"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 6,
+        "text": [48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 97, 98, 99, 100, 55357, 56832],
+        "visibility": 3
+      },
+      "counterStart": 23,
+      "plaintext": "03063031323334353637383961626364f09f9880",
+      "encrypted": "e8016be22ef06a85ecd8d32180c0a12bf0ba863d6fa94216a44c2ee3bb9ab3875f0985dd90894ab3281eb0d561ca7764"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 6,
+        "text": [99, 97, 102, 233, 32, 8364, 32, 252, 246, 32, 49, 50, 51, 52, 53, 54, 55, 56],
+        "visibility": 3
+      },
+      "counterStart": 46,
+      "plaintext": "0306636166c3a920e282ac20c3bcc3b620313233343536",
+      "encrypted": "9dc160ac6d58f31c71b2e825832dcbd0748633dbfb9c7eac75496c7399b423d1c23ef1c42cbf89954473b12ceb5801ce"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 6,
+        "text": [97, 56320, 98],
+        "visibility": 3
+      },
+      "counterStart": 69,
+      "plaintext": "0306613f62",
+      "encrypted": "aa6e2794fe50dc3f79e318eb75a644990bf54b21a5808b2bc8d638a0e67e64d9"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 6,
+        "text": [55357],
+        "visibility": 3
+      },
+      "counterStart": 92,
+      "plaintext": "03063f",
+      "encrypted": "1b9fcb7aa9514590c61aa24855346784e1b1e62ef979f8debb9fe6a06147a823"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 6,
+        "text": [82, 101, 114, 111, 117, 116, 105, 110, 103, 46, 46, 46],
+        "visibility": 3
+      },
+      "counterStart": 115,
+      "plaintext": "03065265726f7574696e672e2e2e",
+      "encrypted": "a118d5e65077df9feed37ad6664b34036100293707e540a7d0d4c1f242137868"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 6,
+        "text": [32],
+        "visibility": 3
+      },
+      "counterStart": 138,
+      "plaintext": "030620",
+      "encrypted": "227f214a4b1cf9d7073278f7a22cc0bb4ad04f828403bdb860711372a4da251e"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 2,
+        "text": [84, 117, 114, 110],
+        "visibility": 2
+      },
+      "counterStart": 161,
+      "plaintext": "02025475726e",
+      "encrypted": "10a5b25d44e40dd89dee0f2774de9bc4cb582495dfc978bd5aca3b27fa3182cc"
+    },
+    {
+      "kind": "notification",
+      "params": {
+        "icon": 2,
+        "text": [84, 117, 114, 110],
+        "visibility": 1
+      },
+      "counterStart": 184,
+      "plaintext": "01025475726e",
+      "encrypted": "9d67bc55b33c36428b7b8ee8eb16dfa8396063aff98d87e2c33f038456d70788"
+    },
+    {
+      "kind": "navigationState",
+      "params": {
+        "guidanceOn": true,
+        "gpsIconOn": true,
+        "volume": 255
+      },
+      "counterStart": 207,
+      "plaintext": "03ff",
+      "encrypted": "c6e1907610631a4a2a38113c766db01870fc422ad8619f786f61d07d7ceaa2c7"
+    },
+    {
+      "kind": "navigationState",
+      "params": {
+        "guidanceOn": true,
+        "gpsIconOn": false,
+        "volume": 50
+      },
+      "counterStart": 230,
+      "plaintext": "0132",
+      "encrypted": "b1af93dd97ff4409f1e9cb387148afbf6ad80be44b197ec159a94e9117a9419b"
+    },
+    {
+      "kind": "navigationState",
+      "params": {
+        "guidanceOn": false,
+        "gpsIconOn": true,
+        "volume": 0
+      },
+      "counterStart": 253,
+      "plaintext": "0200",
+      "encrypted": "b00115333d0f668c47c9327167b9df5a09fe4ec6275dff01d4b8ca045f2ac4f9"
+    },
+    {
+      "kind": "navigationState",
+      "params": {
+        "guidanceOn": false,
+        "gpsIconOn": false,
+        "volume": 100
+      },
+      "counterStart": 20,
+      "plaintext": "0064",
+      "encrypted": "da8230ca82ceca6d3116c40e34f54dc587113a0315e58e7e737c4564ccfefafd"
+    },
+    {
+      "kind": "navigationState",
+      "params": {
+        "guidanceOn": true,
+        "gpsIconOn": true,
+        "volume": 300
+      },
+      "counterStart": 43,
+      "plaintext": "032c",
+      "encrypted": "a3fabf8419ec9c51e6f9e1fe6f319ed03ecc0d89540784e1a20009d537b2f1bd"
+    },
+    {
+      "kind": "navigationState",
+      "params": {
+        "guidanceOn": true,
+        "gpsIconOn": true,
+        "volume": -1
+      },
+      "counterStart": 66,
+      "plaintext": "03ff",
+      "encrypted": "c8c4c4cccc27dd0321083520aee4d9f07ceae5046648bf7bfd0873e86a2c4d7b"
+    },
+    {
+      "kind": "navigationState",
+      "params": {
+        "guidanceOn": true,
+        "gpsIconOn": true,
+        "volume": 100
+      },
+      "counterStart": 89,
+      "plaintext": "0364",
+      "encrypted": "815bbf426af1b34823db21cf8c3dc5f32260d13713fedb9a6de4a971c8819f80"
+    },
+    {
+      "kind": "navigationState",
+      "params": {
+        "guidanceOn": true,
+        "gpsIconOn": true,
+        "volume": 255
+      },
+      "counterStart": 112,
+      "plaintext": "03ff",
+      "encrypted": "775adc7281dada5bc0fef90ea63842bbc65b4b211f7fb48ce8258a48ecd94fd5"
+    },
+    {
+      "kind": "waypointItem",
+      "params": {
+        "responseCode": 200,
+        "phrase": [79, 75],
+        "nrListItems": 2,
+        "itemId": 0,
+        "title": [72, 111, 109, 101],
+        "description": [49, 50, 32, 77, 71, 32, 82, 111, 97, 100, 44, 32, 66, 97, 110, 103, 97, 108, 111, 114, 101]
+      },
+      "counterStart": 135,
+      "plaintext": "00c8024f4b020004486f6d65153132204d4720526f61642c2042616e67616c6f7265",
+      "encrypted": "87426e1dae5c36b4e86ef48e585c43b294f1573dd95cf5561800386c99edaa74710ea2d4edf196e7b23b20b9e177a27a0f83b669e0200fbad09ef0bffb6a6d30"
+    },
+    {
+      "kind": "waypointItem",
+      "params": {
+        "responseCode": 200,
+        "phrase": [79, 75],
+        "nrListItems": 2,
+        "itemId": 1,
+        "title": [87, 111, 114, 107],
+        "description": [87, 104, 105, 116, 101, 102, 105, 101, 108, 100]
+      },
+      "counterStart": 158,
+      "plaintext": "00c8024f4b020104576f726b0a57686974656669656c64",
+      "encrypted": "2f417ba6de50f0db60ded0c7162326f9deeafa1e4ed9f0b0393c6395cccde247a56b1fa5efc00cbe1995b778deacea59"
+    },
+    {
+      "kind": "waypointItem",
+      "params": {
+        "responseCode": 100,
+        "phrase": [84, 114, 121, 105, 110, 103],
+        "nrListItems": 0,
+        "itemId": 0,
+        "title": null,
+        "description": null
+      },
+      "counterStart": 181,
+      "plaintext": "006406547279696e670000ffff",
+      "encrypted": "671f29e4a7bfa85f9cc32769e03c0a7289085fe9bb00ecb63c42a8c19eb46e9d"
+    },
+    {
+      "kind": "waypointItem",
+      "params": {
+        "responseCode": 404,
+        "phrase": null,
+        "nrListItems": 0,
+        "itemId": 0,
+        "title": null,
+        "description": null
+      },
+      "counterStart": 204,
+      "plaintext": "0194ff0000ffff",
+      "encrypted": "f9a1059bd5e9ac45de19e956c963287aeaf315fb6ff3f67257d94c79cf333eb1"
+    },
+    {
+      "kind": "waypointItem",
+      "params": {
+        "responseCode": 500,
+        "phrase": [83, 101, 114, 118, 101, 114, 32, 101, 114, 114, 111, 114],
+        "nrListItems": 300,
+        "itemId": 257,
+        "title": [84],
+        "description": []
+      },
+      "counterStart": 227,
+      "plaintext": "01f40c536572766572206572726f722c01015400",
+      "encrypted": "ba1bdde4511e467800ea928753b961c32843e4eb8368c38d33efc60ca661cd7c7890fe67b8a912f776711aaa925dad91"
+    },
+    {
+      "kind": "waypointItem",
+      "params": {
+        "responseCode": 65535,
+        "phrase": [120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120],
+        "nrListItems": 255,
+        "itemId": 255,
+        "title": [116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116],
+        "description": [100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100]
+      },
+      "counterStart": 250,
+      "plaintext": "ffff2078787878787878787878787878787878787878787878787878787878782e2e2effff2074747474747474747474747474747474747474747474747474747474747474742064646464646464646464646464646464646464646464646464646464642e2e2e",
+      "encrypted": "423532840dbd12a3febcb38ee1eef7efea75fcc2e2f7f455e57e70a9fcd7c5947a33d232d6c6df03d0b746e477f8f5cf23eafb3ef60cb149b9285ff2e29efb63025b4920438fb04a6cd639cdc8b4b08dd768eb394596d54a8e33feb81636a6d20fd560d7df1df3e910062b8ad3f285d5ba978d0757e12994521b3cc8af91f3e2"
+    },
+    {
+      "kind": "waypointItem",
+      "params": {
+        "responseCode": 70000,
+        "phrase": [79, 75],
+        "nrListItems": 1,
+        "itemId": 0,
+        "title": [99, 97, 102, 233, 32, 8364],
+        "description": [114, 252, 101, 32, 224, 32, 80, 97, 114, 105, 115, 32, 8212, 32, 114, 252, 101, 32, 224, 32, 80, 97, 114, 105, 115, 32, 8212, 32, 114, 252, 101, 32, 224, 32, 80, 97, 114, 105, 115, 32, 8212, 32]
+      },
+      "counterStart": 17,
+      "plaintext": "1170024f4b010009636166c3a920e282ac2872c3bc6520c3a020506172697320e280942072c3bc6520c3a020506172697320e2809420722e2e2e",
+      "encrypted": "eabd5530287c755c8b893d86b5f7fb35d95a17d71f76cc38c8711f861fc79b35e1960dc7a0f9c98d25440fdabcb7dd01f056c79edccdb1c650d44628f23385c3f2d219a7732b092e24248243a1d4810b"
+    },
+    {
+      "kind": "waypointItem",
+      "params": {
+        "responseCode": 200,
+        "phrase": [79, 75],
+        "nrListItems": 1,
+        "itemId": 0,
+        "title": [97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 55357, 56832, 122, 122, 122, 122],
+        "description": [98, 98, 98, 98, 98, 98, 98, 98, 98, 98, 98, 98, 98, 98, 98, 98, 98, 98, 98, 98, 98, 98, 98, 98, 98, 98, 98, 98, 98, 55357, 56832, 113]
+      },
+      "counterStart": 40,
+      "plaintext": "00c8024f4b010020616161616161616161616161616161616161616161616161616161613f2e2e2e226262626262626262626262626262626262626262626262626262626262f09f988071",
+      "encrypted": "f1c5750f2ac217c133e425e969b821e681e1b1a036eddbe19bb6b930f1be4183f2d305a5ad9018b02b1c7ac18d9bc6e682bfc81a8bce15f13d8aab5265e806d04e667497aa20dbf0a733dec7079cae8ee4e9d7663530077fcb0e1456bf171e62"
+    },
+    {
+      "kind": "waypointItem",
+      "params": {
+        "responseCode": 200,
+        "phrase": [79, 75],
+        "nrListItems": 1,
+        "itemId": 0,
+        "title": [97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 97, 55357, 56832],
+        "description": [2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325, 2325]
+      },
+      "counterStart": 63,
+      "plaintext": "00c8024f4b01002061616161616161616161616161616161616161616161616161616161612e2e2e5ae0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a495e0a4952e2e2e",
+      "encrypted": "e6abebd1223310db6faf56307d255c8b30620591cedb9d1c656140f81c9952e8b5b44c63328c0b09c1442f88e9a97272f490ec5f748f75d322cd7d06da9548395fd01f1f839b9fc84c396c9e6bce568597f0d54e0a1adafce39a4d87c043d62e0c9dd922561396b35c3b4ef6c120b96e0f79ef1335c901398bcc3588601d0d277702af695126b08a65ec962a6b4d5942d823b67bcebd427c9086e99d71925d31"
+    },
+    {
+      "kind": "waypointItem",
+      "params": {
+        "responseCode": -1,
+        "phrase": [],
+        "nrListItems": 3,
+        "itemId": 4,
+        "title": [32],
+        "description": [32]
+      },
+      "counterStart": 86,
+      "plaintext": "ffff00030401200120",
+      "encrypted": "e66a8a6b4eedd035db103f18ca6ef3125e4739003524a815bd9936d5abe93d9a"
+    },
+    {
+      "kind": "emptyList",
+      "params": {
+        "default": true
+      },
+      "counterStart": 109,
+      "plaintext": "00c8024f4b0000ffff",
+      "encrypted": "b037f7fb128074abc582a55c15df29ecc9ffad0aef4bf1d98874ea9360b8551e"
+    },
+    {
+      "kind": "emptyList",
+      "params": {
+        "default": false,
+        "responseCode": 404,
+        "phrase": [78, 111, 116, 32, 102, 111, 117, 110, 100]
+      },
+      "counterStart": 132,
+      "plaintext": "0194094e6f7420666f756e640000ffff",
+      "encrypted": "13c8d6ecae6b405833cf3212f1e3fce533861e04cde47bd64093e1b382290e6000d2cdc8c799f871fc175b5017d42ef8"
+    },
+    {
+      "kind": "emptyList",
+      "params": {
+        "default": false,
+        "responseCode": 500,
+        "phrase": null
+      },
+      "counterStart": 155,
+      "plaintext": "01f4ff0000ffff",
+      "encrypted": "3b1a5331726a3c15e40cfd320967985f92f15a192bdf917e9100d88b741f63ef"
+    }
+  ],
+  "asciiClean": [
+    {
+      "input": [],
+      "output": []
+    },
+    {
+      "input": [32],
+      "output": []
+    },
+    {
+      "input": [72, 101, 108, 108, 111],
+      "output": [72, 101, 108, 108, 111]
+    },
+    {
+      "input": [32, 32, 72, 101, 108, 108, 111, 32, 32, 32, 87, 111, 114, 108, 100, 32, 32],
+      "output": [72, 101, 108, 108, 111, 32, 87, 111, 114, 108, 100]
+    },
+    {
+      "input": [99, 97, 102, 233],
+      "output": [99, 97, 102]
+    },
+    {
+      "input": [84, 117, 114, 110, 32, 108, 101, 102, 116, 32, 111, 110, 116, 111, 32, 83, 116, 114, 97, 223, 101],
+      "output": [84, 117, 114, 110, 32, 108, 101, 102, 116, 32, 111, 110, 116, 111, 32, 83, 116, 114, 97, 32, 101]
+    },
+    {
+      "input": [97, 55357, 56832, 98],
+      "output": [97, 32, 98]
+    },
+    {
+      "input": [55357, 56832, 55357, 56832],
+      "output": []
+    },
+    {
+      "input": [116, 97, 98, 9, 104, 101, 114, 101],
+      "output": [116, 97, 98, 32, 104, 101, 114, 101]
+    },
+    {
+      "input": [110, 101, 119, 10, 108, 105, 110, 101],
+      "output": [110, 101, 119, 32, 108, 105, 110, 101]
+    },
+    {
+      "input": [0, 31, 127, 120],
+      "output": [120]
+    },
+    {
+      "input": [126, 116, 105, 108, 100, 101, 126],
+      "output": [126, 116, 105, 108, 100, 101, 126]
+    },
+    {
+      "input": [160, 110, 98, 115, 112, 160],
+      "output": [110, 98, 115, 112]
+    },
+    {
+      "input": [2325, 2375, 2354],
+      "output": []
+    },
+    {
+      "input": [120, 56320, 121],
+      "output": [120, 32, 121]
+    },
+    {
+      "input": [73, 116, 39, 115, 32, 53, 176, 67],
+      "output": [73, 116, 39, 115, 32, 53, 32, 67]
+    },
+    {
+      "input": [32, 32, 9, 32, 10, 32],
+      "output": []
+    }
+  ],
+  "handshakes": [
+    {
+      "name": "fresh_pair",
+      "isKnownBike": false,
+      "allowSilentReconnect": true,
+      "storedKeyPool": null,
+      "m1Start": 16,
+      "rngStart": 240,
+      "steps": [
+        {
+          "label": "m1",
+          "indication": "101112131415161718191a1b1c1d1e1f",
+          "bikePlain": null,
+          "reply": "f0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+          "replyPlain": "f0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+          "persistedKeys": null,
+          "authenticated": false,
+          "counterBefore": 240,
+          "counterAfter": 0,
+          "tempIv": "18191a1b1c1d1e1ff0f1f2f3f4f5f6f7",
+          "tempSecret": "f8f9fafbfcfdfeff1011121314151617",
+          "activeKey": null
+        },
+        {
+          "label": "bike HELLO",
+          "indication": "c382d0c4c758eef0d0abc0bd906ea7ed",
+          "bikePlain": "919800a6adb4bbc2c9d0d7dee5ecf3fa",
+          "reply": "d48f31f6202da029a9908893458219e6",
+          "replyPlain": "0001ff030005010708090a0b0c0d0e0f",
+          "persistedKeys": null,
+          "authenticated": false,
+          "counterBefore": 0,
+          "counterAfter": 16,
+          "tempIv": "18191a1b1c1d1e1ff0f1f2f3f4f5f6f7",
+          "tempSecret": "f8f9fafbfcfdfeff1011121314151617",
+          "activeKey": null
+        },
+        {
+          "label": "bike GENERATE_KEYS challenge",
+          "indication": "5caa7fe753b37b1c64f08ea70d04ae30",
+          "bikePlain": "929901a7aeb5bcc3cad1d8dfe6edf4fb",
+          "reply": "ac148ce873c8c8c4ffca1f8ab5b6d79e",
+          "replyPlain": "1011ff130215011718191a1b1c1d1e1f",
+          "persistedKeys": ["3e588f3bd6ecfa1453f78ef571f3f538", "458919a85dedabf02b606e69ee058102", "9ed20df9cfd83271622520b85eed857c", "a2ba627b02d8371629707cf32dee23a6", "a720368084f5f27e24fb690bea71d167", "c79f588b660c719d7bb73e9dc4b683dc", "8f3155545ac8850e4b0fc88189250444", "4763096afcb8cb3083ac0ce4f1f8a269", "fedbd78ef3f551aeb1d7ec2283159b78", "669f0f6833a0a51488789c87596bfcd5", "e10d0a6e71c85ae39f6d8209a854e603", "55a7090745d172ccea189702a964ac8d", "46906e653dd430cbccf8ff667764be44", "6aae42f93cabe2e930fb89bc51540ffc", "ae80e2d268f6f1ea2bd5dc5387e278e7", "2f2745a481a8093a7fb5dea5f759fd76"],
+          "authenticated": false,
+          "counterBefore": 16,
+          "counterAfter": 32,
+          "tempIv": "18191a1b1c1d1e1ff0f1f2f3f4f5f6f7",
+          "tempSecret": "f8f9fafbfcfdfeff1011121314151617",
+          "activeKey": null
+        },
+        {
+          "label": "bike key-select 16|5",
+          "indication": "63885ee837b15d69cb9342368d43e966",
+          "bikePlain": "939a15a8afb6bdc4cbd2d9e0e7eef5fc",
+          "reply": "08c81e3260e70c89c4b7f12b87ade92c",
+          "replyPlain": "2021ff231525012728292a2b2c2d2e2f",
+          "persistedKeys": null,
+          "authenticated": true,
+          "counterBefore": 32,
+          "counterAfter": 48,
+          "tempIv": "18191a1b1c1d1e1ff0f1f2f3f4f5f6f7",
+          "tempSecret": "f8f9fafbfcfdfeff1011121314151617",
+          "activeKey": "c79f588b660c719d7bb73e9dc4b683dc"
+        },
+        {
+          "label": "bike key-select again 16|9 (re-select, no second authenticated)",
+          "indication": "5d8821c6688630ddbf3bf37f68e257dc",
+          "bikePlain": "949b19a9b0b7bec5ccd3dae1e8eff6fd",
+          "reply": "89706c55bb56d69ccbeae3f63f31bc33",
+          "replyPlain": "3031ff331935013738393a3b3c3d3e3f",
+          "persistedKeys": null,
+          "authenticated": false,
+          "counterBefore": 48,
+          "counterAfter": 64,
+          "tempIv": "18191a1b1c1d1e1ff0f1f2f3f4f5f6f7",
+          "tempSecret": "f8f9fafbfcfdfeff1011121314151617",
+          "activeKey": "669f0f6833a0a51488789c87596bfcd5"
+        },
+        {
+          "label": "bike HELLO after auth",
+          "indication": "ac557b0810597d4b234744fe0e4d2cee",
+          "bikePlain": "959c00aab1b8bfc6cdd4dbe2e9f0f7fe",
+          "reply": "d304577c0aa321fe7a1b431975890ed7",
+          "replyPlain": "4041ff430045014748494a4b4c4d4e4f",
+          "persistedKeys": null,
+          "authenticated": false,
+          "counterBefore": 64,
+          "counterAfter": 80,
+          "tempIv": "18191a1b1c1d1e1ff0f1f2f3f4f5f6f7",
+          "tempSecret": "f8f9fafbfcfdfeff1011121314151617",
+          "activeKey": "669f0f6833a0a51488789c87596bfcd5"
+        }
+      ]
+    },
+    {
+      "name": "silent_reconnect",
+      "isKnownBike": true,
+      "allowSilentReconnect": true,
+      "storedKeyPool": ["3e588f3bd6ecfa1453f78ef571f3f538", "458919a85dedabf02b606e69ee058102", "9ed20df9cfd83271622520b85eed857c", "a2ba627b02d8371629707cf32dee23a6", "a720368084f5f27e24fb690bea71d167", "c79f588b660c719d7bb73e9dc4b683dc", "8f3155545ac8850e4b0fc88189250444", "4763096afcb8cb3083ac0ce4f1f8a269", "fedbd78ef3f551aeb1d7ec2283159b78", "669f0f6833a0a51488789c87596bfcd5", "e10d0a6e71c85ae39f6d8209a854e603", "55a7090745d172ccea189702a964ac8d", "46906e653dd430cbccf8ff667764be44", "6aae42f93cabe2e930fb89bc51540ffc", "ae80e2d268f6f1ea2bd5dc5387e278e7", "2f2745a481a8093a7fb5dea5f759fd76"],
+      "m1Start": 64,
+      "rngStart": 0,
+      "steps": [
+        {
+          "label": "m1",
+          "indication": "404142434445464748494a4b4c4d4e4f",
+          "bikePlain": null,
+          "reply": "000102030405060708090a0b0c0d0e0f",
+          "replyPlain": "000102030405060708090a0b0c0d0e0f",
+          "persistedKeys": null,
+          "authenticated": false,
+          "counterBefore": 0,
+          "counterAfter": 16,
+          "tempIv": "48494a4b4c4d4e4f0001020304050607",
+          "tempSecret": "08090a0b0c0d0e0f4041424344454647",
+          "activeKey": null
+        },
+        {
+          "label": "bike HELLO",
+          "indication": "ffa797b36aa1c758a99e78dbc612d56a",
+          "bikePlain": "969d00abb2b9c0c7ced5dce3eaf1f8ff",
+          "reply": "6655ebfe37a63fb2e6cd1c91851369ea",
+          "replyPlain": "1011ff130115011718191a1b1c1d1e1f",
+          "persistedKeys": null,
+          "authenticated": false,
+          "counterBefore": 16,
+          "counterAfter": 32,
+          "tempIv": "48494a4b4c4d4e4f0001020304050607",
+          "tempSecret": "08090a0b0c0d0e0f4041424344454647",
+          "activeKey": null
+        },
+        {
+          "label": "bike key-select 16|3",
+          "indication": "3d45b9dfde5872c665bb85581e7cb9a0",
+          "bikePlain": "979e13acb3bac1c8cfd6dde4ebf2f900",
+          "reply": "3c936d3bd887c2a1215e494bce346cc5",
+          "replyPlain": "2021ff231325012728292a2b2c2d2e2f",
+          "persistedKeys": null,
+          "authenticated": true,
+          "counterBefore": 32,
+          "counterAfter": 48,
+          "tempIv": "48494a4b4c4d4e4f0001020304050607",
+          "tempSecret": "08090a0b0c0d0e0f4041424344454647",
+          "activeKey": "a2ba627b02d8371629707cf32dee23a6"
+        }
+      ]
+    },
+    {
+      "name": "stall_fallback",
+      "isKnownBike": true,
+      "allowSilentReconnect": false,
+      "storedKeyPool": ["3e588f3bd6ecfa1453f78ef571f3f538", "458919a85dedabf02b606e69ee058102", "9ed20df9cfd83271622520b85eed857c", "a2ba627b02d8371629707cf32dee23a6", "a720368084f5f27e24fb690bea71d167", "c79f588b660c719d7bb73e9dc4b683dc", "8f3155545ac8850e4b0fc88189250444", "4763096afcb8cb3083ac0ce4f1f8a269", "fedbd78ef3f551aeb1d7ec2283159b78", "669f0f6833a0a51488789c87596bfcd5", "e10d0a6e71c85ae39f6d8209a854e603", "55a7090745d172ccea189702a964ac8d", "46906e653dd430cbccf8ff667764be44", "6aae42f93cabe2e930fb89bc51540ffc", "ae80e2d268f6f1ea2bd5dc5387e278e7", "2f2745a481a8093a7fb5dea5f759fd76"],
+      "m1Start": 85,
+      "rngStart": 128,
+      "steps": [
+        {
+          "label": "m1",
+          "indication": "55565758595a5b5c5d5e5f6061626364",
+          "bikePlain": null,
+          "reply": "808182838485868788898a8b8c8d8e8f",
+          "replyPlain": "808182838485868788898a8b8c8d8e8f",
+          "persistedKeys": null,
+          "authenticated": false,
+          "counterBefore": 128,
+          "counterAfter": 144,
+          "tempIv": "5d5e5f60616263648081828384858687",
+          "tempSecret": "88898a8b8c8d8e8f55565758595a5b5c",
+          "activeKey": null
+        },
+        {
+          "label": "bike HELLO",
+          "indication": "3ef25559e72a9bd7209070be72b3ac30",
+          "bikePlain": "989f00adb4bbc2c9d0d7dee5ecf3fa01",
+          "reply": "ffd920a5556dd6f68817b4ce45522024",
+          "replyPlain": "9091ff930095019798999a9b9c9d9e9f",
+          "persistedKeys": null,
+          "authenticated": false,
+          "counterBefore": 144,
+          "counterAfter": 160,
+          "tempIv": "5d5e5f60616263648081828384858687",
+          "tempSecret": "88898a8b8c8d8e8f55565758595a5b5c",
+          "activeKey": null
+        },
+        {
+          "label": "bike GENERATE_KEYS challenge",
+          "indication": "b83116684b5a190c12b742c246a6c7d0",
+          "bikePlain": "99a001aeb5bcc3cad1d8dfe6edf4fb02",
+          "reply": "4d5493dcb56da7643f882072ed3d02a3",
+          "replyPlain": "a0a1ffa302a501a7a8a9aaabacadaeaf",
+          "persistedKeys": ["74b2cde5df752a7394845a25bfba2962", "40189d84f025d8bf4092e54b816d44ed", "2692b568c46a10a9711921d905533927", "73618d3497d4156012487aa6ebce677e", "85def68ce4ef32d58158c6058c2f8bac", "a5811f352c4bd31b3221bdda61732403", "88657efad747db29e6c7804d316048db", "3fdd8d2ab6f9487f52db51aeb416faa8", "89adc398cea847137881cb0d710e15ef", "85713d966559b8e01ab214251be3419b", "a4ca45ed630fcee348eb1fe5e441b24f", "74aec9f22e7add36091dbaea0415db54", "25a7728c4650f3f3b6fcbdeeefb4ed8a", "8cbb5c76213d2cbed22eb3b5b0d0f4d2", "ee11cda08e0be6c128263e03357908fd", "13ff6a449b9a18cbf92ed67bc4df6dff"],
+          "authenticated": false,
+          "counterBefore": 160,
+          "counterAfter": 176,
+          "tempIv": "5d5e5f60616263648081828384858687",
+          "tempSecret": "88898a8b8c8d8e8f55565758595a5b5c",
+          "activeKey": null
+        },
+        {
+          "label": "bike key-select 16|0",
+          "indication": "2656a113ec544e9321b9a4f4b089a9a3",
+          "bikePlain": "9aa110afb6bdc4cbd2d9e0e7eef5fc03",
+          "reply": "4797046a8e22e44c731d4072f19da96a",
+          "replyPlain": "b0b1ffb310b501b7b8b9babbbcbdbebf",
+          "persistedKeys": null,
+          "authenticated": true,
+          "counterBefore": 176,
+          "counterAfter": 192,
+          "tempIv": "5d5e5f60616263648081828384858687",
+          "tempSecret": "88898a8b8c8d8e8f55565758595a5b5c",
+          "activeKey": "74b2cde5df752a7394845a25bfba2962"
+        }
+      ]
+    },
+    {
+      "name": "known_no_pool",
+      "isKnownBike": true,
+      "allowSilentReconnect": true,
+      "storedKeyPool": null,
+      "m1Start": 102,
+      "rngStart": 32,
+      "steps": [
+        {
+          "label": "m1",
+          "indication": "666768696a6b6c6d6e6f707172737475",
+          "bikePlain": null,
+          "reply": "202122232425262728292a2b2c2d2e2f",
+          "replyPlain": "202122232425262728292a2b2c2d2e2f",
+          "persistedKeys": null,
+          "authenticated": false,
+          "counterBefore": 32,
+          "counterAfter": 48,
+          "tempIv": "6e6f7071727374752021222324252627",
+          "tempSecret": "28292a2b2c2d2e2f666768696a6b6c6d",
+          "activeKey": null
+        },
+        {
+          "label": "bike HELLO",
+          "indication": "7514ac16914886ee981642ee1443d1a5",
+          "bikePlain": "9ba200b0b7bec5ccd3dae1e8eff6fd04",
+          "reply": "507c24a92fa179316a833e1afe30fd59",
+          "replyPlain": "3031ff330035013738393a3b3c3d3e3f",
+          "persistedKeys": null,
+          "authenticated": false,
+          "counterBefore": 48,
+          "counterAfter": 64,
+          "tempIv": "6e6f7071727374752021222324252627",
+          "tempSecret": "28292a2b2c2d2e2f666768696a6b6c6d",
+          "activeKey": null
+        }
+      ]
+    },
+    {
+      "name": "keyselect_before_keys",
+      "isKnownBike": false,
+      "allowSilentReconnect": true,
+      "storedKeyPool": null,
+      "m1Start": 119,
+      "rngStart": 48,
+      "steps": [
+        {
+          "label": "m1",
+          "indication": "7778797a7b7c7d7e7f80818283848586",
+          "bikePlain": null,
+          "reply": "303132333435363738393a3b3c3d3e3f",
+          "replyPlain": "303132333435363738393a3b3c3d3e3f",
+          "persistedKeys": null,
+          "authenticated": false,
+          "counterBefore": 48,
+          "counterAfter": 64,
+          "tempIv": "7f808182838485863031323334353637",
+          "tempSecret": "38393a3b3c3d3e3f7778797a7b7c7d7e",
+          "activeKey": null
+        },
+        {
+          "label": "bike key-select 16|2 (no pool)",
+          "indication": "6a699210b1f82d526b8bdbc951696186",
+          "bikePlain": "9ca312b1b8bfc6cdd4dbe2e9f0f7fe05",
+          "reply": null,
+          "replyPlain": null,
+          "persistedKeys": null,
+          "authenticated": false,
+          "counterBefore": 64,
+          "counterAfter": 64,
+          "tempIv": "7f808182838485863031323334353637",
+          "tempSecret": "38393a3b3c3d3e3f7778797a7b7c7d7e",
+          "activeKey": null
+        },
+        {
+          "label": "bike unknown cmd 7",
+          "indication": "355692381d8c62ba0b03861e589a37dd",
+          "bikePlain": "9da407b2b9c0c7ced5dce3eaf1f8ff06",
+          "reply": null,
+          "replyPlain": null,
+          "persistedKeys": null,
+          "authenticated": false,
+          "counterBefore": 64,
+          "counterAfter": 64,
+          "tempIv": "7f808182838485863031323334353637",
+          "tempSecret": "38393a3b3c3d3e3f7778797a7b7c7d7e",
+          "activeKey": null
+        },
+        {
+          "label": "bike cmd 32 (out of key-select range)",
+          "indication": "371fcc352574157b205d16feeebeb9b5",
+          "bikePlain": "9ea520b3bac1c8cfd6dde4ebf2f90007",
+          "reply": null,
+          "replyPlain": null,
+          "persistedKeys": null,
+          "authenticated": false,
+          "counterBefore": 64,
+          "counterAfter": 64,
+          "tempIv": "7f808182838485863031323334353637",
+          "tempSecret": "38393a3b3c3d3e3f7778797a7b7c7d7e",
+          "activeKey": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+name: Build
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  app:
+    runs-on: macos-26
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Is this version out already?
+        id: version
+        run: |
+          V=$(sed -n 's/.*MARKETING_VERSION: "\(.*\)".*/\1/p' project.yml)
+          echo "tag=v$V" >> "$GITHUB_OUTPUT"
+          gh release view "v$V" > /dev/null 2>&1 && echo "new=no" >> "$GITHUB_OUTPUT" || echo "new=yes" >> "$GITHUB_OUTPUT"
+      - name: Tests
+        if: steps.version.outputs.new == 'yes'
+        run: |
+          set -eo pipefail
+          python3 tools/check_symbols.py
+          swift test 2>&1 | tail -40
+      - name: Build for iPhone (unsigned)
+        if: steps.version.outputs.new == 'yes'
+        run: |
+          set -eo pipefail
+          brew install -q xcodegen && xcodegen generate
+          xcodebuild -project EasyTurn.xcodeproj -scheme EasyTurn -configuration Release \
+            -destination 'generic/platform=iOS' -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build > build.log 2>&1 \
+            || { grep -E "error:" build.log | sort -u | head -40; exit 1; }
+          mkdir -p Payload && cp -R build/Build/Products/Release-iphoneos/EasyTurn.app Payload/
+          zip -qr EasyTurn-unsigned.ipa Payload
+      - name: Release
+        if: steps.version.outputs.new == 'yes'
+        run: |
+          printf '%s\n' "Unsigned app for iPhone (iOS 17 or later). Install it with Sideloadly and your own Apple ID: see the guide in docs/HOW-TO.md." "" "Unofficial, tested on one motorcycle. Never handle the phone while riding." > notes.md
+          gh release create "${{ steps.version.outputs.tag }}" EasyTurn-unsigned.ipa --target "$GITHUB_SHA" --title "EasyTurn ${{ steps.version.outputs.tag }}" --notes-file notes.md
