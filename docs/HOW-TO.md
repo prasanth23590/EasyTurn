@@ -28,7 +28,7 @@ Building it yourself on a Mac: [README](../README.md#build-it-yourself).
 
 ## 1. Pair your bike
 
-<img src="images/terms.jpg" width="200" alt="Safety notice and terms"> <img src="images/welcome.jpg" width="200" alt="Welcome screen"> <img src="images/choose.jpg" width="200" alt="Choosing the bike"> <img src="images/confirm.jpg" width="200" alt="Confirm on the dash"> <img src="images/done.jpg" width="200" alt="Bike is ready">
+<img src="screens/terms.jpg" width="200" alt="Safety notice and terms"> <img src="screens/welcome.jpg" width="200" alt="Welcome screen"> <img src="screens/choose.jpg" width="200" alt="Choosing the bike"> <img src="screens/confirm.jpg" width="200" alt="Confirm on the dash"> <img src="screens/done.jpg" width="200" alt="Bike is ready">
 
 1. Read the safety notice and tap **Agree and Continue**.
 2. Close KTM's own KTMconnect app. The dash talks to one phone app at a time.
@@ -42,7 +42,7 @@ No bike nearby? **Try Without a Bike** shows on the phone what the dash would sh
 
 ## 2. Go somewhere
 
-<img src="images/home.jpg" width="200" alt="Home screen"> <img src="images/planner.jpg" width="200" alt="Where to"> <img src="images/route.jpg" width="200" alt="Route on the map"> <img src="images/pin.jpg" width="200" alt="Choosing a place on the map">
+<img src="screens/home.jpg" width="200" alt="Home screen"> <img src="screens/planner.jpg" width="200" alt="Where to"> <img src="screens/route.jpg" width="200" alt="Route on the map"> <img src="screens/pin.jpg" width="200" alt="Choosing a place on the map">
 
 1. Tap **Where to?** and type a place or an address. You can also paste coordinates.
 2. Check on the map that it is the right place, and pick a route.
@@ -66,7 +66,7 @@ If you share a place during a ride, the app asks whether to go there instead.
 
 ## 4. While riding
 
-<img src="images/ride.jpg" width="200" alt="Riding screen">
+<img src="screens/ride.jpg" width="200" alt="Riding screen">
 
 | The dash shows | It means |
 |---|---|
@@ -80,7 +80,7 @@ Directions end by themselves a while after you switch the bike off: about 2 minu
 
 ## 5. Use the handlebar buttons
 
-<img src="images/handlebar.jpg" width="200" alt="Handlebar shortcuts"> <img src="images/bikecheck.jpg" width="200" alt="Handlebar check">
+<img src="screens/handlebar.jpg" width="200" alt="Handlebar shortcuts"> <img src="screens/bikecheck.jpg" width="200" alt="Handlebar check">
 
 1. Before you ride: **Settings > Handlebar Shortcuts**. Choose what Up, Down, Set and Back do: nearest fuel, favourite place, mark this spot, show the trip on the dash,
    end directions.
@@ -94,7 +94,7 @@ Starting directions from the handlebar works only while a trip is being recorded
 
 ## 6. Rides
 
-<img src="images/trips.jpg" width="200" alt="Statistics and rides"> <img src="images/trip.jpg" width="200" alt="One ride">
+<img src="screens/trips.jpg" width="200" alt="Statistics and rides"> <img src="screens/trip.jpg" width="200" alt="One ride">
 
 - Turn on **Record Rides with Directions** (Settings > Privacy, or **Record My Rides** in the empty Rides tab), and every ride with directions is saved. Without directions, tap **Record a Ride** on the Go tab.
 - **Week, Month, Year, All** show what you rode: distance, time, average speed and about what the fuel cost, once you log fill-ups. After enough kilometres you also see whether
@@ -104,7 +104,7 @@ Starting directions from the handlebar works only while a trip is being recorded
 
 ## 7. Garage
 
-<img src="images/garage.jpg" width="200" alt="Garage">
+<img src="screens/garage.jpg" width="200" alt="Garage">
 
 - **Model:** choose your bike. The app asks after pairing, because the bike does not say which model it is, and shows a picture of it. You can also change it in Settings.
 - **Odometer:** enter what the dash shows. Recorded rides are added to it.
@@ -117,7 +117,7 @@ Starting directions from the handlebar works only while a trip is being recorded
 
 ## 8. Privacy and logs
 
-<img src="images/settings.jpg" width="200" alt="Settings"> <img src="images/privacy.jpg" width="200" alt="Privacy settings">
+<img src="screens/settings.jpg" width="200" alt="Settings"> <img src="screens/privacy.jpg" width="200" alt="Privacy settings">
 
 There is no account, no tracking and no server. Searches and your location go to Apple Maps. Everything else stays on the iPhone.
 **Settings > Appearance** switches between light, dark and what the iPhone does.

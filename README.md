@@ -5,7 +5,7 @@ A free iPhone app that shows turn-by-turn directions on the 5-inch dash of a Gen
 > **Unofficial.** Not affiliated with, endorsed by or supported by KTM AG, Pierer Mobility, Bajaj Auto, Apple or Google. Tested on one motorcycle. Use at your own
 > risk, and never handle the phone while riding.
 
-<img src="docs/images/home.jpg" width="200" alt="Home"> <img src="docs/images/route.jpg" width="200" alt="Route"> <img src="docs/images/ride.jpg" width="200" alt="Riding"> <img src="docs/images/trip.jpg" width="200" alt="Trip">
+<img src="docs/screens/home.jpg" width="200" alt="Home"> <img src="docs/screens/route.jpg" width="200" alt="Route"> <img src="docs/screens/ride.jpg" width="200" alt="Riding"> <img src="docs/screens/trip.jpg" width="200" alt="Trip">
 
 *iPhone simulator, practice dash, sample data.*
 
