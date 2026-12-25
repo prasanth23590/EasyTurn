@@ -37,7 +37,7 @@ struct DashMirrorView: View {
             VStack(spacing: 8) {
                 Image(systemName: "checkmark.circle.fill")
                     .font(.system(size: 34, weight: .medium)).foregroundStyle(.green)
-                Text("Ready").font(.headline).foregroundStyle(.white)
+                Text("Ready").font(.app(.headline)).foregroundStyle(.white)
             }
         } else {
             VStack(alignment: .leading, spacing: 0) {
@@ -47,8 +47,8 @@ struct DashMirrorView: View {
                     }
                     VStack(alignment: .leading, spacing: 2) {
                         Text(mirror.distance ?? " ")
-                            .font(.system(size: 38, weight: .bold, design: .rounded)).monospacedDigit()
-                        Text(mirror.road ?? " ").font(.headline).foregroundStyle(.white.opacity(0.8))
+                            .font(.app(size: 38, .bold, relativeTo: .largeTitle)).monospacedDigit()
+                        Text(mirror.road ?? " ").font(.app(.headline)).foregroundStyle(.white.opacity(0.8))
                             .lineLimit(2) // like the dash
                     }
                     .lineLimit(1).minimumScaleFactor(0.5)
@@ -59,7 +59,7 @@ struct DashMirrorView: View {
                     Spacer()
                     Text(mirror.remaining ?? " ")
                 }
-                .font(.subheadline.weight(.semibold)).monospacedDigit()
+                .font(.app(.subheadline, .semibold)).monospacedDigit()
                 .foregroundStyle(.white.opacity(0.65))
             }
             .foregroundStyle(.white)

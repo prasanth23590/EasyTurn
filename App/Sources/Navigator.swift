@@ -97,6 +97,13 @@ final class Navigator: NSObject {
         saveHistory()
     }
 
+    #if DEBUG
+    /// For pictures of the app. Not kept.
+    func showSampleRecents() {
+        recents = [Place(name: "Gateway of India", detail: "Colaba, Mumbai", point: GeoPoint(18.9220, 72.8347)), Place(name: "Marine Drive", detail: "Churchgate, Mumbai", point: GeoPoint(18.9432, 72.8231))]
+    }
+    #endif
+
     private func saveHistory() {
         recents = history.map(\.place)
         if history.isEmpty { UserDefaults.standard.removeObject(forKey: Self.recentsKey) }

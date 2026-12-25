@@ -197,6 +197,8 @@ clearing with `UNKNOWN 0` leaves the banner stuck on screen.
 
 ## Services seen on a 2026 390 (software APP_CV08)
 
+* **The bike model is not reported.** `180a` describes the Bluetooth unit: model `96314086000` (KTM part number of the connectivity unit, also sold for the 200 Duke),
+  manufacturer `CCU_JNS_1_1`, software `APP_CV08`. Asking for the frame number (`0001`, 32 bytes encrypted) fails with "invalid length".
 * **0600 (PRPC telemetry) is absent**, so RPM, gear, temperatures, fuel level and tyre pressure are not available to an app.
 * **0200**: six characteristics 0201 to 0206, all read, write, notify, indicate. **0300**: 2A25 (serial), 0302 (read, write), 0303 (write),
   possibly for updates. The app never writes to either.

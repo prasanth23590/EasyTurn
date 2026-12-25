@@ -38,7 +38,7 @@ struct PairingSheet: View {
         }
         .presentationDetents([.medium, .large])
         .presentationCornerRadius(36)
-        .presentationBackground(Color(.systemBackground))
+        .presentationBackground(Color.canvas)
         .interactiveDismissDisabled(chosen != nil && step != .done)
         .sensoryFeedback(.success, trigger: model.isAuthenticated) { _, now in now }
         .sensoryFeedback(.warning, trigger: model.awaitingAddDevice) { _, now in now }
@@ -79,15 +79,15 @@ struct PairingSheet: View {
                             model.connect(bike)
                         } label: {
                             HStack(spacing: 14) {
-                                Image(systemName: "speedometer").font(.title3).foregroundStyle(Color.accentColor)
-                                Text(bike.name).font(.headline).foregroundStyle(Color.primary)
+                                IconTile(symbol: "speedometer")
+                                Text(bike.name).font(.app(.headline)).foregroundStyle(Color.primary)
                                 Spacer()
                                 Image(systemName: "wifi", variableValue: Double(bike.rssi + 95) / 45)
                                     .foregroundStyle(.secondary)
                                     .accessibilityLabel(bike.rssi > -70 ? "Close by" : "Further away")
                             }
-                            .padding(.horizontal, 18).frame(minHeight: 60)
-                            .background(Color(.tertiarySystemFill), in: .rect(cornerRadius: 20, style: .continuous))
+                            .padding(.horizontal, 18).frame(minHeight: 66)
+                            .background(Color.backdrop, in: .rect(cornerRadius: 20, style: .continuous))
                         }
                         .buttonStyle(.plain)
                     }
@@ -103,8 +103,13 @@ struct PairingSheet: View {
         case .issue(let issue):
             page("exclamationmark.triangle", issue.title, issue.message)
         case .done:
-            page("checkmark.circle.fill", "\(model.knownBikeName ?? "Your Bike") Is Ready",
-                 "It reconnects by itself whenever the ignition is on.", tint: .green)
+            VStack(spacing: 24) {
+                page("checkmark.circle.fill", "\(model.knownBikeName ?? "Your Bike") Is Ready",
+                     "It reconnects by itself whenever the ignition is on.", tint: .green)
+                BikeModelRow()
+                    .padding(.horizontal, 18).frame(minHeight: 66)
+                    .background(Color.backdrop, in: .rect(cornerRadius: 20, style: .continuous))
+            }
         }
     }
 
@@ -133,7 +138,7 @@ struct PairingSheet: View {
 
     private func heading(_ title: String, _ text: String) -> some View {
         VStack(spacing: 8) {
-            Text(title).font(.title.bold()).accessibilityAddTraits(.isHeader)
+            Text(title).font(.app(.title, .bold)).accessibilityAddTraits(.isHeader)
             Text(text).foregroundStyle(.secondary)
         }
         .multilineTextAlignment(.center)

@@ -37,7 +37,7 @@ struct LegalView: View {
             VStack(alignment: .leading, spacing: 12) {
                 ForEach(Array(document.text.split(separator: "\n").enumerated()), id: \.offset) { _, line in
                     if line.hasPrefix("## ") {
-                        Text(line.dropFirst(3)).font(.title3.bold()).padding(.top, 12).accessibilityAddTraits(.isHeader)
+                        Text(line.dropFirst(3)).font(.app(.title3, .bold)).padding(.top, 12).accessibilityAddTraits(.isHeader)
                     } else if line.hasPrefix("- ") {
                         HStack(alignment: .firstTextBaseline, spacing: 10) {
                             Text("\u{2022}").accessibilityHidden(true)
@@ -52,6 +52,7 @@ struct LegalView: View {
             .padding(20)
             .frame(maxWidth: .infinity, alignment: .leading)
         }
+        .background(Color.canvas)
         .navigationTitle(document.title)
         .navigationBarTitleDisplayMode(.inline)
     }
@@ -70,47 +71,47 @@ struct AgreementView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 24) {
-                Text("Before You Ride").font(.largeTitle.bold()).accessibilityAddTraits(.isHeader)
+                Text("Before You Ride").font(.app(.largeTitle, .bold)).accessibilityAddTraits(.isHeader)
                 item("eye", "Eyes on the Road", "Set your destination before you ride. Stop somewhere safe to use the phone.")
                 item("signpost.right", "Signs Come First", "Directions can be wrong or late. Follow road signs, traffic laws and your own judgment.")
-                item("hand.raised", "Your Data Stays Here", "Location goes only to Apple Maps, for places and routes. Trips are saved only if you choose. No account, no tracking.")
+                item("hand.raised", "Your Data Stays Here", "Location goes only to Apple Maps, for places and routes. Rides are saved only if you choose. No account, no tracking.")
                 Text("YOUR USE OF THIS REAL TIME ROUTE GUIDANCE APPLICATION IS AT YOUR SOLE RISK. LOCATION DATA MAY NOT BE ACCURATE.")
-                    .font(.footnote.weight(.semibold))
+                    .font(.app(.footnote, .semibold))
                 VStack(alignment: .leading, spacing: 6) {
-                    Toggle("Save Diagnostic Logs", isOn: $savesLogs).font(.headline)
+                    Toggle("Save Diagnostic Logs", isOn: $savesLogs).font(.app(.headline))
                     Text("Off unless you turn it on. Records the Bluetooth exchange and the roads shown, on this iPhone only, for up to 7 days.")
-                        .font(.footnote).foregroundStyle(.secondary)
+                        .font(.app(.footnote)).foregroundStyle(.secondary)
                 }
                 .card()
                 HStack(spacing: 24) {
                     Button("Terms of Use") { document = .terms }
                     Button("Privacy Policy") { document = .privacy }
                 }
-                .font(.subheadline.weight(.semibold))
+                .font(.app(.subheadline, .semibold))
             }
             .padding(.horizontal, 24).padding(.top, 40).padding(.bottom, 24)
         }
         .safeAreaInset(edge: .bottom) {
             VStack(spacing: 10) {
                 Text("By continuing you accept the Terms of Use and have read the Privacy Policy.")
-                    .font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center)
+                    .font(.app(.footnote)).foregroundStyle(.secondary).multilineTextAlignment(.center)
                 Button { accepted = Legal.version } label: { Text("Agree and Continue").bold().frame(maxWidth: .infinity) }
                     .primaryAction()
             }
             .padding(.horizontal, 24).padding(.vertical, 12)
-            .background(.regularMaterial)
+            .background(Color.canvas)
         }
-        .background(Color(.systemGroupedBackground))
+        .background(Color.canvas)
         .onChange(of: savesLogs) { _, on in Task { await DashLog.shared.setSaving(on) } }
         .sheet(item: $document) { shown in NavigationStack { LegalView(document: shown).doneButton() } }
     }
 
     private func item(_ symbol: String, _ title: String, _ text: String) -> some View {
         HStack(alignment: .top, spacing: 16) {
-            Image(systemName: symbol).font(.title2).foregroundStyle(Color.accentColor).frame(width: 36).accessibilityHidden(true)
+            IconTile(symbol: symbol)
             VStack(alignment: .leading, spacing: 2) {
-                Text(title).font(.headline)
-                Text(text).font(.subheadline).foregroundStyle(.secondary)
+                Text(title).font(.app(.headline))
+                Text(text).font(.app(.subheadline)).foregroundStyle(.secondary)
             }
         }
         .accessibilityElement(children: .combine)
@@ -141,9 +142,9 @@ struct PrivacySettings: View {
                 Toggle("Record Rides with Directions", isOn: $recordsTrips)
                 Toggle("Remember Where I Parked", isOn: $parking)
                     .onChange(of: parking) { _, on in if !on { store.garage.parked = nil } }
-                Button("Delete All Trips", role: .destructive) { confirmTrips = true }.disabled(store.trips.isEmpty)
+                Button("Delete All Rides", role: .destructive) { confirmTrips = true }.disabled(store.trips.isEmpty)
             } footer: {
-                Text("Trips save the route you rode, with times and speeds, on this iPhone. They are kept until you delete them.")
+                Text("Saved rides hold the route you rode, with times and speeds, on this iPhone. They are kept until you delete them.")
             }
             Section {
                 Button("Clear Recent Places") { navigator.clearRecents() }.disabled(navigator.recents.isEmpty)
@@ -155,11 +156,12 @@ struct PrivacySettings: View {
                 Text("Removes your bike and its pairing keys, trips, fuel and service records, places, Icon Check answers, logs and settings from this iPhone.")
             }
         }
+        .themedList()
         .navigationTitle("Privacy")
         .navigationBarTitleDisplayMode(.inline)
         .onChange(of: savesLogs) { _, on in Task { await DashLog.shared.setSaving(on) } }
-        .confirmationDialog("Delete All Trips?", isPresented: $confirmTrips, titleVisibility: .visible) {
-            Button("Delete All Trips", role: .destructive) { store.deleteTrips() }
+        .confirmationDialog("Delete All Rides?", isPresented: $confirmTrips, titleVisibility: .visible) {
+            Button("Delete All Rides", role: .destructive) { store.deleteTrips() }
         }
         .confirmationDialog("Delete All Data?", isPresented: $confirm, titleVisibility: .visible) {
             Button("Delete All Data", role: .destructive) {

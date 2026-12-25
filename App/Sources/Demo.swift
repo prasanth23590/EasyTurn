@@ -44,7 +44,8 @@ struct DemoRoot: View {
         .task {
             UserDefaults.standard.set([.terms, .film].contains(demo) ? 0 : Legal.version, forKey: Legal.acceptedKey)
             applySample()
-            if [.film, .trips, .trip, .garage].contains(demo) { loadLogbook() }
+            if [.film, .home, .trips, .trip, .garage].contains(demo) { loadLogbook() }
+            if demo == .home { navigator.showSampleRecents() }
             switch demo {
             case .home, .check, .waiting: check.loadDemo(5)
             case .roundabout: check.loadDemo(17)
@@ -80,11 +81,12 @@ struct DemoRoot: View {
     /// Invented rides on a made-up loop.
     private func loadLogbook() {
         store.eraseAll()
-        for (n, day) in [40, 9, 2].enumerated() {
+        let days = [40, 26, 12, 9, 8, 4, 2, 1]
+        for (n, day) in days.enumerated() {
             let start = Date().addingTimeInterval(Double(-day) * 86_400)
-            var r = TripRecorder(start: start, name: n == 1 ? "Sample Loop" : ""), a = 0.0
-            for t in 0..<1500 {
-                let v = 14 + 8 * sin(Double(t) / 60) + (t % 400 > 385 ? -12 : 0)
+            var r = TripRecorder(start: start, name: n == days.count - 2 ? "Sample Loop" : ""), a = 0.0
+            for t in 0..<(1500 + n % 3 * 900) {
+                let v = 14 + 8 * sin(Double(t) / 60) + (t % 400 > 385 && n < 5 ? -12 : 0)
                 a += v / 3000
                 r.add(.init(time: start.addingTimeInterval(Double(t)), point: GeoPoint(19.085 + 0.027 * sin(a), 72.89 + 0.02 * sin(2 * a) + Double(n) * 0.002),
                             accuracy: 5, altitude: 900 + 40 * sin(a), speed: max(0, v)))
@@ -92,6 +94,7 @@ struct DemoRoot: View {
             }
             store.finish(r)
         }
+        store.garage.model = .adventureX390
         store.garage.setReading(6964)
         for (d, km, l, c) in [(30, 6100.0, 11.2, 1150.0), (18, 6420, 10.4, 1068), (4, 6760, 11.5, 1181)] {
             store.garage.add(FuelFill(date: Date().addingTimeInterval(Double(-d) * 86_400), odometer: km, litres: l, cost: c, full: true))
@@ -146,7 +149,7 @@ struct DemoRoot: View {
         case .confirm, .issue, .done:
             WelcomeView {}.sheet(isPresented: .constant(true)) { PairingSheet(chosen: "KTM0000") }
         case .home, .waiting, .reconfirm: MainTabs()
-        case .trips: MainTabs(tab: .trips)
+        case .trips: MainTabs(tab: .rides)
         case .trip: NavigationStack { TripDetailView(trip: store.trips[1]) }
         case .garage: MainTabs(tab: .garage)
         case .bikecheck: NavigationStack { HandlebarCheckView() }

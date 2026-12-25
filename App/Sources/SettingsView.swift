@@ -6,6 +6,7 @@ struct SettingsView: View {
     @Environment(DashModel.self) private var model
     @Environment(DashCheck.self) private var check
     @Environment(Navigator.self) private var navigator
+    @AppStorage(Appearance.key) private var appearance = Appearance.system
     @State private var confirmForget = false
     @State private var checking = false
 
@@ -14,11 +15,16 @@ struct SettingsView: View {
             List {
                 Section("Bike") {
                     LabeledContent("Name", value: model.isPractice ? "Practice Dash" : model.knownBikeName ?? "Unknown")
+                    BikeModelRow()
                     ForEach(["Model", "Firmware", "Hardware", "Software"], id: \.self) { key in
-                        if let value = model.deviceInfo[key] { LabeledContent(key, value: value) }
+                        // What the Bluetooth unit calls its model is its own part number, not the bike's model.
+                        if let value = model.deviceInfo[key] { LabeledContent(key == "Model" ? "Connectivity Unit" : key, value: value) }
                     }
                 }
-                Section { NavigationLink("Handlebar Shortcuts") { HandlebarSettings() } }
+                Section {
+                    Picker("Appearance", selection: $appearance) { ForEach(Appearance.allCases) { Text($0.title).tag($0) } }
+                    NavigationLink("Handlebar Shortcuts") { HandlebarSettings() }
+                }
                 Section {
                     Button { checking = true } label: {
                         LabeledContent("Icon Check", value: "\(check.done) of \(DashCheck.total)")
@@ -41,6 +47,7 @@ struct SettingsView: View {
                     }
                 }
             }
+            .themedList()
             .navigationTitle("Settings")
             .doneButton()
             .fullScreenCover(isPresented: $checking) { DashCheckView() }
@@ -92,6 +99,7 @@ struct DashToolsView: View {
             }
             .disabled(!model.isAuthenticated)
         }
+        .themedList()
         .navigationTitle("Dash Tools")
         .navigationBarTitleDisplayMode(.inline)
     }
@@ -108,11 +116,11 @@ struct LogView: View {
         let shown = query.isEmpty ? lines : lines.filter { $0.formatted.localizedCaseInsensitiveContains(query) }
         List {
             Text(saves ? Self.privacyNote : "This log is not being saved. To share it, turn on Save Diagnostic Logs under Settings, Privacy.")
-                .font(.footnote).foregroundStyle(.secondary)
+                .font(.app(.footnote)).foregroundStyle(.secondary)
             Section {
                 ForEach(shown.reversed()) { line in
                     VStack(alignment: .leading, spacing: 2) {
-                        Text("\(line.time)  \(line.tag)").font(.caption2).foregroundStyle(.secondary)
+                        Text("\(line.time)  \(line.tag)").font(.app(.caption2)).foregroundStyle(.secondary)
                         Text(line.text).font(.caption.monospaced()).textSelection(.enabled)
                     }
                 }
@@ -158,13 +166,21 @@ struct AboutView: View {
                 }
                 NavigationLink("MIT License") {
                     ScrollView {
-                        Text(LicenseText.navigatorGen3MIT).font(.footnote).textSelection(.enabled).padding()
+                        Text(LicenseText.navigatorGen3MIT).font(.app(.footnote)).textSelection(.enabled).padding()
                     }
                     .navigationTitle("MIT License").navigationBarTitleDisplayMode(.inline)
                 }
             }
-            Section { Text("EasyTurn is MIT licensed, Copyright (c) 2026 the EasyTurn authors.").font(.footnote) }
+            Section("Typeface") {
+                Text("Figtree, Copyright 2022 The Figtree Project Authors, used under the SIL Open Font License 1.1.")
+                NavigationLink("Open Font License") {
+                    ScrollView { Text(LicenseText.figtree).font(.app(.footnote)).textSelection(.enabled).padding() }
+                        .navigationTitle("Open Font License").navigationBarTitleDisplayMode(.inline)
+                }
+            }
+            Section { Text("EasyTurn is MIT licensed, Copyright (c) 2026 the EasyTurn authors.").font(.app(.footnote)) }
         }
+        .themedList()
         .navigationTitle("About")
         .navigationBarTitleDisplayMode(.inline)
     }

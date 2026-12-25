@@ -1,0 +1,36 @@
+name: Preview
+on:
+  push:
+    branches: [preview]
+permissions:
+  contents: read
+jobs:
+  phone:
+    runs-on: macos-26
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          set -eo pipefail
+          python3 tools/check_symbols.py
+          brew install -q xcodegen && xcodegen generate
+          for C in Release AppStore; do
+            xcodebuild -project EasyTurn.xcodeproj -scheme EasyTurn -configuration $C -destination 'generic/platform=iOS' -derivedDataPath build \
+              CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build > build-$C.log 2>&1 || { grep -E "error:" build-$C.log | sort -u | head -40; exit 1; }
+            grep -E "warning:.*App/Sources" build-$C.log | sort -u | head -20 || true
+          done
+          mkdir -p Payload && cp -R build/Build/Products/Release-iphoneos/EasyTurn.app Payload/ && zip -qr EasyTurn-unsigned.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with: { name: ipa, path: EasyTurn-unsigned.ipa }
+  screens:
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          set -eo pipefail
+          brew install -q xcodegen && xcodegen generate
+          ONLY=guide bash tools/screens.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: shots, path: shots }

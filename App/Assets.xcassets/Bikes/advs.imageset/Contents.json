@@ -1,0 +1,22 @@
+{
+  "images": [
+    {
+      "filename": "advs.jpg",
+      "idiom": "universal"
+    },
+    {
+      "filename": "advs-dark.jpg",
+      "idiom": "universal",
+      "appearances": [
+        {
+          "appearance": "luminosity",
+          "value": "dark"
+        }
+      ]
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

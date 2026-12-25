@@ -1,0 +1,22 @@
+{
+  "images": [
+    {
+      "filename": "enduro125.jpg",
+      "idiom": "universal"
+    },
+    {
+      "filename": "enduro125-dark.jpg",
+      "idiom": "universal",
+      "appearances": [
+        {
+          "appearance": "luminosity",
+          "value": "dark"
+        }
+      ]
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

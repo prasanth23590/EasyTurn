@@ -14,6 +14,7 @@ final class AppDelegate: NSObject, UIApplicationDelegate {
 
     func application(_ application: UIApplication,
                      didFinishLaunchingWithOptions options: [UIApplication.LaunchOptionsKey: Any]? = nil) -> Bool {
+        Appearance.styleBars()
         model.onConnectionChange = { [weak self] in
             self?.tracker.bikeConnected($0)
             self?.navigator.bikeConnected($0)

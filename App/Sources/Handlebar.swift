@@ -15,7 +15,7 @@ final class HandlebarActions {
             case .fuel: return "Go to Nearest Fuel"
             case .favourite: return "Go to Favourite Place"
             case .mark: return "Mark This Spot"
-            case .summary: return "Show Trip on Dash"
+            case .summary: return "Show Ride on Dash"
             case .end: return "End Directions"
             }
         }
@@ -86,6 +86,7 @@ struct HandlebarSettings: View {
                 Text("From the handlebar, directions can start only while you are already recording a trip or following a route. iOS does not let a locked phone start using location.")
             }
         }
+        .themedList()
         .navigationTitle("Handlebar Shortcuts")
         .navigationBarTitleDisplayMode(.inline)
     }

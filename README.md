@@ -15,7 +15,8 @@ A free iPhone app that shows turn-by-turn directions on the 5-inch dash of a Gen
 - **Places from anywhere:** search, share from Google Maps or Waze, or tap a spot on the map. Routes come from Apple Maps.
 - **Connects by itself** when you switch the ignition on.
 - **Handlebar buttons** for nearest fuel, a favourite place, marking a spot and more.
-- **Trips** with map and speeds, and a **Garage** for fuel, service, parking spot and specifications.
+- **Rides** with maps, speeds and statistics by week, month and year, and a **Garage** for fuel, service, parking spot and specifications.
+- **Light and dark mode**, and a picture of your bike: 19 KTM and Husqvarna models, our own 3D drawings.
 - **Private:** no account, no tracking, no server.
 
 ## Install
