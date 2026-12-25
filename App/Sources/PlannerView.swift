@@ -13,7 +13,8 @@ struct PlannerView: View {
         @Bindable var navigator = navigator
         NavigationStack {
             list
-                .navigationTitle("Where To?")
+                .themedList()
+                .navigationTitle("Where to?")
                 .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always), prompt: "Place or address")
                 .onChange(of: query) { _, text in search.update(text, near: navigator.position) }
                 .onSubmit(of: .search) {
@@ -39,27 +40,27 @@ struct PlannerView: View {
     private var list: some View {
         List {
             if let problem = navigator.problem, navigator.destination == nil {
-                Label(problem, systemImage: "exclamationmark.triangle.fill").foregroundStyle(Color.accentColor)
+                Label(problem, systemImage: "exclamationmark.triangle.fill").foregroundStyle(Color.caution)
             }
             if query.isEmpty {
                 Section {
                     HStack {
                         VStack(alignment: .leading, spacing: 2) {
-                            Text("From Google Maps or Waze").font(.headline)
+                            Text("From Google Maps or Waze").font(.app(.headline))
                             Text("Tap Share on a place, then EasyTurn. Or copy its link and paste it here.")
-                                .font(.subheadline).foregroundStyle(.secondary)
+                                .font(.app(.subheadline)).foregroundStyle(.secondary)
                         }
                         Spacer(minLength: 12)
                         PasteButton(payloadType: String.self) { texts in
                             Task { @MainActor in if let text = texts.first { navigator.open(text) } }
                         }
-                        .labelStyle(.iconOnly).buttonBorderShape(.capsule).tint(.buttonFill)
+                        .labelStyle(.iconOnly).buttonBorderShape(.circle).tint(.brand)
                     }
                 }
                 if !navigator.recents.isEmpty {
                     Section("Recent") {
                         ForEach(navigator.recents) { place in
-                            Button { navigator.plan(place) } label: { PlaceRow(symbol: "clock", title: place.name, detail: place.detail) }
+                            Button { navigator.plan(place) } label: { PlaceRow(symbol: "clock.arrow.circlepath", title: place.name, detail: place.detail) }
                         }
                     }
                 }
@@ -67,12 +68,12 @@ struct PlannerView: View {
                 ForEach(search.results, id: \.self) { result in
                     Button {
                         navigator.plan { try await search.place(for: result) }
-                    } label: { PlaceRow(symbol: "mappin.circle.fill", title: result.title, detail: result.subtitle) }
+                    } label: { PlaceRow(symbol: "mappin", title: result.title, detail: result.subtitle) }
                 }
             }
             Section {
                 Button { navigator.pinRequest = .init(name: nil, near: navigator.position) } label: {
-                    PlaceRow(symbol: "map.circle.fill", title: "Choose on the Map", detail: "For places the search doesn\u{2019}t list")
+                    PlaceRow(symbol: "map", title: "Choose on the Map", detail: "For places the search doesn\u{2019}t list")
                 }
             }
         }
@@ -93,7 +94,7 @@ private struct PinPicker: View {
                 Map(initialPosition: request.near.map {
                     .region(MKCoordinateRegion(center: .init($0), latitudinalMeters: request.exact ? 1500 : 12_000, longitudinalMeters: request.exact ? 1500 : 12_000))
                 } ?? .userLocation(fallback: .automatic)) {
-                    if let pin { Marker(request.name ?? "Here", coordinate: .init(pin)).tint(Color.buttonFill) }
+                    if let pin { Marker(request.name ?? "Here", coordinate: .init(pin)).tint(Color.brand) }
                     UserAnnotation()
                 }
                 .mapStyle(satellite ? .hybrid : .standard)
@@ -110,7 +111,7 @@ private struct PinPicker: View {
                     } label: { Text("Get Directions").bold().frame(maxWidth: .infinity) }
                     .primaryAction().disabled(pin == nil)
                 }
-                .padding(20).background(.regularMaterial)
+                .padding(20).background(Color.canvas)
             }
             .navigationTitle("Choose on the Map").navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -128,11 +129,11 @@ struct PlaceRow: View {
 
     var body: some View {
         HStack(spacing: 14) {
-            Image(systemName: symbol).font(.title2).foregroundStyle(Color.accentColor).accessibilityHidden(true)
+            IconTile(symbol: symbol)
             VStack(alignment: .leading, spacing: 2) {
-                Text(title).foregroundStyle(Color.primary)
+                Text(title).font(.app(.headline)).foregroundStyle(Color.primary)
                 // `Color.secondary`, because the hierarchical style takes on a button's tint.
-                if !detail.isEmpty { Text(detail).font(.subheadline).foregroundStyle(Color.secondary).lineLimit(1) }
+                if !detail.isEmpty { Text(detail).font(.app(.subheadline)).foregroundStyle(Color.secondary).lineLimit(1) }
             }
             Spacer(minLength: 0)
         }
@@ -144,6 +145,7 @@ struct RoutePreview: View {
     @Environment(Navigator.self) private var navigator
     @Environment(DashModel.self) private var model
     @Environment(\.openURL) private var openURL
+    @Environment(\.colorScheme) private var scheme
     @State private var camera = MapCameraPosition.automatic
 
     var body: some View {
@@ -152,9 +154,9 @@ struct RoutePreview: View {
                 if i != navigator.selected { line(i).stroke(Color.gray.opacity(0.7), lineWidth: 6) }
             }
             if navigator.routes.indices.contains(navigator.selected) {
-                line(navigator.selected).stroke(Color.dashInk, lineWidth: 7)
+                line(navigator.selected).stroke(Color.route(scheme), lineWidth: 8)
             }
-            if let place = navigator.destination { Marker(place.name, coordinate: place.coordinate).tint(Color.buttonFill) }
+            if let place = navigator.destination { Marker(place.name, coordinate: place.coordinate).tint(Color.brand) }
             UserAnnotation()
         }
         .safeAreaInset(edge: .bottom, spacing: 0) { panel }
@@ -180,23 +182,23 @@ struct RoutePreview: View {
                 ForEach(navigator.routes.indices, id: \.self) { i in option(i) }
                 if let gap = navigator.gapToPlace, gap > 100 {
                     Text("Apple Maps has no road to the exact spot. This route ends about \(TripText.distance(gap)) away.")
-                        .font(.footnote).foregroundStyle(Color.accentColor).multilineTextAlignment(.center)
+                        .font(.app(.footnote)).foregroundStyle(Color.caution).multilineTextAlignment(.center)
                 }
                 if navigator.approximateOnly {
                     Text("Turn on Precise Location for this app in Settings. Turns can\u{2019}t be followed without it.")
-                        .font(.footnote).foregroundStyle(Color.accentColor).multilineTextAlignment(.center)
+                        .font(.app(.footnote)).foregroundStyle(Color.caution).multilineTextAlignment(.center)
                     settingsButton
                 } else {
                     Button { navigator.start() } label: { Text("Start").bold().frame(maxWidth: .infinity) }
                         .primaryAction().disabled(navigator.routes.isEmpty)
                     if !model.isAuthenticated {
-                        Text("Directions appear on the dash once it connects.").font(.footnote).foregroundStyle(.secondary)
+                        Text("Directions appear on the dash once it connects.").font(.app(.footnote)).foregroundStyle(.secondary)
                     }
                 }
             }
         }
         .padding(20)
-        .background(.regularMaterial)
+        .background(Color.canvas)
     }
 
     private var settingsButton: some View {
@@ -210,10 +212,10 @@ struct RoutePreview: View {
         return Button { withAnimation(.snappy) { navigator.selected = i } } label: {
             HStack {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(TripText.duration(route.expectedTime)).font(.title3.bold())
+                    Text(TripText.duration(route.expectedTime)).font(.app(.title3, .bold))
                     Text(route.name.isEmpty ? TripText.distance(route.path.length)
                                             : "\(TripText.distance(route.path.length)) via \(route.name)")
-                        .font(.subheadline).foregroundStyle(.secondary).lineLimit(1)
+                        .font(.app(.subheadline)).foregroundStyle(.secondary).lineLimit(1)
                 }
                 Spacer()
                 Text(TripText.arrival(route.expectedTime)).foregroundStyle(.secondary).monospacedDigit()
@@ -233,7 +235,7 @@ enum TripText {
     static func duration(_ seconds: Double, zero: String) -> String { seconds < 1 ? zero : duration(seconds) }
     static func duration(_ seconds: Double) -> String {
         let minutes = max(1, Int((seconds / 60).rounded()))
-        return minutes < 60 ? "\(minutes) min" : "\(minutes / 60) hr \(minutes % 60) min"
+        return minutes < 60 ? "\(minutes) min" : minutes % 60 == 0 ? "\(minutes / 60) hr" : "\(minutes / 60) hr \(minutes % 60) min"
     }
     static func distance(_ metres: Double) -> String { DashText.distance(metres) }
     static func arrival(_ seconds: Double) -> String {

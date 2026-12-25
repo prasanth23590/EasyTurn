@@ -1,0 +1,22 @@
+{
+  "images": [
+    {
+      "filename": "duke200.jpg",
+      "idiom": "universal"
+    },
+    {
+      "filename": "duke200-dark.jpg",
+      "idiom": "universal",
+      "appearances": [
+        {
+          "appearance": "luminosity",
+          "value": "dark"
+        }
+      ]
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

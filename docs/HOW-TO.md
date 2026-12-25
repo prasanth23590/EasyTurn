@@ -3,7 +3,7 @@
 Pictures are from the iPhone simulator with sample data. Some show the practice dash (**Try Without a Bike**), a copy on the phone of what the real dash shows. **Never handle the phone while riding.** Set everything up before you go.
 
 **Contents:** [Install](#install) · [Pair](#1-pair-your-bike) · [Go somewhere](#2-go-somewhere) · [Share from Google Maps](#3-share-a-place-from-google-maps-or-waze) ·
-[While riding](#4-while-riding) · [Handlebar buttons](#5-use-the-handlebar-buttons) · [Trips](#6-trips) · [Garage](#7-garage) · [Privacy and logs](#8-privacy-and-logs) ·
+[While riding](#4-while-riding) · [Handlebar buttons](#5-use-the-handlebar-buttons) · [Rides](#6-rides) · [Garage](#7-garage) · [Privacy and logs](#8-privacy-and-logs) ·
 [Fix a problem](#fix-a-problem)
 
 ## Install
@@ -16,7 +16,14 @@ From a Windows PC, no Mac needed:
 4. Drag the `.ipa` into Sideloadly, enter your Apple ID and click **Start**.
 5. First time only, on the iPhone: Settings > Privacy & Security > **Developer Mode** > on. Then Settings > General > **VPN & Device Management** > your Apple ID > **Trust**.
 
-With a free Apple ID the app stops opening after **7 days**. Install it again the same way, with the same Apple ID, and your trips and settings stay.
+With a free Apple ID the app stops opening after **7 days**. Install it again the same way.
+
+**Updating or installing again:** use the **same Apple ID** and leave Sideloadly's **Use automatic bundle ID** as it was the first time. Then the new version replaces the old one, and your
+rides and settings stay. If either is different, iOS adds a second, empty app. In that case:
+
+- Your rides are still in the old app. Don't delete it before you have shared the ones you want to keep (**Share as GPX** in a ride's menu).
+- The bike talks to one app at a time, and the old app keeps reconnecting in the background. The new one finds the bike only after you tap **Settings > Forget This Bike** in the old app
+  and delete it.
 Building it yourself on a Mac: [README](../README.md#build-it-yourself).
 
 ## 1. Pair your bike
@@ -27,7 +34,7 @@ Building it yourself on a Mac: [README](../README.md#build-it-yourself).
 2. Close KTM's own KTMconnect app. The dash talks to one phone app at a time.
 3. Switch the ignition on and tap **Set Up Your Dash**. Allow Bluetooth.
 4. Tap your bike, the name shown on your dash.
-5. When the dash asks to add the device, accept with the handlebar buttons.
+5. When the dash asks to add the device, accept with the handlebar buttons. Then choose your model.
 
 You do this once. After that the app connects by itself when you switch the ignition on, also with the phone locked in your pocket.
 
@@ -35,14 +42,16 @@ No bike nearby? **Try Without a Bike** shows on the phone what the dash would sh
 
 ## 2. Go somewhere
 
-<img src="images/home.jpg" width="200" alt="Home screen"> <img src="images/planner.jpg" width="200" alt="Where To"> <img src="images/route.jpg" width="200" alt="Route on the map"> <img src="images/pin.jpg" width="200" alt="Choosing a place on the map">
+<img src="images/home.jpg" width="200" alt="Home screen"> <img src="images/planner.jpg" width="200" alt="Where to"> <img src="images/route.jpg" width="200" alt="Route on the map"> <img src="images/pin.jpg" width="200" alt="Choosing a place on the map">
 
-1. Tap **Where To?** and type a place or an address. You can also paste coordinates.
+1. Tap **Where to?** and type a place or an address. You can also paste coordinates.
 2. Check on the map that it is the right place, and pick a route.
 3. Tap **Start**, lock the phone and put it in your pocket.
 
 **Not listed?** Apple Maps does not know every place. Tap **Choose on the Map**, zoom in and tap the spot. The globe button shows satellite pictures.
 If there is no road to the exact spot, the app takes you as close as it can and says how far away the route ends.
+
+Places you went to are listed under **Go Again** on the first screen for 30 days.
 
 ## 3. Share a place from Google Maps or Waze
 
@@ -50,14 +59,14 @@ If there is no road to the exact spot, the app takes you as close as it can and 
 2. Choose **EasyTurn**. If it is not there, scroll to the end of the row of apps and tap **More**.
 3. Check the place and tap **Start**.
 
-Or copy the link and use the paste button under **Where To?**.
+Or copy the link and use the paste button under **Where to?**.
 
 Only the place comes from Google. The route is Apple's. If Apple does not list the place, a map opens near its address: tap where it is.
 If you share a place during a ride, the app asks whether to go there instead.
 
 ## 4. While riding
 
-<img src="images/ride.jpg" width="200" alt="Riding screen"> <img src="images/lost.jpg" width="200" alt="No GPS signal">
+<img src="images/ride.jpg" width="200" alt="Riding screen">
 
 | The dash shows | It means |
 |---|---|
@@ -83,30 +92,36 @@ The turn arrow stays on the dash while **RCM ACTIVE** is showing, so you can lea
 
 Starting directions from the handlebar works only while a trip is being recorded or a route is running. **Settings > Handlebar Check** shows which presses arrive.
 
-## 6. Trips
+## 6. Rides
 
-<img src="images/trips.jpg" width="200" alt="List of trips"> <img src="images/trip.jpg" width="200" alt="One trip">
+<img src="images/trips.jpg" width="200" alt="Statistics and rides"> <img src="images/trip.jpg" width="200" alt="One ride">
 
-- Turn on **Record Rides with Directions** (Settings > Privacy, or **Record My Rides** in the empty Trips tab), and every ride with directions is saved. Without directions, tap **Record Trip** on the Ride tab.
-- Tap a trip for the map, distance, times and speeds. The menu at the top right renames, exports or deletes it.
+- Turn on **Record Rides with Directions** (Settings > Privacy, or **Record My Rides** in the empty Rides tab), and every ride with directions is saved. Without directions, tap **Record a Ride** on the Go tab.
+- **Week, Month, Year, All** show what you rode: distance, time, average speed and about what the fuel cost, once you log fill-ups. After enough kilometres you also see whether
+  you brake more smoothly than usual. All of it is worked out on the iPhone.
+- Tap a ride for the map, distance, times and speeds. The menu at the top right renames, exports or deletes it.
 - Speeds and distances are measured by the iPhone, not by the bike.
 
 ## 7. Garage
 
 <img src="images/garage.jpg" width="200" alt="Garage">
 
-- **Odometer:** enter what the dash shows. Recorded trips are added to it.
+- **Model:** choose your bike. The app asks after pairing, because the bike does not say which model it is, and shows a picture of it. You can also change it in Settings.
+- **Odometer:** enter what the dash shows. Recorded rides are added to it.
 - **Parking:** turn on **Remember Where I Parked**. After a ride, **Walk to the Bike** opens the way there. Where GPS is weak, such as underground, it keeps the last good
   position, usually the entrance.
-- **Service:** **Add Reminder** > **Choose from the Manual** offers the schedule for the 390 Adventure X. Check the intervals against your own booklet.
-- **Fuel:** log fill-ups to the top. After two of them you see the average, the cost per kilometre and the range to reserve.
-- **Specifications:** tyre pressures, oil, chain and more.
+- **Coming Up:** the bars show how much of each service interval is used. **Add Reminder** takes any interval. On a 390 Adventure X, **Choose from the Manual** offers the schedule from its 2025 manual. Check the intervals against your own
+  booklet.
+- **Fuel:** log fill-ups to the top. After two of them you see the average, the cost per kilometre and, on a 390 Adventure X, the range to reserve.
+- **Specifications:** tyre pressures, oil, chain and more for the 390 Adventure X. For other models, add your own from your manual.
 
 ## 8. Privacy and logs
 
 <img src="images/settings.jpg" width="200" alt="Settings"> <img src="images/privacy.jpg" width="200" alt="Privacy settings">
 
 There is no account, no tracking and no server. Searches and your location go to Apple Maps. Everything else stays on the iPhone.
+**Settings > Appearance** switches between light, dark and what the iPhone does.
+
 **Settings > Privacy** has a switch for each kind of record and **Delete All Data**.
 
 To look into a problem, turn on **Save Diagnostic Logs** there, repeat what went wrong, then share the log from **Settings > Log**. It contains the pairing exchange and the
@@ -116,7 +131,7 @@ roads you rode: send it only to someone you trust.
 
 | Problem | Try |
 |---|---|
-| Bike not found | Ignition on, KTMconnect closed, Bluetooth off on other phones paired with the bike |
+| Bike not found | Ignition on, KTMconnect closed, no second copy of EasyTurn on the phone, Bluetooth off on other phones paired with the bike. iPhone Settings > EasyTurn > Bluetooth on |
 | "Dash Isn't Responding" | Turn Bluetooth off and on, then the ignition off and on |
 | The dash asks to add the device again | Accept once. If it keeps asking: **Settings > Forget This Bike**, remove the phone on the dash, pair again |
 | No directions with the phone locked | iPhone Settings > EasyTurn > Location: **While Using** and **Precise Location** on. Start the ride with the app open |

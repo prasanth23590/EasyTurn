@@ -8,34 +8,29 @@ import DashLink
 struct RideView: View {
     @Environment(Navigator.self) private var navigator
     @Environment(DashModel.self) private var model
+    @Environment(\.colorScheme) private var scheme
     @State private var camera = MapCameraPosition.userLocation(followsHeading: true, fallback: .automatic)
 
     var body: some View {
-        VStack(spacing: 0) {
-            Label(model.isPractice ? "Practice" : model.isAuthenticated ? "On Your Dash" : "Dash Not Connected",
-                  systemImage: model.isAuthenticated ? "checkmark.circle.fill" : "moon.fill")
-                .font(.headline).foregroundStyle(model.isAuthenticated ? Color.green : Color.dashInk)
-                .padding(.top, 12)
-            center.padding(.vertical, 16)
-            // Without a bike, show what its dash would.
-            if model.isPractice { DashMirrorView(mirror: model.mirror).padding(.bottom, 16) }
-            Map(position: $camera, interactionModes: []) {
-                MapPolyline(coordinates: navigator.path.map { CLLocationCoordinate2D($0) }).stroke(Color.dashInk, lineWidth: 8)
-                UserAnnotation()
-            }
-            .clipShape(.rect(cornerRadius: 24, style: .continuous))
-            .padding(.bottom, 16)
-            .accessibilityHidden(true)
-            if navigator.ride == .riding, !navigator.signalLost, let g = navigator.guidance { trip(g) }
-            Button { navigator.stop() } label: {
-                Text(navigator.ride == .arrived ? "Done" : "End").bold().frame(maxWidth: .infinity)
-            }
-            .secondaryAction().padding(.top, 24)
+        Map(position: $camera, interactionModes: []) {
+            MapPolyline(coordinates: navigator.path.map { CLLocationCoordinate2D($0) }).stroke(Color.route(scheme), lineWidth: 9)
+            UserAnnotation()
         }
-        .padding(.horizontal, 24).padding(.bottom, 12)
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(Color.black.ignoresSafeArea())
-        .environment(\.colorScheme, .dark)
+        .accessibilityHidden(true)
+        .safeAreaInset(edge: .top, spacing: 0) {
+            VStack(alignment: .leading, spacing: 10) {
+                banner
+                StatusChip(text: model.isPractice ? "Practice" : model.isAuthenticated ? "On your dash" : "Dash not connected",
+                           dot: model.isAuthenticated ? .good : .caution)
+                // Without a bike, show what its dash would.
+                if model.isPractice { DashMirrorView(mirror: model.mirror).frame(width: 230) }
+            }
+            .padding(.horizontal, 12).padding(.top, 6)
+            .background(alignment: .top) {   // the clock and the battery stay readable over the map's names
+                LinearGradient(colors: [Color.canvas.opacity(0.9), Color.canvas.opacity(0)], startPoint: .top, endPoint: .bottom).frame(height: 40).ignoresSafeArea(edges: .top)
+            }
+        }
+        .safeAreaInset(edge: .bottom, spacing: 0) { panel }
         .confirmationDialog("Go to the Place You Shared?", isPresented: .init(get: { navigator.pendingShare != nil }, set: { if !$0 { navigator.pendingShare = nil } }),
                             titleVisibility: .visible, presenting: navigator.pendingShare) { text in
             Button("End These Directions") { navigator.stop(); navigator.open(text) }
@@ -46,54 +41,74 @@ struct RideView: View {
         .sensoryFeedback(.success, trigger: navigator.ride) { _, now in now == .arrived }
     }
 
-    @ViewBuilder private var center: some View {
-        if navigator.ride == .arrived {
-            message("flag.checkered", "You\u{2019}ve Arrived", navigator.destination?.name ?? "")
-        } else if navigator.signalLost {
-            message("location.slash.fill", "No GPS Signal", "Directions come back once your position is known again.")
-        } else if navigator.turnBack {
-            message(navigator.leftHand ? "arrow.uturn.right" : "arrow.uturn.left", "Turn Around", "When it\u{2019}s safe. Your route is behind you.")
-        } else if navigator.rerouting {
-            message("arrow.triangle.2.circlepath", "Rerouting", "Finding a new way from here.")
-        } else if let g = navigator.guidance {
-            HStack(spacing: 18) {
-                TurnGlyph(icon: g.icon).foregroundStyle(Color.dashInk).frame(width: 128)
-                VStack(alignment: .leading, spacing: 4) {
-                    Text(DashText.distance(g.distance))
-                        .font(.system(size: 60, weight: .bold, design: .rounded)).monospacedDigit()
-                        .lineLimit(1).minimumScaleFactor(0.5)
-                    Text(g.road).font(.title2.weight(.semibold)).lineLimit(3).minimumScaleFactor(0.7)
+    private var banner: some View {
+        Group {
+            if navigator.ride == .arrived {
+                message("flag.checkered", "You\u{2019}ve Arrived", navigator.destination?.name ?? "")
+            } else if navigator.signalLost {
+                message("location.slash.fill", "No GPS Signal", "Directions come back once your position is known again.")
+            } else if navigator.turnBack {
+                message(navigator.leftHand ? "arrow.uturn.right" : "arrow.uturn.left", "Turn Around", "When it\u{2019}s safe. Your route is behind you.")
+            } else if navigator.rerouting {
+                message("arrow.triangle.2.circlepath", "Rerouting", "Finding a new way from here.")
+            } else if let g = navigator.guidance {
+                HStack(spacing: 18) {
+                    TurnGlyph(icon: g.icon).frame(width: 104)
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text(DashText.distance(g.distance))
+                            .font(.app(size: 54, .bold, relativeTo: .largeTitle)).monospacedDigit()
+                            .lineLimit(1).minimumScaleFactor(0.5)
+                        Text(g.road).font(.app(.title2, .semibold)).lineLimit(3).minimumScaleFactor(0.7)
+                    }
+                    Spacer(minLength: 0)
                 }
-                Spacer(minLength: 0)
+                .accessibilityElement(children: .combine)
+            } else {
+                message("location.fill", "Finding Your Position", navigator.destination?.name ?? "")
             }
-            .foregroundStyle(.white)
-            .accessibilityElement(children: .combine)
         }
+        .foregroundStyle(Color.onFill)
+        .dynamicTypeSize(...DynamicTypeSize.accessibility2)
+        .padding(.horizontal, 20).padding(.vertical, 18)
+        .frame(maxWidth: .infinity, minHeight: 128)
+        .background(Color.fill, in: .rect(cornerRadius: 28, style: .continuous))
+        .shadow(color: .black.opacity(0.18), radius: 14, y: 6)
     }
 
     private func message(_ symbol: String, _ title: String, _ text: String) -> some View {
-        VStack(spacing: 10) {
-            Image(systemName: symbol).font(.system(size: 56, weight: .medium)).foregroundStyle(Color.dashInk)
-            Text(title).font(.largeTitle.bold())
-            Text(text).font(.title3).foregroundStyle(.secondary).multilineTextAlignment(.center)
-        }
-    }
-
-    private func trip(_ g: TurnGuidance) -> some View {
-        HStack {
-            value(TripText.arrival(g.remainingTime), "arrival")
-            Spacer()
-            value(TripText.duration(g.remainingTime), "left")
-            Spacer()
-            value(DashText.distance(g.remainingDistance), "to go")
-        }
-    }
-
-    private func value(_ text: String, _ label: String) -> some View {
-        VStack(spacing: 2) {
-            Text(text).font(.title3.bold()).monospacedDigit().lineLimit(1).minimumScaleFactor(0.6)
-            Text(label).font(.subheadline).foregroundStyle(.secondary)
+        HStack(spacing: 18) {
+            Image(systemName: symbol).font(.system(size: 48, weight: .semibold)).frame(width: 72)
+            VStack(alignment: .leading, spacing: 4) {
+                Text(title).font(.app(.title, .bold))
+                if !text.isEmpty { Text(text).font(.app(.headline)).opacity(0.85) }
+            }
+            Spacer(minLength: 0)
         }
         .accessibilityElement(children: .combine)
+    }
+
+    private var panel: some View {
+        HStack(spacing: 16) {
+            if navigator.ride == .riding, !navigator.signalLost, let g = navigator.guidance {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(TripText.arrival(g.remainingTime)).font(.app(size: 32, .bold, relativeTo: .title)).monospacedDigit()
+                        .accessibilityLabel("Arrival \(TripText.arrival(g.remainingTime))")
+                    Text("\(TripText.duration(g.remainingTime)) \u{00B7} \(DashText.distance(g.remainingDistance)) to go")
+                        .font(.app(.body)).foregroundStyle(.secondary).monospacedDigit()
+                }
+                .lineLimit(1).minimumScaleFactor(0.6)
+                Spacer(minLength: 0)
+                Button { navigator.stop() } label: { Text("End").frame(minWidth: 64) }.secondaryAction()
+            } else if navigator.ride == .arrived {
+                Button { navigator.stop() } label: { Text("Done").frame(maxWidth: .infinity) }.primaryAction()
+            } else {
+                Button { navigator.stop() } label: { Text("End").frame(maxWidth: .infinity) }.secondaryAction()
+            }
+        }
+        .padding(.horizontal, 22).padding(.top, 20).padding(.bottom, 10)
+        .background {
+            UnevenRoundedRectangle(topLeadingRadius: 28, topTrailingRadius: 28, style: .continuous).fill(Color.canvas)
+                .shadow(color: .black.opacity(0.14), radius: 14, y: -3).ignoresSafeArea(edges: .bottom)
+        }
     }
 }

@@ -7,7 +7,7 @@ Effective {{DATE}}
 - **Location.** Used while you plan and ride, also with the screen locked, to follow your route.
 - **Trips, only if you record them.** The route you rode with times and speeds, and shaking measured by the motion sensor. Kept until you delete them.
 - **Where you parked, only if you turn it on.** The last place the motorcycle was switched off. It is replaced by the next one.
-- **What you enter about your motorcycle.** Odometer, fuel, service reminders and a favourite place.
+- **What you enter about your motorcycle.** Its model and specifications, odometer, fuel, service reminders and a favourite place.
 - **Your motorcycle.** Its Bluetooth name and the pairing keys, in the iPhone's Keychain, so it can reconnect. They are not included in backups to other devices.
 - **Recent places.** The last places you started a ride to. Each is deleted after 30 days.
 - **Icon Check answers and your settings.**

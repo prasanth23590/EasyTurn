@@ -17,7 +17,7 @@ final class FilmTests: XCTestCase {
         app.buttons["Try Without a Bike"].tap()
         scene("home", 4)
 
-        app.buttons["Where To?"].tap()
+        app.buttons["Where to?"].tap()
         scene("search", 3)
         // A place Apple does not list: point at it.
         if tap(app, startingWith: "Choose on the Map") {
@@ -62,7 +62,7 @@ final class FilmTests: XCTestCase {
         scene("back", 6)
         app.buttons["End"].tap()
 
-        app.tabBars.buttons["Trips"].tap()
+        app.tabBars.buttons["Rides"].tap()
         scene("trips", 3)
         app.staticTexts["Sample Loop"].firstMatch.tap()
         scene("trip", 7)
@@ -83,7 +83,7 @@ final class FilmTests: XCTestCase {
         app.swipeUp(); app.swipeUp()
         if tap(app, startingWith: "Specifications") { pause(1); app.swipeUp() }
         scene("specs", 4)
-        app.tabBars.buttons["Ride"].tap()
+        app.tabBars.buttons["Go"].tap()
         app.buttons["Settings"].tap()
         scene("settings", 2)
         app.buttons["Handlebar Shortcuts"].tap()

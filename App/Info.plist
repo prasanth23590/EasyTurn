@@ -47,6 +47,12 @@
 	<string>EasyTurn talks to your motorcycle’s dash over Bluetooth to show turn-by-turn directions.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string>Used to plan your route and guide you along it, also with the phone locked in your pocket, and to record trips and your parking spot if you choose. It is sent only to Apple Maps, to find places and routes.</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>Figtree-Regular.ttf</string>
+		<string>Figtree-SemiBold.ttf</string>
+		<string>Figtree-Bold.ttf</string>
+	</array>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>

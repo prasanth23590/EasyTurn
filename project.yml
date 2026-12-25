@@ -23,7 +23,7 @@ settings:
     LEGAL_SITE: ""
     SWIFT_VERSION: "5.0"
     IPHONEOS_DEPLOYMENT_TARGET: "17.0"
-    MARKETING_VERSION: "0.7.0"
+    MARKETING_VERSION: "0.8.0"
     CURRENT_PROJECT_VERSION: "1"
 targets:
   EasyTurn:
@@ -34,6 +34,8 @@ targets:
       - path: App/Sources
       - path: App/Assets.xcassets
       - path: App/Legal
+        buildPhase: resources
+      - path: App/Fonts
         buildPhase: resources
     dependencies:
       - package: EasyTurnKit

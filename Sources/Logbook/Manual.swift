@@ -1,6 +1,9 @@
 /// Figures from KTM's owner's manual for the 390 Adventure X, 2025 (3240184en). Facts only, no text or pictures from it.
 /// The manual says that service intervals can differ between countries, so the app offers them and never applies them by itself.
 public enum OwnersManual {
+    /// The figures are right for this bike only.
+    public static func covers(_ model: BikeModel?) -> Bool { model == .adventureX390 }
+
     public static let title = "390 Adventure X owner\u{2019}s manual, 2025"
 
     public struct Interval: Identifiable, Sendable {
@@ -38,6 +41,8 @@ public enum OwnersManual {
 }
 
 extension Garage {
-    /// Kilometres from a full tank down to the reserve, at the measured average.
-    public var kmToReserve: Double? { kmPerLitre.map { $0 * (OwnersManual.tank - OwnersManual.reserve) } }
+    /// Kilometres from a full tank down to the reserve, at the measured average. Only for the bike whose tank is known.
+    public var kmToReserve: Double? {
+        OwnersManual.covers(model) ? kmPerLitre.map { $0 * (OwnersManual.tank - OwnersManual.reserve) } : nil
+    }
 }

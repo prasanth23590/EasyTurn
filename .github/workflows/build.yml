@@ -39,5 +39,5 @@ jobs:
       - name: Release
         if: steps.version.outputs.new == 'yes'
         run: |
-          printf '%s\n' "Unsigned app for iPhone (iOS 17 or later). Install it with Sideloadly and your own Apple ID: see the guide in docs/HOW-TO.md." "" "Unofficial, tested on one motorcycle. Never handle the phone while riding." > notes.md
+          printf '%s\n' "Unsigned app for iPhone (iOS 17 or later). Install it with Sideloadly and your own Apple ID: see the guide in docs/HOW-TO.md." "" "Updating: use the same Apple ID and the same Sideloadly settings as last time, or iOS adds a second, empty app. The bike talks to one app at a time." "" "Unofficial, tested on one motorcycle. Never handle the phone while riding." > notes.md
           gh release create "${{ steps.version.outputs.tag }}" EasyTurn-unsigned.ipa --target "$GITHUB_SHA" --title "EasyTurn ${{ steps.version.outputs.tag }}" --notes-file notes.md

@@ -15,7 +15,8 @@ A free iPhone app that shows turn-by-turn directions on the 5-inch dash of a Gen
 - **Places from anywhere:** search, share from Google Maps or Waze, or tap a spot on the map. Routes come from Apple Maps.
 - **Connects by itself** when you switch the ignition on.
 - **Handlebar buttons** for nearest fuel, a favourite place, marking a spot and more.
-- **Trips** with map and speeds, and a **Garage** for fuel, service, parking spot and specifications.
+- **Rides** with maps, speeds and statistics by week, month and year, and a **Garage** for fuel, service, parking spot and specifications.
+- **Light and dark mode**, and a picture of your bike: 19 KTM and Husqvarna models, our own 3D drawings.
 - **Private:** no account, no tracking, no server.
 
 ## Install
@@ -23,7 +24,7 @@ A free iPhone app that shows turn-by-turn directions on the 5-inch dash of a Gen
 1. Download `EasyTurn-unsigned.ipa` from the **[latest release](../../releases/latest)**.
 2. Install it with [Sideloadly](https://sideloadly.io) from a Windows PC or a Mac, using your own Apple ID. Step by step: **[guide with pictures](docs/HOW-TO.md#install)**.
 
-You need an iPhone with iOS 17 or later. With a free Apple ID, Apple lets the app run for 7 days; then install it again the same way, and your trips and settings stay.
+You need an iPhone with iOS 17 or later. With a free Apple ID, Apple lets the app run for 7 days; then install it again with the same Apple ID and the same Sideloadly settings, and your rides and settings stay.
 
 No bike nearby? Tap **Try Without a Bike** to see on the phone what the dash would show.
 
@@ -31,7 +32,7 @@ No bike nearby? Tap **Try Without a Bike** to see on the phone what the dash wou
 
 ## What has been tried
 
-On a 2026 390 Adventure X:
+On a 2026 390 Adventure X, with versions up to 0.7.0. The new look of 0.8.0 has run in the iPhone simulator so far; the part that talks to the dash is unchanged.
 
 | Works | Not tried yet |
 |---|---|
@@ -39,7 +40,7 @@ On a 2026 390 Adventure X:
 | Rides with the phone locked, missed turns included | Directions ending by themselves after the bike is switched off |
 | Handlebar shortcuts during a ride | Sharing from Waze |
 | "No GPS signal" on the dash when going underground | |
-| Trips, parking spot, sharing from Google Maps, tapping a place Apple does not list | |
+| Recording rides, parking spot, sharing from Google Maps, tapping a place Apple does not list | |
 
 Older dashes with KTM MY RIDE (Bluetooth Classic), such as the 2020 390 Adventure, probably do not work.
 

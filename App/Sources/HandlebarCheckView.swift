@@ -33,6 +33,7 @@ struct HandlebarCheckView: View {
             } footer: { Text("Shown here only. It is not saved and does not go into the log.") }
             if saves { Section { ShareLink("Share Log", item: DashLog.shared.fileURL) } footer: { Text(LogView.privacyNote) } }
         }
+        .themedList()
         .navigationTitle("Handlebar Check")
         .navigationBarTitleDisplayMode(.inline)
     }

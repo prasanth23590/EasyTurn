@@ -130,8 +130,46 @@ final class GarageTests: XCTestCase {
         XCTAssertEqual(g.kmPerLitre ?? 0, 30, accuracy: 0.001)
         XCTAssertEqual(g.costPerKm ?? 0, 3.5, accuracy: 0.001)
         XCTAssertEqual(g.stretches.count, 1)
+        XCTAssertNil(g.kmToReserve, "the tank is known only for the bike in the manual")
+        g.model = .duke390
+        XCTAssertNil(g.kmToReserve)
+        g.model = .adventureX390
         XCTAssertEqual(g.kmToReserve ?? 0, 360, accuracy: 0.001)
         XCTAssertEqual(g.odometer, 6300)
+    }
+
+    /// A file written by 0.7.0, which knew nothing about models. If it did not open, the rider would lose the records.
+    func testOldFileOpens() throws {
+        let old = #"{"riddenSince":12.3,"reading":6964,"fills":[{"id":"6F1C2C2E-0B0B-4C39-9B6B-0D7A4B0F5A11","date":700000000,"odometer":6900,"litres":10,"cost":1000,"full":true}],"reminders":[]}"#
+        var g = try JSONDecoder().decode(Garage.self, from: Data(old.utf8))
+        XCTAssertEqual(g.odometer ?? 0, 6976.3, accuracy: 0.001)
+        XCTAssertEqual(g.fills.count, 1)
+        XCTAssertNil(g.model)
+        XCTAssertEqual(g.figures, [])
+        g.model = .duke390
+        g.figures = [BikeFigure(name: "Front Tyre", value: "2.0 bar")]
+        XCTAssertEqual(try JSONDecoder().decode(Garage.self, from: JSONEncoder().encode(g)), g)
+    }
+
+    /// A model from a later version must not make the file unreadable.
+    func testUnknownModelIsIgnored() throws {
+        let later = #"{"riddenSince":0,"fills":[],"reminders":[],"modelName":"390 Something New"}"#
+        XCTAssertNil(try JSONDecoder().decode(Garage.self, from: Data(later.utf8)).model)
+    }
+
+    /// Every model but the last has a picture, and the picture is in the app.
+    func testPicturesExist() {
+        let folder = URL(fileURLWithPath: #filePath).deletingLastPathComponent().appendingPathComponent("../../App/Assets.xcassets/Bikes")
+        XCTAssertEqual(BikeModel.allCases.filter { $0.picture == nil }, [.other])
+        for name in BikeModel.allCases.compactMap(\.picture) {
+            XCTAssertTrue(FileManager.default.fileExists(atPath: folder.appendingPathComponent("\(name).imageset/\(name).jpg").path), name)
+        }
+    }
+
+    func testOnlyTheManualsBikeGetsItsFigures() {
+        XCTAssertEqual(BikeModel.allCases.filter(OwnersManual.covers), [.adventureX390])
+        XCTAssertFalse(OwnersManual.covers(nil))
+        XCTAssertEqual(Set(BikeModel.allCases.map(\.rawValue)).count, BikeModel.allCases.count)
     }
 
     func testOdometerFollowsRides() {

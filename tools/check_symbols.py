@@ -5,8 +5,8 @@ import pathlib, plistlib, re, sys
 table = plistlib.loads(pathlib.Path(
     "/System/Library/CoreServices/CoreGlyphs.bundle/Contents/Resources/name_availability.plist").read_bytes())
 text = "\n".join(p.read_text() for p in pathlib.Path("App/Sources").glob("*.swift"))
-used = set(re.findall(r'(?:systemImage: |systemName: |symbol\(|page\(|point\(|asleep: [^\n"]*)"([a-z0-9.]+)"', text))
-used |= set(re.findall(r'"([a-z0-9]+(?:\.[a-z0-9]+)+)"', text)) - {"places.recent", "places.favourite", "route.txt", "trips.record", "parking.save", "trips.json", "garage.json", "current.json", "legal.accepted"}
+used = set(re.findall(r'(?:systemImage: |systemName: |symbol\(|symbol: |highlight\(|tile\(|page\(|point\(|asleep: [^\n"]*)"([a-z0-9.]+)"', text))
+used |= set(re.findall(r'"([a-z0-9]+(?:\.[a-z0-9]+)+)"', text)) - {"places.recent", "places.favourite", "route.txt", "trips.record", "parking.save", "trips.json", "garage.json", "current.json", "legal.accepted", "look.appearance", "rides.period"}
 bad = []
 for name in sorted(used):
     year = table["symbols"].get(name)

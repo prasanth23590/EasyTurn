@@ -2,31 +2,34 @@ import SwiftUI
 import DashLink
 
 struct RootView: View {
+    @AppStorage(Appearance.key) private var appearance = Appearance.system
+
     var body: some View {
-        #if DEBUG
-        if let demo = Demo.current {
-            DemoRoot(demo: demo)
-        } else {
+        Group {
+            #if DEBUG
+            if let demo = Demo.current { DemoRoot(demo: demo) } else { content }
+            #else
             content
+            #endif
         }
-        #else
-        content
-        #endif
+        .font(.app(.body))
+        .onAppear { appearance.apply() }
+        .onChange(of: appearance) { _, new in new.apply() }
     }
 
     private var content: some View { RootContent() }
 }
 
 struct MainTabs: View {
-    enum Tab: Hashable { case ride, trips, garage }
-    @State var tab = Tab.ride
+    enum Tab: Hashable { case go, rides, garage }
+    @State var tab = Tab.go
     @Environment(LogbookStore.self) private var store
 
     var body: some View {
         TabView(selection: $tab) {
-            HomeView().tabItem { Label("Ride", systemImage: "location.north.fill") }.tag(Tab.ride)
-            TripsView().tabItem { Label("Trips", systemImage: "map.fill") }.tag(Tab.trips)
-            GarageView().tabItem { Label("Garage", systemImage: "wrench.and.screwdriver.fill") }.tag(Tab.garage)
+            HomeView { tab = .garage }.tabItem { Label("Go", systemImage: "location.north.circle.fill") }.tag(Tab.go)
+            TripsView().tabItem { Label("Rides", systemImage: "chart.bar.fill") }.tag(Tab.rides)
+            GarageView().tabItem { Label("Garage", systemImage: "door.garage.closed") }.tag(Tab.garage)
         }
         .alert("Some Records Couldn\u{2019}t Be Read", isPresented: .init(get: { store.problem != nil }, set: { if !$0 { store.problem = nil } })) {
             Button("OK") {}

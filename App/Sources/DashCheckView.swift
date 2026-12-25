@@ -51,6 +51,7 @@ struct DashCheckView: View {
             ScrollView { questionBody(look, glyph: 130) }
         }
         .safeAreaInset(edge: .bottom) { answerButtons }
+        .background(Color.canvas)
         .navigationTitle("\(check.index + 1) of \(DashCheck.total)")
         .navigationBarTitleDisplayMode(.inline)
         .confirmationDialog("What does the dash show?", isPresented: $asking, titleVisibility: .visible) {
@@ -73,11 +74,11 @@ struct DashCheckView: View {
                 .id(check.current)
                 .transition(.opacity)
             VStack(spacing: 8) {
-                Text(look.title).font(.title.bold())
+                Text(look.title).font(.app(.title, .bold))
                 Text(check.group).foregroundStyle(.secondary)
                 if !model.isAuthenticated {
                     Label("Dash not connected", systemImage: "moon.fill")
-                        .font(.subheadline.weight(.semibold)).foregroundStyle(Color.accentColor).padding(.top, 4)
+                        .font(.app(.subheadline, .semibold)).foregroundStyle(Color.accentColor).padding(.top, 4)
                 }
             }
             .multilineTextAlignment(.center)
@@ -90,7 +91,7 @@ struct DashCheckView: View {
 
     private var answerButtons: some View {
         VStack(spacing: 12) {
-            Text("Is this what the dash shows?").font(.headline).multilineTextAlignment(.center)
+            Text("Is this what the dash shows?").font(.app(.headline)).multilineTextAlignment(.center)
             Button { answer(.matches) } label: {
                 Label("Yes, It Matches", systemImage: "checkmark").bold().frame(maxWidth: .infinity)
             }
@@ -138,6 +139,7 @@ struct DashCheckResults: View {
             }
             Section { Button("Start Over", role: .destructive) { confirmReset = true } }
         }
+        .themedList()
         .navigationTitle("Results")
         .onAppear {
             // Verdicts may come from an earlier launch; repeat them so this log is complete.
