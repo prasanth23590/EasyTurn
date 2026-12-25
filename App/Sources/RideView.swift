@@ -8,11 +8,12 @@ import DashLink
 struct RideView: View {
     @Environment(Navigator.self) private var navigator
     @Environment(DashModel.self) private var model
+    @Environment(\.colorScheme) private var scheme
     @State private var camera = MapCameraPosition.userLocation(followsHeading: true, fallback: .automatic)
 
     var body: some View {
         Map(position: $camera, interactionModes: []) {
-            MapPolyline(coordinates: navigator.path.map { CLLocationCoordinate2D($0) }).stroke(Color.accentColor, lineWidth: 9)
+            MapPolyline(coordinates: navigator.path.map { CLLocationCoordinate2D($0) }).stroke(Color.route(scheme), lineWidth: 9)
             UserAnnotation()
         }
         .accessibilityHidden(true)
@@ -25,6 +26,9 @@ struct RideView: View {
                 if model.isPractice { DashMirrorView(mirror: model.mirror).frame(width: 230) }
             }
             .padding(.horizontal, 12).padding(.top, 6)
+            .background(alignment: .top) {   // the clock and the battery stay readable over the map's names
+                LinearGradient(colors: [Color.canvas.opacity(0.9), Color.canvas.opacity(0)], startPoint: .top, endPoint: .bottom).frame(height: 40).ignoresSafeArea(edges: .top)
+            }
         }
         .safeAreaInset(edge: .bottom, spacing: 0) { panel }
         .confirmationDialog("Go to the Place You Shared?", isPresented: .init(get: { navigator.pendingShare != nil }, set: { if !$0 { navigator.pendingShare = nil } }),

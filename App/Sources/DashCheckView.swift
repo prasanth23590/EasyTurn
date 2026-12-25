@@ -51,6 +51,7 @@ struct DashCheckView: View {
             ScrollView { questionBody(look, glyph: 130) }
         }
         .safeAreaInset(edge: .bottom) { answerButtons }
+        .background(Color.canvas)
         .navigationTitle("\(check.index + 1) of \(DashCheck.total)")
         .navigationBarTitleDisplayMode(.inline)
         .confirmationDialog("What does the dash show?", isPresented: $asking, titleVisibility: .visible) {

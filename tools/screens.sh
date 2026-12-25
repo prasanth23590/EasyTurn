@@ -31,9 +31,9 @@ if [ "${ONLY:-}" = guide ] || [ "${ONLY:-}" = guide+film ]; then   # pictures fo
     done
     echo "$1 still changing after $2 s"
   }
-  demo () { stop; xcrun simctl launch "$UDID" "$BID" -demo "$1" > /dev/null; settled "$1" "${2:-30}"; }
+  demo () { stop; xcrun simctl launch "$UDID" "$BID" -demo "$1" -AppleLocale en_IN > /dev/null; settled "$1" "${2:-30}"; }
   demo welcome 120
-  for name in terms choose confirm done home planner handlebar bikecheck trips trip garage settings privacy check; do demo "$name"; done
+  for name in terms choose confirm done home planner handlebar bikecheck trips tripsend trip garage garageend settings privacy check practice waiting issue about; do demo "$name"; done
   # The same in light mode, the main screens only.
   xcrun simctl ui "$UDID" appearance light; mkdir -p shots/light
   for name in welcome terms choose home planner trips trip garage settings; do
@@ -42,7 +42,7 @@ if [ "${ONLY:-}" = guide ] || [ "${ONLY:-}" = guide+film ]; then   # pictures fo
   xcrun simctl location "$UDID" set 18.9388,72.8354
   demo pin 60
   DATA=$(xcrun simctl get_app_container "$UDID" "$BID" data)
-  live () { stop; rm -f "$DATA/Documents/route.txt"; xcrun simctl launch "$UDID" "$BID" -demo live "$@" > /dev/null; }
+  live () { stop; rm -f "$DATA/Documents/route.txt"; xcrun simctl launch "$UDID" "$BID" -demo live -AppleLocale en_IN "$@" > /dev/null; }
   planned () { for _ in $(seq 90); do [ -s "$DATA/Documents/route.txt" ] && return 0; sleep 1; done; echo "no route"; return 1; }
   live -to "https://maps.google.com/?q=18.9220,72.8347"; planned; settled route 25
   live -start -to "https://maps.google.com/?q=18.9220,72.8347"

@@ -25,6 +25,8 @@ extension Color {
     static let tint = Color(light: 0xE3F1EC, dark: 0x17352D)
     /// Under white symbols that iOS draws, such as map markers, in both appearances.
     static let brand = Color(light: 0x0B6B57, dark: 0x0F7A63)
+    /// Lines on a map. Given as one fixed colour, because MapKit does not follow the accent colour or its dark version.
+    static func route(_ scheme: ColorScheme) -> Color { scheme == .dark ? Color(light: 0x5FD9B5, dark: 0x5FD9B5) : Color(light: 0x0B6B57, dark: 0x0B6B57) }
     static let caution = Color(light: 0x9A5B00, dark: 0xF2B35E)
     static let cautionTint = Color(light: 0xFCF1DD, dark: 0x3A2C14)
     static let good = Color(light: 0x1F9461, dark: 0x4CCB8E)

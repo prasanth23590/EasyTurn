@@ -7,7 +7,7 @@ import Logbook
 
 /// Screens with sample state for simulator screenshots: launch with `-demo <name>`. Not in Release builds.
 enum Demo: String {
-    case planner, pin, nameonly, film, trips, trip, garage, bikecheck, handlebar
+    case planner, pin, nameonly, film, trips, tripsend, trip, garage, garageend, bikecheck, handlebar
     case terms, practice, privacy, policy, live, share, welcome, search, choose, confirm, issue, done, home, waiting, reconfirm
     case glyphs, check, roundabout, results, settings, tools, log, about
 
@@ -44,7 +44,7 @@ struct DemoRoot: View {
         .task {
             UserDefaults.standard.set([.terms, .film].contains(demo) ? 0 : Legal.version, forKey: Legal.acceptedKey)
             applySample()
-            if [.film, .home, .trips, .trip, .garage].contains(demo) { loadLogbook() }
+            if [.film, .home, .waiting, .trips, .tripsend, .trip, .garage, .garageend].contains(demo) { loadLogbook() }
             if demo == .home { navigator.showSampleRecents() }
             switch demo {
             case .home, .check, .waiting: check.loadDemo(5)
@@ -152,6 +152,8 @@ struct DemoRoot: View {
         case .trips: MainTabs(tab: .rides)
         case .trip: NavigationStack { TripDetailView(trip: store.trips[1]) }
         case .garage: MainTabs(tab: .garage)
+        case .tripsend: MainTabs(tab: .rides).defaultScrollAnchor(.bottom)
+        case .garageend: MainTabs(tab: .garage).defaultScrollAnchor(.bottom)
         case .bikecheck: NavigationStack { HandlebarCheckView() }
         case .handlebar: NavigationStack { HandlebarSettings() }
         case .glyphs:

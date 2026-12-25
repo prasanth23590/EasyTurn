@@ -145,6 +145,7 @@ struct RoutePreview: View {
     @Environment(Navigator.self) private var navigator
     @Environment(DashModel.self) private var model
     @Environment(\.openURL) private var openURL
+    @Environment(\.colorScheme) private var scheme
     @State private var camera = MapCameraPosition.automatic
 
     var body: some View {
@@ -153,7 +154,7 @@ struct RoutePreview: View {
                 if i != navigator.selected { line(i).stroke(Color.gray.opacity(0.7), lineWidth: 6) }
             }
             if navigator.routes.indices.contains(navigator.selected) {
-                line(navigator.selected).stroke(Color.accentColor, lineWidth: 8)
+                line(navigator.selected).stroke(Color.route(scheme), lineWidth: 8)
             }
             if let place = navigator.destination { Marker(place.name, coordinate: place.coordinate).tint(Color.brand) }
             UserAnnotation()
@@ -234,7 +235,7 @@ enum TripText {
     static func duration(_ seconds: Double, zero: String) -> String { seconds < 1 ? zero : duration(seconds) }
     static func duration(_ seconds: Double) -> String {
         let minutes = max(1, Int((seconds / 60).rounded()))
-        return minutes < 60 ? "\(minutes) min" : "\(minutes / 60) hr \(minutes % 60) min"
+        return minutes < 60 ? "\(minutes) min" : minutes % 60 == 0 ? "\(minutes / 60) hr" : "\(minutes / 60) hr \(minutes % 60) min"
     }
     static func distance(_ metres: Double) -> String { DashText.distance(metres) }
     static func arrival(_ seconds: Double) -> String {

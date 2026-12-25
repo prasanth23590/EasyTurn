@@ -87,7 +87,7 @@ struct PairingSheet: View {
                                     .accessibilityLabel(bike.rssi > -70 ? "Close by" : "Further away")
                             }
                             .padding(.horizontal, 18).frame(minHeight: 66)
-                            .background(Color.backdrop, in: .rect(cornerRadius: 20, style: .continuous))
+                            .raised(.rect(cornerRadius: 20, style: .continuous))
                         }
                         .buttonStyle(.plain)
                     }
@@ -108,7 +108,7 @@ struct PairingSheet: View {
                      "It reconnects by itself whenever the ignition is on.", tint: .green)
                 BikeModelRow()
                     .padding(.horizontal, 18).frame(minHeight: 66)
-                    .background(Color.backdrop, in: .rect(cornerRadius: 20, style: .continuous))
+                    .raised(.rect(cornerRadius: 20, style: .continuous))
             }
         }
     }

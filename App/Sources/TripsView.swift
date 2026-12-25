@@ -78,7 +78,7 @@ private struct InsightsView: View {
                 Text(TripText.distance(insights.distance)).font(.app(size: 44, .bold, relativeTo: .largeTitle)).monospacedDigit().contentTransition(.numericText())
                 Text(dates).font(.app(.subheadline)).foregroundStyle(.secondary)
                 if let comparison {
-                    Label(comparison.text, systemImage: comparison.symbol)
+                    HStack(spacing: 6) { Image(systemName: comparison.symbol).accessibilityHidden(true); Text(comparison.text) }
                         .font(.app(.footnote, .semibold)).foregroundStyle(Color.accentColor)
                         .padding(.horizontal, 12).padding(.vertical, 7).background(Color.tint, in: .capsule).padding(.top, 2)
                 }
@@ -197,6 +197,7 @@ struct TripDetailView: View {
     @Environment(LogbookStore.self) private var store
     @Environment(\.dismiss) private var dismiss
     let trip: TripSummary
+    @Environment(\.colorScheme) private var scheme
     @State private var detail: LogbookStore.Detail?
     @State private var loading = true
     @State private var file: URL?
@@ -267,7 +268,7 @@ struct TripDetailView: View {
 
     private func map(_ detail: LogbookStore.Detail) -> some View {
         Map(interactionModes: [.pan, .zoom]) {
-            MapPolyline(coordinates: detail.track.map { CLLocationCoordinate2D($0.point) }).stroke(Color.accentColor, lineWidth: 6)
+            MapPolyline(coordinates: detail.track.map { CLLocationCoordinate2D($0.point) }).stroke(Color.route(scheme), lineWidth: 6)
             if let a = detail.track.first { Marker("Start", systemImage: "flag.fill", coordinate: .init(a.point)).tint(.green) }
             if let b = detail.track.last { Marker("End", systemImage: "flag.checkered", coordinate: .init(b.point)).tint(Color.brand) }
             ForEach(detail.events.indices, id: \.self) { i in
@@ -275,6 +276,7 @@ struct TripDetailView: View {
                 Marker(event.kind.title, systemImage: event.kind.symbol, coordinate: .init(event.point)).tint(event.kind == .marked ? .blue : Color(light: 0xB86E00, dark: 0xB86E00))
             }
         }
+        .safeAreaPadding(.top, 100)      // the ride stays clear of the buttons
         .safeAreaPadding(.bottom, 32)   // the sheet below covers the map's edge and must not cover Apple's name
         .frame(height: 400)
     }
