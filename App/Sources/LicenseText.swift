@@ -1,3 +1,5 @@
+import Foundation
+
 enum LicenseText {
     /// Verbatim copy of the LICENSE file of Navigator Gen3 / OpenDash (commit f5f5bef).
     static let navigatorGen3MIT = """
